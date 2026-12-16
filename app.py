@@ -13,7 +13,7 @@ FRED_URL = "https://fred.stlouisfed.org/series/DRTSCIS"
 CODE_URL = "https://github.com/j8reeves/credit-risk-lab"
 EMAIL = "reeves.457@osu.edu"
 LINKEDIN_URL = "https://www.linkedin.com/in/justinxreeves/"
-BLUE = "#4c9bf0"
+BLUE = "#0a84ff"
 RECENT_START = 2010  # compare loans approved since the 2008 crisis
 MIN_LOANS = 1_000  # leave smaller industries out of the comparison
 SMALL_SAMPLE = 50  # widen the risk search below this many loans
@@ -24,18 +24,45 @@ SIZE_ORDER = [
     "Up to $50K", "$50K to $150K", "$150K to $350K", "$350K to $1M", "Over $1M",
 ]
 
-# Small style changes: a narrower page, and home screen buttons that look like cards.
+# Rounded tiles and grouped lists on a black background.
 STYLE = """
 <style>
-.block-container { max-width: 760px; padding-top: 4rem; }
+.block-container { max-width: 760px; padding-top: 4rem; padding-bottom: 4rem; }
+h1 { font-weight: 700 !important; letter-spacing: -0.03em; font-size: clamp(2rem, 8vw, 2.75rem) !important; }
+h3 { font-weight: 600 !important; letter-spacing: -0.02em; font-size: 1.3rem !important; }
+
+/* Home screen */
+.st-key-hero { padding: 2rem 0 1.5rem; }
+.st-key-hero h1, .st-key-hero p { text-align: center; width: 100%; }
+.st-key-hero h1 { font-size: clamp(2.6rem, 9vw, 4rem) !important; }
+.st-key-hero p { font-size: 1.15rem; color: #98989d; }
 [class*="st-key-card_"] button {
-    height: 8.5rem; padding: 1.25rem; justify-content: flex-start; text-align: left;
-    background: #16191e; border: 1px solid #262a31;
+    height: 10.5rem; padding: 1.4rem; text-align: left; justify-content: flex-start;
+    background: #1c1c1e; border: none; border-radius: 22px;
+    transition: transform 0.2s ease, background 0.2s ease;
 }
 [class*="st-key-card_"] button > div { justify-content: flex-start; }
-[class*="st-key-card_"] button:hover { border-color: #4c9bf0; }
-[class*="st-key-card_"] button p { color: #9aa0a8; line-height: 1.5; }
-[class*="st-key-card_"] button strong { color: #e8eaed; font-size: 1.1rem; }
+[class*="st-key-card_"] button:hover { background: #2c2c2e; transform: scale(1.02); }
+[class*="st-key-card_"] button p {
+    color: #98989d; line-height: 1.5; white-space: normal; overflow: visible;
+}
+[class*="st-key-card_"] button strong { color: #f5f5f7; font-size: 1.15rem; font-weight: 600; }
+[class*="st-key-card_"] button [data-testid="stIconMaterial"],
+[class*="st-key-card_"] button [role="img"] { font-size: 1.8rem; }
+.st-key-footer { align-items: center; }
+
+/* Number tiles */
+[class*="st-key-tiles"] > div { flex: 1 1 150px; width: auto !important; }
+.st-key-tiles_wide > div { flex-basis: 220px; }
+[data-testid="stMetric"] { background: #1c1c1e; border-radius: 18px; padding: 1rem 1.1rem; }
+[data-testid="stMetricLabel"] { color: #98989d; }
+[data-testid="stMetricValue"] { font-size: 1.6rem; font-weight: 600; letter-spacing: -0.02em; }
+
+/* Grouped lists */
+[class*="st-key-list_"] { background: #1c1c1e; border-radius: 18px; padding: 0.25rem 1.1rem; }
+[class*="st-key-row_"] { border-bottom: 1px solid #2c2c2e; padding: 0.7rem 0; }
+[class*="st-key-list_"] > div:last-child [class*="st-key-row_"],
+[class*="st-key-list_"] > [class*="st-key-row_"]:last-child { border-bottom: none; }
 </style>
 """
 
@@ -125,26 +152,44 @@ def keep_similar(table, choices):
     return table
 
 
+def list_row(name):
+    """One line of a list, with a name on the left and a number on the right."""
+    return st.container(
+        key=f"row_{name}", horizontal=True, horizontal_alignment="distribute",
+        vertical_alignment="center",
+    )
+
+
+def show_list(values, number_format, key):
+    with st.container(key=f"list_{key}", gap=None):
+        for name, value in values.items():
+            with list_row(f"{key}_{name}"):
+                st.markdown(name, width="content")
+                st.caption(number_format.format(value), width="content")
+
+
 # ---------- Pages ----------
 
 def home_page():
-    st.title(SITE_NAME)
-    st.caption("SBA 7(a) loan data for small business owners")
-    st.space("small")
+    with st.container(key="hero"):
+        st.title(SITE_NAME, anchor=False)
+        st.markdown("SBA loan data, made simple.")
 
     cards = [
-        (LENDERS, "Compare active lenders and typical loan terms"),
-        (PROFILE, "Look up a specific lender's SBA activity"),
-        (CONDITIONS, "See whether banks are tightening or easing"),
-        (RISK, "See how often similar loans are charged off"),
+        (LENDERS, "search", "Compare lenders and typical terms"),
+        (PROFILE, "account_balance", "Look up a specific lender's SBA activity"),
+        (CONDITIONS, "speed", "See whether banks are tightening or easing"),
+        (RISK, "shield", "See how often similar loans are charged off"),
     ]
     for row in (cards[:2], cards[2:]):
-        for place, (page, text) in zip(st.columns(2), row):
-            if place.button(f"**{page.title}**  \n{text}", key=f"card_{page.url_path}", width="stretch"):
+        for place, (page, icon, text) in zip(st.columns(2), row):
+            label = f":blue[:material/{icon}:]  \n**{page.title}**  \n{text}"
+            if place.button(label, key=f"card_{page.url_path}", width="stretch"):
                 st.switch_page(page)
 
     st.space("small")
-    st.page_link(ABOUT, label="About this site")
+    with st.container(key="footer"):
+        st.page_link(ABOUT, label="About")
 
 
 def lenders_page():
@@ -161,8 +206,8 @@ def lenders_page():
     similar = find_terms(choices).iloc[0]
 
     st.space("small")
-    with st.container(horizontal=True):
-        st.metric("Typical loan amount", f"${similar['amount']:,.0f}", width=155)
+    with st.container(horizontal=True, key="tiles"):
+        st.metric("Typical loan", f"${similar['amount']:,.0f}", width=155)
         st.metric(
             "Interest rate", f"{similar['rate']:.2f}%", width=155,
             help="The rate at approval. Many SBA loans have variable rates.",
@@ -186,12 +231,13 @@ def lenders_page():
         .sort_values(["loans", "BankName"], ascending=[False, True])
         .head(TOP_LENDERS)
     )
-    for label, (_, lender) in zip(lender_labels(top), top.iterrows()):
-        with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
-            if st.button(lender["BankName"], key=f"open_{lender['lender_id']}", type="tertiary"):
-                st.session_state["open_lender"] = label
-                st.switch_page(PROFILE)
-            st.caption(f"{lender['loans']:,} loans", width="content")
+    with st.container(key="list_lenders", gap=None):
+        for label, (_, lender) in zip(lender_labels(top), top.iterrows()):
+            with list_row(f"lender_{lender['lender_id']}"):
+                if st.button(lender["BankName"], key=f"open_{lender['lender_id']}", type="tertiary"):
+                    st.session_state["open_lender"] = label
+                    st.switch_page(PROFILE)
+                st.caption(f"{lender['loans']:,} loans", width="content")
 
     with st.expander("Notes"):
         st.markdown(
@@ -225,9 +271,9 @@ def profile_page():
     enough = lender["funded_loans"] >= SMALL_SAMPLE
 
     st.space("small")
-    with st.container(horizontal=True):
+    with st.container(horizontal=True, key="tiles"):
         st.metric("Loans, last 3 years", f"{lender['recent_loans']:,}", width=180)
-        st.metric("Typical loan amount", f"${lender['typical_amount']:,.0f}", width=180)
+        st.metric("Typical loan", f"${lender['typical_amount']:,.0f}", width=180)
         st.metric(
             "Charge-off rate",
             f"{lender['charged_off'] / lender['funded_loans']:.1%}" if enough else "Limited data",
@@ -261,21 +307,13 @@ def profile_page():
     st.subheader("Top industries")
     own_loans = counts[counts["lender_id"] == lender["lender_id"]]
     shares = own_loans.groupby("Industry")["loans"].sum() / own_loans["loans"].sum()
-    show_list(shares.drop("Not reported", errors="ignore").nlargest(5), "{:.0%}")
+    show_list(shares.drop("Not reported", errors="ignore").nlargest(5), "{:.0%}", "industries")
 
     with st.expander("Notes"):
         st.markdown(
             "Top industries cover the last 3 fiscal years. Lenders serve different types of "
             "businesses, so a higher charge-off rate does not necessarily mean weaker lending."
         )
-
-
-def show_list(values, number_format):
-    """Show names on the left and numbers on the right."""
-    for name, value in values.items():
-        with st.container(horizontal=True, horizontal_alignment="distribute"):
-            st.markdown(name, width="content")
-            st.caption(number_format.format(value), width="content")
 
 
 def describe_standards(reading):
@@ -304,7 +342,7 @@ def conditions_page():
 
     st.markdown(sentence)
     st.space("small")
-    with st.container(horizontal=True):
+    with st.container(horizontal=True, key="tiles_wide"):
         st.metric("Bank lending standards", label, width=280)
         st.metric(
             "Prime rate", f"{prime['value']:.2f}%", width=155,
@@ -326,12 +364,12 @@ def show_gauge(reading):
     figure = go.Figure(
         go.Scatter(
             x=[-GAUGE_LIMIT, GAUGE_LIMIT], y=[0, 0], mode="lines",
-            line=dict(color="#262a31", width=6), hoverinfo="skip",
+            line=dict(color="#2c2c2e", width=8), hoverinfo="skip",
         )
     )
     figure.add_scatter(
         x=[max(-GAUGE_LIMIT, min(GAUGE_LIMIT, reading))], y=[0], mode="markers",
-        marker=dict(color=BLUE, size=20),
+        marker=dict(color="#f5f5f7", size=24),
         hovertemplate=f"Share tightening minus share easing: {reading:.1f}%<extra></extra>",
     )
     figure.update_xaxes(
@@ -356,7 +394,7 @@ def risk_page():
     total = similar["loans"].sum()
 
     st.space("small")
-    with st.container(horizontal=True):
+    with st.container(horizontal=True, key="tiles"):
         st.metric(
             "Charge-off rate", f"{similar['defaults'].sum() / total:.1%}", width=180,
             help=f"Share of similar loans written off as a loss within {window} years of approval.",
@@ -410,10 +448,10 @@ def show_industries(lookup):
     left, right = st.columns(2, gap="large")
     with left:
         st.subheader("Highest by industry")
-        show_list(rates.head(3), "{:.1%}")
+        show_list(rates.head(3), "{:.1%}", "highest")
     with right:
         st.subheader("Lowest by industry")
-        show_list(rates.tail(3)[::-1], "{:.1%}")
+        show_list(rates.tail(3)[::-1], "{:.1%}", "lowest")
 
 
 def about_page():
