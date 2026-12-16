@@ -8,6 +8,7 @@ import streamlit as st
 
 DATA_DIR = Path(__file__).parent / "data" / "processed"
 SOURCE_URL = "https://data.sba.gov/dataset/7a-504-foia"
+FRED_URL = "https://fred.stlouisfed.org/series/DRTSCIS"
 CODE_URL = "https://github.com/j8reeves/credit-risk-lab"
 EMAIL = "reeves.457@osu.edu"
 LINKEDIN_URL = "https://www.linkedin.com/in/justinxreeves/"
@@ -17,6 +18,7 @@ MIN_LOANS = 1_000  # leave smaller industries out of the comparison
 SMALL_SAMPLE = 50  # widen the risk search below this many loans
 MIN_SIMILAR = 30  # widen the lender search below this many loans
 TOP_LENDERS = 10
+GAUGE_LIMIT = 80  # the bank survey has ranged from about -25 to 75
 SIZE_ORDER = [
     "Up to $50K", "$50K to $150K", "$150K to $350K", "$350K to $1M", "Over $1M",
 ]
@@ -190,6 +192,70 @@ def show_lender_profile(lenders, counts, years, vintages):
     )
 
 
+def describe_standards(reading):
+    """Turn the bank survey reading into a short label and a sentence."""
+    if abs(reading) < 2:
+        return "Steady", "About as many banks are tightening standards for small businesses as easing them."
+    if abs(reading) < 10:
+        size, start = "Slightly ", "Slightly more"
+    elif abs(reading) < 30:
+        size, start = "", "More"
+    else:
+        size, start = "Much ", "Far more"
+    if reading > 0:
+        label = f"{size}tighter".capitalize()
+        return label, f"{start} banks are tightening standards for small businesses than easing them."
+    label = f"{size}easier".capitalize()
+    return label, f"{start} banks are easing standards for small businesses than tightening them."
+
+
+def show_conditions(conditions):
+    conditions = conditions.set_index("name")
+    survey, prime = conditions.loc["bank_standards"], conditions.loc["prime_rate"]
+    survey_date, prime_date = pd.to_datetime(survey["date"]), pd.to_datetime(prime["date"])
+    label, sentence = describe_standards(survey["value"])
+
+    st.subheader("Are banks tightening or easing?")
+    st.markdown(sentence)
+    with st.container(border=True):
+        with st.container(horizontal=True):
+            st.metric("Bank lending standards", label, width=280)
+            st.metric(
+                "Prime rate", f"{prime['value']:.2f}%", width=150,
+                help="The base rate banks use to price many loans, including many SBA loans.",
+            )
+        show_gauge(survey["value"])
+        st.caption(
+            f"Bank survey: {survey_date:%B %Y}. Prime rate: {prime_date:%B} {prime_date.day}, "
+            f"{prime_date.year}."
+        )
+    st.caption(
+        "The survey covers bank loans to small firms in general, not only SBA loans. Tighter "
+        "standards can mean stricter requirements or a harder approval process."
+    )
+
+
+def show_gauge(reading):
+    figure = go.Figure(
+        go.Scatter(
+            x=[-GAUGE_LIMIT, GAUGE_LIMIT], y=[0, 0], mode="lines",
+            line=dict(color="rgba(128, 128, 128, 0.35)", width=6), hoverinfo="skip",
+        )
+    )
+    figure.add_scatter(
+        x=[max(-GAUGE_LIMIT, min(GAUGE_LIMIT, reading))], y=[0], mode="markers",
+        marker=dict(color=BLUE, size=20),
+        hovertemplate=f"Share tightening minus share easing: {reading:.1f}%<extra></extra>",
+    )
+    figure.update_xaxes(
+        range=[-GAUGE_LIMIT * 1.1, GAUGE_LIMIT * 1.1], showgrid=False, zeroline=False,
+        tickvals=[-GAUGE_LIMIT * 0.9, 0, GAUGE_LIMIT * 0.9], ticktext=["Easier", "Steady", "Tighter"],
+        fixedrange=True,
+    )
+    figure.update_yaxes(visible=False, range=[-1, 1], fixedrange=True)
+    show_chart(figure, 110, "gauge")
+
+
 def show_loan_risk(lookup, vintages, window):
     last_year = vintages["fiscal_year"].max()
     everyone = lookup[lookup["start_year"] == RECENT_START]
@@ -276,23 +342,24 @@ def show_industries(everyone):
         column.markdown(f"**{title}**\n" + "\n".join(lines))
 
 
-def show_about(vintages):
+def show_about(vintages, conditions):
     as_of = pd.to_datetime(vintages["as_of"].iloc[0])
+    survey_date = pd.to_datetime(conditions.set_index("name").loc["bank_standards", "date"])
     st.markdown(
         f"""
-#### How this is measured
+#### About the data
+- **Approved loans only.** The data does not include declined applications, so it cannot show
+  approval odds.
 - **Charged off** means the loan was written off as a loss within 2 or 5 years of approval.
-- **Vintage analysis** groups loans by the fiscal year they were approved (October to
-  September). Only years old enough to have the full 2 or 5 years of
-  history are compared.
-- **Not included:** cancelled loans, loans not yet paid out, and exact duplicate rows.
+  Only loans old enough to have the full 2 or 5 years of history are counted.
+- **Not included:** cancelled loans and exact duplicate rows. Charge-off rates also leave out
+  loans not yet paid out.
 
-#### Limitations
-- **Losses are gross.** They do not subtract recoveries or the part the SBA guarantees.
+#### Sources
+- [SBA 7(a) and 504 FOIA data]({SOURCE_URL}), as of {as_of:%B} {as_of.day}, {as_of.year}
+- [Federal Reserve data from FRED]({FRED_URL}), bank survey as of {survey_date:%B %Y}
 
-#### Source
-[SBA 7(a) and 504 FOIA data]({SOURCE_URL}), as of {as_of:%B} {as_of.day}, {as_of.year}.
-This site is not affiliated with the SBA.
+This site is not affiliated with the SBA or the Federal Reserve.
 
 Built by Justin Reeves. [View the code]({CODE_URL}).
 """
@@ -323,8 +390,8 @@ def load_window(name, window):
     return table[table["window_years"] == window]
 
 
-lender_tab, profile_tab, risk_tab, about_tab = st.tabs(
-    ["Find a Lender", "Lender Profile", "Loan Risk", "About"]
+lender_tab, profile_tab, conditions_tab, risk_tab, about_tab = st.tabs(
+    ["Find a Lender", "Lender Profile", "Lending Conditions", "Loan Risk", "About"]
 )
 
 with lender_tab:
@@ -338,6 +405,9 @@ with profile_tab:
         load_table("lenders"), load_table("lender_counts"), load_table("lender_years"),
         recent_vintages[recent_vintages["fiscal_year"] >= RECENT_START],
     )
+
+with conditions_tab:
+    show_conditions(load_table("lending_conditions"))
 
 with risk_tab:
     st.subheader("Charge-off rates for similar loans")
@@ -353,4 +423,4 @@ with risk_tab:
     show_loan_risk(load_window("sba_lookup", window), vintage_table, window)
 
 with about_tab:
-    show_about(vintage_table)
+    show_about(vintage_table, load_table("lending_conditions"))
