@@ -20,6 +20,10 @@ OUT_DIR = DATA_DIR / "processed"
 WINDOW_YEARS = 5
 MAX_CURVE_YEARS = 10
 
+# The lookup covers two periods: recent years, and a longer one that includes the
+# 2008 crisis. It starts in 2001 because many earlier loans have no industry code.
+LOOKUP_START_YEARS = [2010, 2001]
+
 # Cancelled loans and loans not yet paid out never put money at risk.
 NEVER_FUNDED = ["CANCLD", "COMMIT"]
 
@@ -56,6 +60,23 @@ SECTORS = {
     "72": "Hotels and restaurants",
     "81": "Other services",
     "92": "Public administration",
+}
+
+STATES = {
+    "AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas",
+    "CA": "California", "CO": "Colorado", "CT": "Connecticut", "DE": "Delaware",
+    "DC": "District of Columbia", "FL": "Florida", "GA": "Georgia", "HI": "Hawaii",
+    "ID": "Idaho", "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas",
+    "KY": "Kentucky", "LA": "Louisiana", "ME": "Maine", "MD": "Maryland",
+    "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota", "MS": "Mississippi",
+    "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada",
+    "NH": "New Hampshire", "NJ": "New Jersey", "NM": "New Mexico", "NY": "New York",
+    "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma",
+    "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina",
+    "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas", "UT": "Utah",
+    "VT": "Vermont", "VA": "Virginia", "WA": "Washington", "WV": "West Virginia",
+    "WI": "Wisconsin", "WY": "Wyoming", "PR": "Puerto Rico", "GU": "Guam",
+    "VI": "U.S. Virgin Islands",
 }
 
 
@@ -100,9 +121,10 @@ def add_measures(loans):
     loans["charged_off"] = loans["LoanStatus"] == "CHGOFF"
     loans["default_5yr"] = loans["charged_off"] & (loans["ChargeOffDate"] <= deadline)
     loans["loss_5yr"] = loans["GrossChargeOffAmount"].where(loans["default_5yr"], 0)
+    loans["defaulted_dollars"] = loans["GrossApproval"].where(loans["default_5yr"], 0)
 
     loans["Industry"] = loans["NaicsCode"].str[:2].map(SECTORS).fillna("Not reported")
-    loans["State"] = loans["ProjectState"].fillna("Not reported")
+    loans["State"] = loans["ProjectState"].map(STATES).fillna("Other or not reported")
     loans["Loan size"] = pd.cut(
         loans["GrossApproval"], SIZE_LIMITS, labels=SIZE_LABELS
     ).astype(object).fillna("Not reported")
@@ -117,6 +139,7 @@ def summarize(groups):
         charged_off_ever=("charged_off", "sum"),
         approved_dollars=("GrossApproval", "sum"),
         loss_dollars_5yr=("loss_5yr", "sum"),
+        defaulted_dollars=("defaulted_dollars", "sum"),
     ).round(0).astype("int64").reset_index()
 
 
@@ -157,13 +180,22 @@ def main():
          "approved_dollars", "loss_dollars_5yr"]
     ]
 
+    # One row per combination of industry, state and loan size, for the lookup.
+    lookup = pd.concat(
+        summarize(
+            mature[mature["fiscal_year"] >= start].groupby(["Industry", "State", "Loan size"])
+        ).assign(start_year=start)
+        for start in LOOKUP_START_YEARS
+    ).drop(columns="charged_off_ever")
+
     # Every breakdown must add back up to the same loans.
     for name, table in segments.groupby("dimension"):
         if table["loans"].sum() != len(mature):
             raise SystemExit(f"The {name} breakdown does not add up to the total.")
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    tables = {"sba_vintages": vintages, "sba_curves": curves, "sba_segments": segments}
+    tables = {"sba_vintages": vintages, "sba_curves": curves, "sba_segments": segments,
+              "sba_lookup": lookup}
     for name, table in tables.items():
         path = OUT_DIR / f"{name}.csv"
         table.to_csv(path, index=False, lineterminator="\n")

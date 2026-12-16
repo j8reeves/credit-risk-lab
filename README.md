@@ -2,13 +2,15 @@
 
 A Streamlit website for exploring credit risk, starting with defaults on SBA 7(a) small business loans.
 
-**Status:** the Small Business Loans tab is built. The other two are planned.
+**Status:** the SBA loan analysis is built. The company and credit cycle sections are planned.
 
-## Tabs
+## Sections
 
-- **Small Business Loans:** SBA 7(a) loan defaults
-- **Company Credit Snapshot:** planned, using SEC EDGAR filings
-- **Credit Cycle Monitor:** planned, using FRED economic data
+- **Lookup:** default and loss rates for an industry, state, and loan size
+- **Trends:** default rates by approval year and loan age
+- **Compare:** default rates by industry, state, loan size, or loan type
+- **About:** method, limitations, and source
+- **Planned:** Company Credit Snapshot (SEC EDGAR) and Credit Cycle Monitor (FRED)
 
 ## Method
 

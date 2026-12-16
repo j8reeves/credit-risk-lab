@@ -8,10 +8,12 @@ import streamlit as st
 
 DATA_DIR = Path(__file__).parent / "data" / "processed"
 SOURCE_URL = "https://data.sba.gov/dataset/7a-504-foia"
+CODE_URL = "https://github.com/j8reeves/credit-risk-lab"
 BLUE = "#338ced"
 GRAY = "rgba(128, 128, 128, 0.35)"
 MIN_LOANS = 1_000  # smaller groups give unreliable rates
 MAX_BARS = 15
+SMALL_SAMPLE = 100
 SIZE_ORDER = [
     "Up to $50K", "$50K to $150K", "$150K to $350K", "$350K to $1M", "Over $1M",
 ]
@@ -27,10 +29,103 @@ def show_chart(figure, height, key):
     st.plotly_chart(figure, width="stretch", key=key, config={"displayModeBar": False})
 
 
+def get_rates(table):
+    """Turn loan counts and dollars into the three rates the lookup shows."""
+    total = table[["loans", "defaults_5yr", "approved_dollars", "defaulted_dollars", "loss_dollars_5yr"]].sum()
+    return {
+        "loans": int(total["loans"]),
+        "default": total["defaults_5yr"] / total["loans"] if total["loans"] else None,
+        "severity": (
+            total["loss_dollars_5yr"] / total["defaulted_dollars"]
+            if total["defaulted_dollars"] else None
+        ),
+        "loss": (
+            total["loss_dollars_5yr"] / total["approved_dollars"]
+            if total["approved_dollars"] else None
+        ),
+    }
+
+
+def show_rate(column, label, rate, average, help_text):
+    if rate is None:
+        column.metric(label, "None", help=help_text)
+        return
+    delta = None if average is None else f"{(rate - average) * 100:+.1f} pts vs. average"
+    column.metric(label, f"{rate:.1%}", delta, delta_color="inverse", help=help_text)
+
+
+def show_lookup(lookup, last_year):
+    st.subheader("How have loans like this one performed?")
+
+    def options(column):
+        names = lookup[column].unique()
+        return ["All"] + sorted(name for name in names if "ot reported" not in name)
+
+    left, middle, right = st.columns(3)
+    choices = {
+        "Industry": left.selectbox("Industry", options("Industry"), key="lookup_industry"),
+        "State": middle.selectbox("State", options("State"), key="lookup_state"),
+        "Loan size": right.selectbox("Loan size", ["All"] + SIZE_ORDER, key="lookup_size"),
+    }
+    with_crisis = st.toggle(
+        "Include the 2008 crisis",
+        help=f"Off: loans approved in fiscal years 2010 to {last_year}. On: 2001 to {last_year}.",
+    )
+    start = 2001 if with_crisis else 2010
+
+    everyone = lookup[lookup["start_year"] == start]
+    similar = everyone
+    for column, choice in choices.items():
+        if choice != "All":
+            similar = similar[similar[column] == choice]
+    rates, average = get_rates(similar), get_rates(everyone)
+
+    if rates["loans"] == 0:
+        st.warning("No loans match. Try a broader choice.")
+        return
+
+    # Only compare with the average when there is a choice and enough loans.
+    narrowed = any(choice != "All" for choice in choices.values())
+    compare = narrowed and rates["loans"] >= SMALL_SAMPLE
+    shown_average = average if compare else dict.fromkeys(average)
+
+    with st.container(border=True):
+        columns = st.columns(3)
+        show_rate(
+            columns[0], "Default rate", rates["default"], shown_average["default"],
+            "Share of loans charged off within 5 years of approval.",
+        )
+        show_rate(
+            columns[1], "Loss severity", rates["severity"], shown_average["severity"],
+            "For loans that defaulted: dollars charged off, divided by dollars approved.",
+        )
+        show_rate(
+            columns[2], "Loss rate", rates["loss"], shown_average["loss"],
+            "For all loans: dollars charged off within 5 years, divided by dollars approved. "
+            "Large loans count more. Before recoveries and the SBA guarantee.",
+        )
+        st.caption(f"Based on {rates['loans']:,} loans approved in fiscal years {start} to {last_year}")
+
+    if rates["loans"] < SMALL_SAMPLE:
+        st.warning(
+            f"Only {rates['loans']:,} loans match, so these rates are unreliable. "
+            "Try a broader choice."
+        )
+    elif compare:
+        gap = round(rates["default"] * 100, 1) - round(average["default"] * 100, 1)
+        compared = "about as often as" if abs(gap) < 0.1 else (
+            "more often than" if gap > 0 else "less often than"
+        )
+        st.markdown(
+            f"Loans like this defaulted **{compared}** the average SBA 7(a) loan: "
+            f"{rates['default']:.1%}, compared with {average['default']:.1%}."
+        )
+
+
 def show_headlines(vintages):
     total = vintages.sum(numeric_only=True)
     columns = st.columns(4)
-    columns[0].metric("Funded loans analyzed", f"{total['loans'] / 1e6:.2f}M")
+    columns[0].metric("Loans analyzed", f"{total['loans'] / 1e6:.2f}M")
     columns[1].metric(
         "5-year default rate",
         f"{total['defaults_5yr'] / total['loans']:.1%}",
@@ -160,9 +255,9 @@ def show_breakdown(segments):
 
 def show_method(vintages):
     as_of = pd.to_datetime(vintages["as_of"].iloc[0])
-    with st.expander("How this is measured"):
-        st.markdown(
-            f"""
+    st.markdown(
+        f"""
+#### How this is measured
 - **Default** means the loan was charged off within 5 years of approval. Banks usually
   count a loan as defaulted at 90 or more days past due, but the SBA does not publish
   missed payments. Charge-offs come later, so these rates show recognized losses.
@@ -170,36 +265,38 @@ def show_method(vintages):
   September). Only years with a full 5 years of history are compared, so recent loans do
   not look safer just because they are new.
 - **Left out:** cancelled loans, loans not yet paid out, and exact duplicate rows.
+
+#### Limitations
+- **Losses are gross.** They do not subtract recoveries or the part the SBA guarantees.
 - **These are patterns, not causes.** For example, industries also differ in loan size.
+- **The past is not a forecast.** Results depend on the economy at the time.
 
-Source: [SBA 7(a) and 504 FOIA data]({SOURCE_URL}), as of {as_of:%B} {as_of.day}, {as_of.year}.
+#### Source
+[SBA 7(a) and 504 FOIA data]({SOURCE_URL}), as of {as_of:%B} {as_of.day}, {as_of.year}.
 This site is not affiliated with the SBA.
+
+Built by Justin Reeves. [View the code]({CODE_URL}).
 """
-        )
-
-
-st.set_page_config(page_title="Credit Risk Lab", layout="wide")
-st.title("Credit Risk Lab")
-
-loans_tab, company_tab, cycle_tab = st.tabs(
-    ["Small Business Loans", "Company Credit Snapshot", "Credit Cycle Monitor"]
-)
-
-with loans_tab:
-    vintage_table = load_table("sba_vintages")
-    st.markdown(
-        "How often do SBA 7(a) small business loans default, and which ones? Covers loans "
-        f"approved in fiscal years {vintage_table['fiscal_year'].min()} to "
-        f"{vintage_table['fiscal_year'].max()}."
     )
+
+
+st.set_page_config(page_title="Credit Risk Lab", layout="centered")
+st.title("Credit Risk Lab")
+st.caption("Historical performance of SBA 7(a) small business loans")
+
+vintage_table = load_table("sba_vintages")
+lookup_tab, trends_tab, compare_tab, about_tab = st.tabs(["Lookup", "Trends", "Compare", "About"])
+
+with lookup_tab:
+    show_lookup(load_table("sba_lookup"), vintage_table["fiscal_year"].max())
+
+with trends_tab:
     show_headlines(vintage_table)
     show_trend(vintage_table)
     show_curves(load_table("sba_curves"))
+
+with compare_tab:
     show_breakdown(load_table("sba_segments"))
+
+with about_tab:
     show_method(vintage_table)
-
-with company_tab:
-    st.caption("Planned: company credit measures from SEC EDGAR filings.")
-
-with cycle_tab:
-    st.caption("Planned: credit cycle indicators from FRED economic data.")
