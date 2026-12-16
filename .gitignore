@@ -1,0 +1,16 @@
+# Virtual environment (rebuilt from requirements.txt)
+.venv/
+
+# Large raw downloads
+data/raw/
+
+# Python cache files
+__pycache__/
+
+# macOS folder settings
+.DS_Store
+
+# Secrets such as API keys
+.env
+.env.*
+*.env
