@@ -2,6 +2,8 @@
 
 A Streamlit website for exploring credit risk, starting with defaults on SBA 7(a) small business loans.
 
+**Live site:** https://credit-risk-labs.streamlit.app/
+
 **Status:** the SBA loan analysis is built. The company and credit cycle sections are planned.
 
 ## Sections

@@ -29,6 +29,12 @@ def show_chart(figure, height, key):
     st.plotly_chart(figure, width="stretch", key=key, config={"displayModeBar": False})
 
 
+def show_download(table, name):
+    st.download_button(
+        "Download CSV", table.round(4).to_csv(index=False), f"{name}.csv", "text/csv", key=name
+    )
+
+
 def get_rates(table):
     """Turn loan counts and dollars into the three rates the lookup shows."""
     total = table[["loans", "defaults_5yr", "approved_dollars", "defaulted_dollars", "loss_dollars_5yr"]].sum()
@@ -169,6 +175,19 @@ def show_trend(vintages):
     figure.update_yaxes(tickformat=".0%", range=[0, peak["rate"] * 1.15])
     show_chart(figure, 340, "trend")
 
+    recent = vintages[vintages["fiscal_year"] >= 2010]
+    recent_rate = recent["defaults_5yr"].sum() / recent["loans"].sum()
+    st.markdown(
+        f"**Takeaway:** {peak['rate']:.1%} of loans approved in {peak['fiscal_year']:.0f} "
+        f"defaulted within 5 years, compared with {recent_rate:.1%} of loans approved "
+        f"from 2010 to {vintages['fiscal_year'].max()}."
+    )
+    show_download(
+        vintages[["fiscal_year", "loans", "defaults_5yr", "rate"]]
+        .rename(columns={"rate": "default_rate_5yr"}),
+        "default_rate_by_year",
+    )
+
 
 def show_curves(curves):
     st.subheader("How quickly each year's loans went bad")
@@ -195,6 +214,19 @@ def show_curves(curves):
     figure.update_xaxes(title="Years since approval", dtick=1, showgrid=False)
     figure.update_yaxes(tickformat=".0%", rangemode="tozero")
     show_chart(figure, 360, "curves")
+
+    # Compare at year 5, or at the latest age a newer vintage has reached.
+    age = min(5, vintage["years_since_approval"].max())
+    same_age = curves[curves["years_since_approval"] == age]
+    rate = same_age.loc[same_age["fiscal_year"] == chosen, "rate"].iloc[0]
+    average = same_age["defaults"].sum() / same_age["loans"].sum()
+    st.markdown(
+        f"**Takeaway:** {rate:.1%} of loans approved in {chosen} were charged off within "
+        f"{age} {'year' if age == 1 else 'years'}, compared with {average:.1%} across all years shown."
+    )
+    show_download(
+        curves.rename(columns={"rate": "cumulative_default_rate"}), "default_timing_curves"
+    )
 
 
 def show_breakdown(segments):
@@ -239,6 +271,15 @@ def show_breakdown(segments):
     figure.update_yaxes(autorange="reversed")
     show_chart(figure, 60 + 32 * len(bars), "breakdown")
 
+    known = table[~table["category"].str.contains("ot reported")]
+    if len(known) > 1:
+        high, low = known.loc[known["rate"].idxmax()], known.loc[known["rate"].idxmin()]
+        takeaway = (
+            f"**Takeaway:** the highest default rate was {high['rate']:.1%} "
+            f"({high['category']}) and the lowest was {low['rate']:.1%} ({low['category']})."
+        )
+        st.markdown(takeaway.replace("$", r"\$"))  # a plain $ would start a math formula
+
     with st.expander("See the numbers"):
         st.dataframe(
             table[["category", "loans", "defaults_5yr", "rate", "loss_rate"]],
@@ -251,6 +292,13 @@ def show_breakdown(segments):
                 "loss_rate": st.column_config.NumberColumn("5-year gross loss rate", format="percent"),
             },
         )
+    show_download(
+        table[["category", "loans", "defaults_5yr", "rate", "loss_rate"]].rename(
+            columns={"category": dimension.lower().replace(" ", "_"),
+                     "rate": "default_rate_5yr", "loss_rate": "gross_loss_rate_5yr"}
+        ),
+        "default_rate_comparison",
+    )
 
 
 def show_method(vintages):
