@@ -9,6 +9,8 @@ import streamlit as st
 DATA_DIR = Path(__file__).parent / "data" / "processed"
 SOURCE_URL = "https://data.sba.gov/dataset/7a-504-foia"
 CODE_URL = "https://github.com/j8reeves/credit-risk-lab"
+EMAIL = "reeves.457@osu.edu"
+LINKEDIN_URL = "https://www.linkedin.com/in/justinxreeves/"
 BLUE = "#338ced"
 GRAY = "rgba(128, 128, 128, 0.35)"
 MIN_LOANS = 1_000  # smaller groups give unreliable rates
@@ -301,23 +303,18 @@ def show_breakdown(segments):
     )
 
 
-def show_method(vintages):
+def show_about(vintages):
     as_of = pd.to_datetime(vintages["as_of"].iloc[0])
     st.markdown(
         f"""
 #### How this is measured
-- **Default** means the loan was charged off within 5 years of approval. Banks usually
-  count a loan as defaulted at 90 or more days past due, but the SBA does not publish
-  missed payments. Charge-offs come later, so these rates show recognized losses.
+- **Default** means the loan was charged off within 5 years of approval.
 - **Vintage analysis** groups loans by the fiscal year they were approved (October to
-  September). Only years with a full 5 years of history are compared, so recent loans do
-  not look safer just because they are new.
-- **Left out:** cancelled loans, loans not yet paid out, and exact duplicate rows.
+  September). Only years with a full 5 years of history are compared.
+- **Not included:** cancelled loans, loans not yet paid out, and exact duplicate rows.
 
 #### Limitations
 - **Losses are gross.** They do not subtract recoveries or the part the SBA guarantees.
-- **These are patterns, not causes.** For example, industries also differ in loan size.
-- **The past is not a forecast.** Results depend on the economy at the time.
 
 #### Source
 [SBA 7(a) and 504 FOIA data]({SOURCE_URL}), as of {as_of:%B} {as_of.day}, {as_of.year}.
@@ -326,6 +323,19 @@ This site is not affiliated with the SBA.
 Built by Justin Reeves. [View the code]({CODE_URL}).
 """
     )
+    with st.container(border=True):
+        st.markdown(
+            f"""
+#### About the builder
+Hi, my name is Justin Reeves, and I built this website to gain more insight into historical
+trends in the SBA small business loan space. I am always open to connecting with other
+people interested in credit, so feel free to reach out below.
+
+**Email:** [{EMAIL}](mailto:{EMAIL})
+
+**LinkedIn:** [linkedin.com/in/justinxreeves]({LINKEDIN_URL})
+"""
+        )
 
 
 st.set_page_config(page_title="Credit Risk Lab", layout="centered")
@@ -347,4 +357,4 @@ with compare_tab:
     show_breakdown(load_table("sba_segments"))
 
 with about_tab:
-    show_method(vintage_table)
+    show_about(vintage_table)
