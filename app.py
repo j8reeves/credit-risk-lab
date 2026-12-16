@@ -22,8 +22,14 @@ SIZE_ORDER = [
 
 
 @st.cache_data
+def read_table(path, last_changed):
+    """Read a table once. A new last_changed time makes the app read it again."""
+    return pd.read_csv(path)
+
+
 def load_table(name):
-    return pd.read_csv(DATA_DIR / f"{name}.csv")
+    path = DATA_DIR / f"{name}.csv"
+    return read_table(path, path.stat().st_mtime_ns)
 
 
 def show_chart(figure, height, key):
