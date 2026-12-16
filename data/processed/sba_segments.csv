@@ -1,0 +1,2566 @@
+dimension,category,fiscal_year,loans,defaults_5yr,approved_dollars,loss_dollars_5yr
+Industry,Administrative and waste services,1991,114,10,18225182,482426
+Industry,Agriculture,1991,223,8,43936770,689061
+Industry,Arts and recreation,1991,157,5,57728150,618084
+Industry,Company management,1991,1,0,400000,0
+Industry,Construction,1991,697,55,137043430,4812202
+Industry,Education,1991,1,0,400000,0
+Industry,Finance and insurance,1991,4,1,575000,135065
+Industry,Health care,1991,855,21,151987196,1695840
+Industry,Hotels and restaurants,1991,116,5,25335534,468096
+Industry,Information,1991,41,3,8728500,217276
+Industry,Manufacturing,1991,1041,79,302389391,10788031
+Industry,"Mining, oil and gas",1991,58,3,18422746,1291346
+Industry,Not reported,1991,8996,635,2213465207,74071542
+Industry,Other services,1991,934,49,204771397,7334953
+Industry,Professional services,1991,521,22,104609793,2361087
+Industry,Public administration,1991,4,0,1020000,0
+Industry,Real estate and rental,1991,122,11,23284610,776681
+Industry,Retail trade,1991,1643,145,281529305,12236198
+Industry,Transportation and warehousing,1991,36,4,9774500,500850
+Industry,Utilities,1991,11,0,3543300,0
+Industry,Wholesale trade,1991,749,41,227204247,6091372
+Industry,Administrative and waste services,1992,160,9,28106528,552778
+Industry,Agriculture,1992,393,3,103218400,112264
+Industry,Arts and recreation,1992,230,7,86317987,1087146
+Industry,Company management,1992,1,0,690000,0
+Industry,Construction,1992,987,43,201031441,6648738
+Industry,Education,1992,7,2,1170000,133281
+Industry,Finance and insurance,1992,9,1,1352500,208617
+Industry,Health care,1992,1100,19,216200765,1673774
+Industry,Hotels and restaurants,1992,168,5,42694183,175128
+Industry,Information,1992,76,3,17261550,1058837
+Industry,Manufacturing,1992,1327,69,417921269,11061773
+Industry,"Mining, oil and gas",1992,58,3,16448906,213523
+Industry,Not reported,1992,11481,591,3002203610,67954901
+Industry,Other services,1992,1110,48,230498097,5284846
+Industry,Professional services,1992,782,25,174524107,3926069
+Industry,Public administration,1992,9,0,1259500,0
+Industry,Real estate and rental,1992,111,8,20758985,562038
+Industry,Retail trade,1992,1966,163,335779182,11679832
+Industry,Transportation and warehousing,1992,190,3,37536737,213495
+Industry,Utilities,1992,7,0,2735500,0
+Industry,Wholesale trade,1992,986,47,300259340,8743375
+Industry,Administrative and waste services,1993,185,7,28428063,253214
+Industry,Agriculture,1993,526,8,145528785,857049
+Industry,Arts and recreation,1993,296,18,114922246,1240430
+Industry,Company management,1993,3,0,620000,0
+Industry,Construction,1993,989,39,194251535,3731648
+Industry,Education,1993,13,0,3566811,0
+Industry,Finance and insurance,1993,9,1,2685500,106535
+Industry,Health care,1993,1292,26,259183104,2473523
+Industry,Hotels and restaurants,1993,178,6,47981671,458304
+Industry,Information,1993,72,5,18048461,1345411
+Industry,Manufacturing,1993,1416,68,455239701,9347105
+Industry,"Mining, oil and gas",1993,63,2,15974800,5686
+Industry,Not reported,1993,12804,544,3423011649,54850692
+Industry,Other services,1993,1183,47,258547742,5219867
+Industry,Professional services,1993,849,33,186357107,3070142
+Industry,Public administration,1993,4,0,782200,0
+Industry,Real estate and rental,1993,127,6,25197996,548126
+Industry,Retail trade,1993,2135,158,391914175,11959754
+Industry,Transportation and warehousing,1993,184,2,36742866,29973
+Industry,Utilities,1993,10,0,3118400,0
+Industry,Wholesale trade,1993,1027,42,326769016,5166121
+Industry,Administrative and waste services,1994,236,17,34715981,1193390
+Industry,Agriculture,1994,679,8,191588249,1067353
+Industry,Arts and recreation,1994,335,26,106336412,2507927
+Industry,Company management,1994,3,0,1035000,0
+Industry,Construction,1994,1386,80,257143731,7694454
+Industry,Education,1994,7,1,3755000,60615
+Industry,Finance and insurance,1994,13,1,1585300,51160
+Industry,Health care,1994,1632,24,300475265,1314252
+Industry,Hotels and restaurants,1994,245,14,60513528,1753935
+Industry,Information,1994,118,13,17972229,767094
+Industry,Manufacturing,1994,1826,104,526766346,13343488
+Industry,"Mining, oil and gas",1994,67,6,20942051,761050
+Industry,Not reported,1994,18062,1216,4162208293,101206258
+Industry,Other services,1994,1712,74,346368980,5276148
+Industry,Professional services,1994,1184,52,219999189,3489181
+Industry,Public administration,1994,19,2,1700175,132864
+Industry,Real estate and rental,1994,182,13,36070778,638960
+Industry,Retail trade,1994,2926,289,459665776,17608013
+Industry,Transportation and warehousing,1994,172,4,36926362,453647
+Industry,Utilities,1994,19,1,5607800,33016
+Industry,Wholesale trade,1994,1301,72,405733129,7184370
+Industry,Administrative and waste services,1995,541,58,48162199,2183938
+Industry,Agriculture,1995,720,17,172616787,1155830
+Industry,Arts and recreation,1995,474,38,103741949,2841783
+Industry,Company management,1995,8,1,2372000,79201
+Industry,Construction,1995,2058,155,258428420,8498509
+Industry,Education,1995,25,2,6700782,54755
+Industry,Finance and insurance,1995,31,3,2727072,126471
+Industry,Health care,1995,2295,99,350519609,6467476
+Industry,Hotels and restaurants,1995,393,38,62971838,2850753
+Industry,Information,1995,372,35,43478843,1855212
+Industry,Manufacturing,1995,2324,155,453886367,14378539
+Industry,"Mining, oil and gas",1995,98,7,19799133,1073916
+Industry,Not reported,1995,27653,2509,4098773422,143510444
+Industry,Other services,1995,2634,167,387515809,10299204
+Industry,Professional services,1995,1851,121,238467151,6676086
+Industry,Public administration,1995,31,2,1953315,127012
+Industry,Real estate and rental,1995,311,34,34915740,1439413
+Industry,Retail trade,1995,4959,609,516517780,30689318
+Industry,Transportation and warehousing,1995,179,9,25652195,239734
+Industry,Utilities,1995,37,2,5722900,76092
+Industry,Wholesale trade,1995,1702,136,339699500,12844941
+Industry,Administrative and waste services,1996,463,30,43701794,1126610
+Industry,Agriculture,1996,364,10,77600347,542702
+Industry,Arts and recreation,1996,396,31,90729416,3019541
+Industry,Company management,1996,18,0,7090650,0
+Industry,Construction,1996,1665,113,213728773,6764402
+Industry,Education,1996,22,2,6786734,65773
+Industry,Finance and insurance,1996,24,2,2743253,50158
+Industry,Health care,1996,1985,74,361669265,8505092
+Industry,Hotels and restaurants,1996,355,22,72954894,1553732
+Industry,Information,1996,320,30,51344393,1973078
+Industry,Manufacturing,1996,1713,135,393848558,11445583
+Industry,"Mining, oil and gas",1996,88,6,18485241,131853
+Industry,Not reported,1996,22870,1924,3937189345,135609699
+Industry,Other services,1996,2394,170,378669537,12282114
+Industry,Professional services,1996,1522,86,227856323,6168594
+Industry,Public administration,1996,21,0,1638575,0
+Industry,Real estate and rental,1996,207,26,25828820,862927
+Industry,Retail trade,1996,3840,434,436778238,21292444
+Industry,Transportation and warehousing,1996,106,13,16697646,467442
+Industry,Utilities,1996,22,3,1684150,118413
+Industry,Wholesale trade,1996,1343,113,273955015,10295470
+Industry,Administrative and waste services,1997,419,29,44825912,1170923
+Industry,Agriculture,1997,381,13,93991387,1536837
+Industry,Arts and recreation,1997,426,38,117768795,3114273
+Industry,Company management,1997,21,0,8937432,0
+Industry,Construction,1997,1550,93,249243910,7318299
+Industry,Education,1997,22,1,9247870,23831
+Industry,Finance and insurance,1997,20,1,3313300,42668
+Industry,Health care,1997,2085,101,451583307,13169666
+Industry,Hotels and restaurants,1997,385,27,79524441,2349122
+Industry,Information,1997,291,22,57411513,1846448
+Industry,Manufacturing,1997,1828,105,488706624,14393132
+Industry,"Mining, oil and gas",1997,70,3,18852545,409148
+Industry,Not reported,1997,22209,1682,4657263634,140983070
+Industry,Other services,1997,2303,164,443219354,13255167
+Industry,Professional services,1997,1591,52,311998981,3282025
+Industry,Public administration,1997,21,1,3145000,79250
+Industry,Real estate and rental,1997,185,19,31055173,1226284
+Industry,Retail trade,1997,3527,356,480617430,23505264
+Industry,Transportation and warehousing,1997,89,7,20401594,800688
+Industry,Utilities,1997,37,3,6823457,53262
+Industry,Wholesale trade,1997,1362,76,344988710,8920033
+Industry,Administrative and waste services,1998,462,41,54195552,2372758
+Industry,Agriculture,1998,374,17,118071007,2209656
+Industry,Arts and recreation,1998,400,37,112464593,4549231
+Industry,Company management,1998,27,0,10441500,0
+Industry,Construction,1998,1376,82,238237283,8131705
+Industry,Education,1998,36,0,12849990,0
+Industry,Finance and insurance,1998,53,4,8307575,125159
+Industry,Health care,1998,1770,77,369980704,8346193
+Industry,Hotels and restaurants,1998,523,37,146573738,4256240
+Industry,Information,1998,257,30,48111772,2572282
+Industry,Manufacturing,1998,1698,104,471387245,16888377
+Industry,"Mining, oil and gas",1998,63,1,13807840,15650
+Industry,Not reported,1998,20427,1686,4456053309,164290881
+Industry,Other services,1998,2133,140,458656749,12554533
+Industry,Professional services,1998,1299,59,231899007,5438916
+Industry,Public administration,1998,16,1,1587600,22210
+Industry,Real estate and rental,1998,163,18,27805745,797357
+Industry,Retail trade,1998,3348,330,526841468,24016585
+Industry,Transportation and warehousing,1998,123,8,32081375,927087
+Industry,Utilities,1998,32,2,6795600,40449
+Industry,Wholesale trade,1998,1437,97,346100640,10779249
+Industry,Administrative and waste services,1999,638,40,80521805,2252252
+Industry,Agriculture,1999,391,21,130953256,2339854
+Industry,Arts and recreation,1999,469,38,150829023,4101544
+Industry,Company management,1999,21,0,7832763,0
+Industry,Construction,1999,1734,123,322002439,17028080
+Industry,Education,1999,87,3,18232900,829014
+Industry,Finance and insurance,1999,204,8,36441200,686729
+Industry,Health care,1999,1892,74,420790997,7577586
+Industry,Hotels and restaurants,1999,2318,179,828929730,25063203
+Industry,Information,1999,281,13,59382253,1437915
+Industry,Manufacturing,1999,2488,166,763138550,25920906
+Industry,"Mining, oil and gas",1999,70,3,15831100,56044
+Industry,Not reported,1999,15483,1355,3484544820,157390165
+Industry,Other services,1999,2759,155,611518615,14593484
+Industry,Professional services,1999,1578,83,307229434,8869855
+Industry,Public administration,1999,10,0,1795000,0
+Industry,Real estate and rental,1999,242,26,50067228,3997249
+Industry,Retail trade,1999,4376,403,844611465,41500127
+Industry,Transportation and warehousing,1999,328,29,80412576,4948940
+Industry,Utilities,1999,31,1,5079500,5754
+Industry,Wholesale trade,1999,1697,126,463386363,20664959
+Industry,Administrative and waste services,2000,677,39,100624100,2601502
+Industry,Agriculture,2000,289,6,94954655,326585
+Industry,Arts and recreation,2000,431,20,132342371,4255648
+Industry,Company management,2000,19,0,7110200,0
+Industry,Construction,2000,2027,113,365727105,9819510
+Industry,Education,2000,73,2,24170471,495836
+Industry,Finance and insurance,2000,318,8,69658333,407748
+Industry,Health care,2000,1747,52,395440301,5788061
+Industry,Hotels and restaurants,2000,2041,108,747152463,15910208
+Industry,Information,2000,253,12,60517688,2030776
+Industry,Manufacturing,2000,2229,144,715755307,20502937
+Industry,"Mining, oil and gas",2000,77,2,21516893,127961
+Industry,Not reported,2000,16856,1199,3859412600,151200783
+Industry,Other services,2000,2740,160,661983847,16497435
+Industry,Professional services,2000,1543,66,305514521,5554513
+Industry,Public administration,2000,8,0,682500,0
+Industry,Real estate and rental,2000,222,19,55911571,2071241
+Industry,Retail trade,2000,3968,289,797129976,31974550
+Industry,Transportation and warehousing,2000,251,21,67488988,2690066
+Industry,Utilities,2000,29,2,4731200,524525
+Industry,Wholesale trade,2000,1802,109,511543869,13555922
+Industry,Administrative and waste services,2001,1738,92,248312585,5026990
+Industry,Agriculture,2001,432,17,153764849,4830521
+Industry,Arts and recreation,2001,728,39,189213863,4004007
+Industry,Company management,2001,17,0,4102800,0
+Industry,Construction,2001,2621,154,495535277,13278081
+Industry,Education,2001,354,24,61952998,1505868
+Industry,Finance and insurance,2001,368,12,68924125,514578
+Industry,Health care,2001,2777,79,623214915,8126286
+Industry,Hotels and restaurants,2001,5117,319,1439587890,31994263
+Industry,Information,2001,589,41,110765503,5027168
+Industry,Manufacturing,2001,4205,233,1260935289,30921019
+Industry,"Mining, oil and gas",2001,73,6,20774420,279649
+Industry,Not reported,2001,63,9,18595185,1043145
+Industry,Other services,2001,3982,210,818615551,19612064
+Industry,Professional services,2001,2842,157,499132588,13124366
+Industry,Real estate and rental,2001,552,23,126403906,1925547
+Industry,Retail trade,2001,7561,532,1629062479,52848291
+Industry,Transportation and warehousing,2001,1015,101,191868409,7229014
+Industry,Utilities,2001,29,0,4914310,0
+Industry,Wholesale trade,2001,2257,137,584237884,15350144
+Industry,Administrative and waste services,2002,2197,159,307475508,13815134
+Industry,Agriculture,2002,535,36,206351479,7933254
+Industry,Arts and recreation,2002,908,47,261574730,3472407
+Industry,Company management,2002,12,0,4641500,0
+Industry,Construction,2002,3078,209,591021443,19161037
+Industry,Education,2002,422,25,73166381,1615714
+Industry,Finance and insurance,2002,504,16,88929502,857172
+Industry,Health care,2002,3608,101,868689937,8551148
+Industry,Hotels and restaurants,2002,6564,449,1930327275,41432444
+Industry,Information,2002,654,39,134694969,3005380
+Industry,Manufacturing,2002,4382,286,1318509801,30299603
+Industry,"Mining, oil and gas",2002,86,3,25268604,319168
+Industry,Other services,2002,5005,306,1086929189,22912645
+Industry,Professional services,2002,3722,181,581067823,11799297
+Industry,Real estate and rental,2002,675,27,178182709,3120460
+Industry,Retail trade,2002,8846,720,1974502547,55310908
+Industry,Transportation and warehousing,2002,1295,92,205331100,3649411
+Industry,Utilities,2002,33,0,5891105,0
+Industry,Wholesale trade,2002,2658,215,725321260,19763515
+Industry,Administrative and waste services,2003,3310,262,292076301,8431946
+Industry,Agriculture,2003,452,12,129318797,2177956
+Industry,Arts and recreation,2003,1151,117,199109853,7952387
+Industry,Company management,2003,18,0,4523300,0
+Industry,Construction,2003,3958,297,529779018,17026383
+Industry,Education,2003,663,50,78342779,1943136
+Industry,Finance and insurance,2003,851,44,108883926,1733581
+Industry,Health care,2003,4519,197,886594984,12047397
+Industry,Hotels and restaurants,2003,7469,579,1782164093,42206555
+Industry,Information,2003,925,94,107346813,2196718
+Industry,Manufacturing,2003,5557,388,1131230056,27012691
+Industry,"Mining, oil and gas",2003,84,4,23223523,395764
+Industry,Other services,2003,6585,498,974072112,24753050
+Industry,Professional services,2003,5881,400,639126639,13413123
+Industry,Public administration,2003,2,1,200000,70000
+Industry,Real estate and rental,2003,1081,80,157001507,3028407
+Industry,Retail trade,2003,11173,1000,1810203493,51280314
+Industry,Transportation and warehousing,2003,1733,160,185851098,7579970
+Industry,Utilities,2003,44,1,4192600,90874
+Industry,Wholesale trade,2003,3652,325,644732667,15066351
+Industry,Administrative and waste services,2004,4008,369,387938490,12978946
+Industry,Agriculture,2004,488,15,147197900,1761093
+Industry,Arts and recreation,2004,1502,164,261247497,10380195
+Industry,Company management,2004,9,0,1290350,0
+Industry,Construction,2004,5667,452,679589551,25461641
+Industry,Education,2004,744,67,87860829,3383563
+Industry,Finance and insurance,2004,1130,113,133654500,3710682
+Industry,Health care,2004,5139,250,1116856169,18178346
+Industry,Hotels and restaurants,2004,8631,770,1969164980,60552267
+Industry,Information,2004,1283,158,131240912,6443813
+Industry,Manufacturing,2004,6148,506,1308407224,39148451
+Industry,"Mining, oil and gas",2004,111,5,23289020,171268
+Industry,Other services,2004,7448,713,1168051789,38189978
+Industry,Professional services,2004,6726,506,754225560,18281894
+Industry,Public administration,2004,7,0,199000,0
+Industry,Real estate and rental,2004,1397,123,217714513,4863970
+Industry,Retail trade,2004,13871,1596,2343697423,76984354
+Industry,Transportation and warehousing,2004,2246,208,268851406,7959435
+Industry,Utilities,2004,79,9,14941738,1172816
+Industry,Wholesale trade,2004,4648,578,755156825,27663905
+Industry,Administrative and waste services,2005,4806,702,427658876,30494229
+Industry,Agriculture,2005,481,38,134390079,3280032
+Industry,Arts and recreation,2005,1752,231,292150627,16007832
+Industry,Company management,2005,19,1,4012400,100000
+Industry,Construction,2005,8172,1086,866027787,52824481
+Industry,Education,2005,1009,118,116992250,4606766
+Industry,Finance and insurance,2005,1368,238,144390067,8966927
+Industry,Health care,2005,5747,396,1212463053,27145077
+Industry,Hotels and restaurants,2005,9580,1195,2097842979,106578746
+Industry,Information,2005,1655,323,176777436,11602073
+Industry,Manufacturing,2005,6879,741,1431548113,58421419
+Industry,"Mining, oil and gas",2005,139,7,36589299,358021
+Industry,Other services,2005,8742,1100,1294623717,60282522
+Industry,Professional services,2005,8125,939,914429131,40199795
+Industry,Public administration,2005,16,1,846900,2542
+Industry,Real estate and rental,2005,1713,243,249212979,12874850
+Industry,Retail trade,2005,16075,2434,2675122897,136845043
+Industry,Transportation and warehousing,2005,3002,488,302324100,20208959
+Industry,Utilities,2005,67,3,10557000,132066
+Industry,Wholesale trade,2005,5078,852,818891086,42775850
+Industry,Administrative and waste services,2006,4812,1123,396473241,47271378
+Industry,Agriculture,2006,462,48,122701562,2207117
+Industry,Arts and recreation,2006,1764,416,255120755,31673035
+Industry,Company management,2006,23,6,5182400,302401
+Industry,Construction,2006,9649,2415,878516357,115101732
+Industry,Education,2006,999,196,102309854,12697624
+Industry,Finance and insurance,2006,1491,448,162848339,20694675
+Industry,Health care,2006,5482,621,1185572466,42483788
+Industry,Hotels and restaurants,2006,9718,1905,2195813020,183433261
+Industry,Information,2006,1524,387,141051770,14856311
+Industry,Manufacturing,2006,6408,1191,1315406618,97469706
+Industry,"Mining, oil and gas",2006,147,10,37113517,1288922
+Industry,Other services,2006,8805,1822,1210289841,98309580
+Industry,Professional services,2006,8632,1775,919064678,85200689
+Industry,Public administration,2006,25,5,2127200,301096
+Industry,Real estate and rental,2006,2132,676,265742840,36723354
+Industry,Retail trade,2006,15653,3813,2500029378,228561373
+Industry,Transportation and warehousing,2006,3752,1046,296356784,36881306
+Industry,Utilities,2006,62,11,4757600,324449
+Industry,Wholesale trade,2006,5025,1369,754480916,92137769
+Industry,Administrative and waste services,2007,4878,1432,427393678,66258384
+Industry,Agriculture,2007,383,41,77272873,1675715
+Industry,Arts and recreation,2007,1838,494,280472145,30355835
+Industry,Company management,2007,19,5,1794600,180475
+Industry,Construction,2007,9666,3077,862764329,156398370
+Industry,Education,2007,1118,319,129901450,17423010
+Industry,Finance and insurance,2007,1727,632,139838985,24874447
+Industry,Health care,2007,5513,800,1133296801,60860066
+Industry,Hotels and restaurants,2007,9836,2316,2177125633,251082927
+Industry,Information,2007,1554,456,168812810,22153654
+Industry,Manufacturing,2007,6297,1491,1217934737,120970514
+Industry,"Mining, oil and gas",2007,171,26,27743763,1633066
+Industry,Other services,2007,8819,2336,1198118615,137369555
+Industry,Professional services,2007,9143,2382,918566023,113100467
+Industry,Public administration,2007,22,7,601000,148335
+Industry,Real estate and rental,2007,2694,1055,268904196,46795081
+Industry,Retail trade,2007,15593,4510,2506277052,290935372
+Industry,Transportation and warehousing,2007,4065,1348,314991932,53902360
+Industry,Utilities,2007,68,15,9955750,669977
+Industry,Wholesale trade,2007,4858,1579,716657694,91580983
+Industry,Administrative and waste services,2008,3095,691,332905716,34469222
+Industry,Agriculture,2008,334,34,84760782,2337465
+Industry,Arts and recreation,2008,1535,316,279033702,26557387
+Industry,Company management,2008,13,3,3207400,285046
+Industry,Construction,2008,6187,1461,722576433,82557346
+Industry,Education,2008,844,180,118588528,13637628
+Industry,Finance and insurance,2008,995,280,107984514,10514451
+Industry,Health care,2008,4668,466,1173885557,35806400
+Industry,Hotels and restaurants,2008,7590,1428,2003009057,148443955
+Industry,Information,2008,1021,265,129363038,12383924
+Industry,Manufacturing,2008,4513,815,1039149963,65251467
+Industry,"Mining, oil and gas",2008,138,15,41358409,1284928
+Industry,Other services,2008,6276,1266,1033455668,75517774
+Industry,Professional services,2008,6909,1615,964976800,81073500
+Industry,Public administration,2008,16,4,455200,211738
+Industry,Real estate and rental,2008,1459,403,199786544,17596505
+Industry,Retail trade,2008,10410,2415,1968194780,157975638
+Industry,Transportation and warehousing,2008,2434,623,247920502,26147139
+Industry,Utilities,2008,52,14,4027700,580115
+Industry,Wholesale trade,2008,3118,807,645794011,60310481
+Industry,Administrative and waste services,2009,1656,155,240982586,9412611
+Industry,Agriculture,2009,600,29,172445312,2581327
+Industry,Arts and recreation,2009,721,67,150525430,4841007
+Industry,Company management,2009,8,0,3761600,0
+Industry,Construction,2009,3679,353,572240130,21334759
+Industry,Education,2009,499,50,79527812,2736028
+Industry,Finance and insurance,2009,600,43,74960912,1435954
+Industry,Health care,2009,3620,137,987332689,11909012
+Industry,Hotels and restaurants,2009,4203,337,1248772110,32074244
+Industry,Information,2009,579,56,102706617,3534496
+Industry,Manufacturing,2009,3181,254,958878100,24384706
+Industry,"Mining, oil and gas",2009,95,9,35145182,1825597
+Industry,Not reported,2009,1,0,75000,0
+Industry,Other services,2009,3272,292,621764581,14462433
+Industry,Professional services,2009,4147,354,708537975,13933974
+Industry,Public administration,2009,7,5,275000,167077
+Industry,Real estate and rental,2009,733,70,180141100,2881824
+Industry,Retail trade,2009,5810,552,1246707816,29748857
+Industry,Transportation and warehousing,2009,1315,135,198818566,10024578
+Industry,Utilities,2009,30,6,8505768,185318
+Industry,Wholesale trade,2009,1873,168,546235993,20768566
+Industry,Administrative and waste services,2010,1829,86,281662100,5071619
+Industry,Agriculture,2010,760,19,315402700,2573740
+Industry,Arts and recreation,2010,695,34,186270100,1580158
+Industry,Company management,2010,8,0,5096300,0
+Industry,Construction,2010,3874,224,669242700,19042334
+Industry,Education,2010,572,20,109583800,676967
+Industry,Finance and insurance,2010,647,27,108561600,797987
+Industry,Health care,2010,4426,110,1243556600,11185064
+Industry,Hotels and restaurants,2010,4382,250,1401791300,21187614
+Industry,Information,2010,556,27,109404900,1019188
+Industry,Manufacturing,2010,3529,150,1223954000,17657473
+Industry,"Mining, oil and gas",2010,109,1,49778000,142463
+Industry,Not reported,2010,1,1,30000,29784
+Industry,Other services,2010,3421,180,762279300,11053251
+Industry,Professional services,2010,4472,193,857650800,10616529
+Industry,Public administration,2010,6,1,821600,26695
+Industry,Real estate and rental,2010,803,30,232696000,2766295
+Industry,Retail trade,2010,6118,412,1647377000,30040268
+Industry,Transportation and warehousing,2010,1394,65,242787100,4016763
+Industry,Utilities,2010,45,1,13293500,21740
+Industry,Wholesale trade,2010,2262,122,723506300,9945761
+Industry,Administrative and waste services,2011,1949,67,409752600,8195191
+Industry,Agriculture,2011,976,23,558490100,3770062
+Industry,Arts and recreation,2011,1001,44,383536000,4586408
+Industry,Company management,2011,27,0,11346400,0
+Industry,Construction,2011,4233,187,912102200,26746615
+Industry,Education,2011,573,29,133916700,2495970
+Industry,Finance and insurance,2011,594,21,161886900,1941721
+Industry,Health care,2011,4801,96,1757084900,10451999
+Industry,Hotels and restaurants,2011,5498,272,2655967900,33447880
+Industry,Information,2011,650,18,191874300,615240
+Industry,Manufacturing,2011,4386,121,2162568200,19056119
+Industry,"Mining, oil and gas",2011,133,2,71484400,224293
+Industry,Other services,2011,3635,123,1054288900,10813994
+Industry,Professional services,2011,4873,146,1216717700,15995250
+Industry,Public administration,2011,5,3,3885000,190838
+Industry,Real estate and rental,2011,973,22,562923300,3004863
+Industry,Retail trade,2011,6784,321,2264359600,29081431
+Industry,Transportation and warehousing,2011,1658,58,406183800,4045400
+Industry,Utilities,2011,30,0,16006300,0
+Industry,Wholesale trade,2011,2807,112,1267562600,17445455
+Industry,Administrative and waste services,2012,1628,56,357246500,7107902
+Industry,Agriculture,2012,607,9,275589800,606874
+Industry,Arts and recreation,2012,959,27,400830100,2488369
+Industry,Company management,2012,15,0,6064200,0
+Industry,Construction,2012,3835,139,762639400,15601517
+Industry,Education,2012,438,24,107887400,5078676
+Industry,Finance and insurance,2012,528,4,167679300,105117
+Industry,Health care,2012,3996,79,1495170700,13975406
+Industry,Hotels and restaurants,2012,4795,210,2187056600,24170710
+Industry,Information,2012,502,20,147703600,547381
+Industry,Manufacturing,2012,3440,84,1585214700,13037643
+Industry,"Mining, oil and gas",2012,167,5,83663200,453436
+Industry,Not reported,2012,1,1,50000,47556
+Industry,Other services,2012,3364,106,914379200,6304083
+Industry,Professional services,2012,4096,103,1034768700,9069163
+Industry,Public administration,2012,7,0,697500,0
+Industry,Real estate and rental,2012,781,8,415859500,1651506
+Industry,Retail trade,2012,5744,248,1933906200,23807255
+Industry,Transportation and warehousing,2012,1514,51,343973600,3813869
+Industry,Utilities,2012,33,1,16549000,41777
+Industry,Wholesale trade,2012,2404,100,983308500,16441416
+Industry,Administrative and waste services,2013,1681,44,369100800,4270103
+Industry,Agriculture,2013,669,12,330695900,1196866
+Industry,Arts and recreation,2013,1076,47,453900000,4095521
+Industry,Company management,2013,18,0,5675400,0
+Industry,Construction,2013,3885,127,797303900,12978034
+Industry,Education,2013,527,14,152022400,789056
+Industry,Finance and insurance,2013,576,7,203347600,344133
+Industry,Health care,2013,3823,78,1615106700,12433718
+Industry,Hotels and restaurants,2013,5460,184,2929586700,22923345
+Industry,Information,2013,511,12,171541500,1078849
+Industry,Manufacturing,2013,3498,102,1849411400,20965285
+Industry,"Mining, oil and gas",2013,122,4,60483600,687876
+Industry,Other services,2013,3607,95,1148334600,7427319
+Industry,Professional services,2013,4025,116,1143410000,14963050
+Industry,Public administration,2013,10,0,2030000,0
+Industry,Real estate and rental,2013,821,9,437253400,837585
+Industry,Retail trade,2013,5765,201,2230374600,20926125
+Industry,Transportation and warehousing,2013,1779,85,382827000,4503784
+Industry,Utilities,2013,30,0,9346900,0
+Industry,Wholesale trade,2013,2502,104,1163113200,11484080
+Industry,Administrative and waste services,2014,2060,70,452680200,4811128
+Industry,Agriculture,2014,741,14,421857300,2593471
+Industry,Arts and recreation,2014,1250,61,537458600,6353051
+Industry,Company management,2014,25,1,9261900,79849
+Industry,Construction,2014,4727,166,935586700,14124949
+Industry,Education,2014,594,17,193178800,1035961
+Industry,Finance and insurance,2014,747,11,246453900,489459
+Industry,Health care,2014,4243,74,1850962300,9835104
+Industry,Hotels and restaurants,2014,6077,230,3140008600,33893332
+Industry,Information,2014,541,24,160972600,3360920
+Industry,Manufacturing,2014,3766,106,1806449200,13985760
+Industry,"Mining, oil and gas",2014,174,8,95195900,2328280
+Industry,Other services,2014,4082,149,1298374900,13320138
+Industry,Professional services,2014,4463,147,1246805000,15985494
+Industry,Public administration,2014,9,0,663000,0
+Industry,Real estate and rental,2014,968,23,459385500,1958518
+Industry,Retail trade,2014,6274,251,2304812700,25031547
+Industry,Transportation and warehousing,2014,2577,139,428612800,8608284
+Industry,Utilities,2014,46,2,16088700,77940
+Industry,Wholesale trade,2014,2544,118,1239806100,24598393
+Industry,Administrative and waste services,2015,2565,94,555211000,7293383
+Industry,Agriculture,2015,996,21,718200400,2144134
+Industry,Arts and recreation,2015,1596,65,634682500,6505449
+Industry,Company management,2015,28,0,10561100,0
+Industry,Construction,2015,5863,206,1112817800,28782802
+Industry,Education,2015,718,26,235688600,1542728
+Industry,Finance and insurance,2015,911,23,323381300,2470504
+Industry,Health care,2015,4970,135,2267409300,17430699
+Industry,Hotels and restaurants,2015,6993,294,3676722600,42567254
+Industry,Information,2015,698,32,208623900,1725340
+Industry,Manufacturing,2015,4219,128,2075030800,18688532
+Industry,"Mining, oil and gas",2015,142,4,68113800,1325244
+Industry,Other services,2015,5057,226,1550128100,21266974
+Industry,Professional services,2015,5474,230,1456197400,22538615
+Industry,Public administration,2015,14,1,1271500,24882
+Industry,Real estate and rental,2015,1258,28,605656900,2006202
+Industry,Retail trade,2015,7555,314,2834880300,37412670
+Industry,Transportation and warehousing,2015,3371,194,540961500,7066219
+Industry,Utilities,2015,30,1,5971100,25967
+Industry,Wholesale trade,2015,2914,110,1433172200,17277324
+Industry,Administrative and waste services,2016,2764,116,623207600,9188675
+Industry,Agriculture,2016,1032,15,692435500,3261586
+Industry,Arts and recreation,2016,1796,81,784033900,9215473
+Industry,Company management,2016,51,0,20995900,0
+Industry,Construction,2016,6029,234,1230061400,21404230
+Industry,Education,2016,822,36,272368100,2686568
+Industry,Finance and insurance,2016,1123,25,434666900,4336480
+Industry,Health care,2016,5198,115,2541878200,13830076
+Industry,Hotels and restaurants,2016,7464,303,4051691800,42817702
+Industry,Information,2016,621,33,204583000,3093791
+Industry,Manufacturing,2016,4229,125,2042613000,19771380
+Industry,"Mining, oil and gas",2016,126,5,57975300,600365
+Industry,Other services,2016,5139,195,1624589743,18673851
+Industry,Professional services,2016,5728,204,1563588600,20194207
+Industry,Public administration,2016,6,0,2071000,0
+Industry,Real estate and rental,2016,1282,31,683548900,3977411
+Industry,Retail trade,2016,7507,331,2869800700,37718676
+Industry,Transportation and warehousing,2016,3152,205,547152300,12854227
+Industry,Utilities,2016,49,1,16668500,13722
+Industry,Wholesale trade,2016,2627,135,1331375100,21124965
+Industry,Administrative and waste services,2017,2773,137,633689500,12155922
+Industry,Agriculture,2017,814,12,577591700,1054371
+Industry,Arts and recreation,2017,1950,107,833559300,16267964
+Industry,Company management,2017,62,0,47429900,0
+Industry,Construction,2017,6182,319,1301967900,35082121
+Industry,Education,2017,787,39,309272400,3702751
+Industry,Finance and insurance,2017,1105,27,491977500,1986810
+Industry,Health care,2017,4917,118,2603630000,18556948
+Industry,Hotels and restaurants,2017,7770,309,4589832000,50545584
+Industry,Information,2017,590,22,207275200,2215953
+Industry,Manufacturing,2017,4048,119,2036993400,23190858
+Industry,"Mining, oil and gas",2017,152,8,62061500,298918
+Industry,Other services,2017,5209,241,1917406100,23379377
+Industry,Professional services,2017,5253,207,1705038400,20921738
+Industry,Public administration,2017,10,1,2622200,102273
+Industry,Real estate and rental,2017,1301,50,720756300,5631226
+Industry,Retail trade,2017,7341,341,3008002300,40363657
+Industry,Transportation and warehousing,2017,3135,204,653923100,18225441
+Industry,Utilities,2017,48,3,13787200,387270
+Industry,Wholesale trade,2017,2615,148,1330849900,20338537
+Industry,Administrative and waste services,2018,2621,147,635468400,11739018
+Industry,Agriculture,2018,740,10,518323500,1845078
+Industry,Arts and recreation,2018,1883,100,888049800,18942164
+Industry,Company management,2018,51,1,37265800,315301
+Industry,Construction,2018,6313,355,1438808000,33501474
+Industry,Education,2018,856,53,357850100,5291401
+Industry,Finance and insurance,2018,1063,32,414634500,5946511
+Industry,Health care,2018,4467,124,2382147000,20369800
+Industry,Hotels and restaurants,2018,7707,335,4677746000,47724608
+Industry,Information,2018,569,22,183706700,1704510
+Industry,Manufacturing,2018,3708,128,1983441300,17330880
+Industry,"Mining, oil and gas",2018,133,4,85544200,127903
+Industry,Other services,2018,4987,237,1983533000,21964439
+Industry,Professional services,2018,4878,215,1523244100,22192234
+Industry,Public administration,2018,11,1,4945500,48732
+Industry,Real estate and rental,2018,1251,41,683173700,4389303
+Industry,Retail trade,2018,6699,317,2896223600,38160529
+Industry,Transportation and warehousing,2018,3659,258,805678900,21525592
+Industry,Utilities,2018,57,1,16714100,9858
+Industry,Wholesale trade,2018,2519,139,1290760500,16106451
+Industry,Administrative and waste services,2019,2284,109,648142600,10221097
+Industry,Agriculture,2019,470,2,228966900,59421
+Industry,Arts and recreation,2019,1834,99,858252000,20237452
+Industry,Company management,2019,27,0,19404100,0
+Industry,Construction,2019,5225,253,1344700300,25422203
+Industry,Education,2019,797,42,318358400,5167892
+Industry,Finance and insurance,2019,860,24,373954400,2709987
+Industry,Health care,2019,3855,93,2238939800,17467812
+Industry,Hotels and restaurants,2019,6484,228,4090043400,46899527
+Industry,Information,2019,417,9,180861800,2535858
+Industry,Manufacturing,2019,3127,77,1823048400,15278189
+Industry,"Mining, oil and gas",2019,115,1,90005000,3474
+Industry,Other services,2019,4330,167,1917049500,19677912
+Industry,Professional services,2019,4041,166,1412700600,22553567
+Industry,Public administration,2019,3,0,3873000,0
+Industry,Real estate and rental,2019,1003,29,549744600,5613548
+Industry,Retail trade,2019,5814,220,2669051300,32595914
+Industry,Transportation and warehousing,2019,2921,158,677614100,12966641
+Industry,Utilities,2019,34,0,14489300,0
+Industry,Wholesale trade,2019,2017,102,1091862400,21151688
+Industry,Administrative and waste services,2020,2021,79,753514000,14066030
+Industry,Agriculture,2020,446,7,235905900,254763
+Industry,Arts and recreation,2020,1125,43,536610700,10379176
+Industry,Company management,2020,17,0,14443100,0
+Industry,Construction,2020,4380,156,1516738100,20697200
+Industry,Education,2020,477,14,227583400,2098755
+Industry,Finance and insurance,2020,889,16,538330600,3221294
+Industry,Health care,2020,3165,51,2000240200,11263514
+Industry,Hotels and restaurants,2020,4637,102,3273485500,10813417
+Industry,Information,2020,373,5,227204500,1774292
+Industry,Manufacturing,2020,2585,43,1723750800,8841261
+Industry,"Mining, oil and gas",2020,69,0,43044400,0
+Industry,Other services,2020,3258,92,1647659400,11529388
+Industry,Professional services,2020,3191,69,1364494800,9770249
+Industry,Public administration,2020,7,0,4428700,0
+Industry,Real estate and rental,2020,944,17,655114700,8064986
+Industry,Retail trade,2020,4758,109,2876770100,19474209
+Industry,Transportation and warehousing,2020,2453,84,727075700,9488667
+Industry,Utilities,2020,58,1,22448100,14864
+Industry,Wholesale trade,2020,1590,53,1113830800,9766582
+Industry,Administrative and waste services,2021,2421,90,1025865900,20989210
+Industry,Agriculture,2021,717,12,496487900,591146
+Industry,Arts and recreation,2021,1171,29,752997600,3327975
+Industry,Company management,2021,46,0,36929700,0
+Industry,Construction,2021,4638,164,2275292700,21943288
+Industry,Education,2021,565,18,335297300,1550390
+Industry,Finance and insurance,2021,1059,16,728146700,2736916
+Industry,Health care,2021,4531,80,3691120800,12446012
+Industry,Hotels and restaurants,2021,5560,124,5550813700,25701285
+Industry,Information,2021,403,8,290685500,422661
+Industry,Manufacturing,2021,3316,55,2866251200,23054811
+Industry,"Mining, oil and gas",2021,106,0,105416900,0
+Industry,Other services,2021,3895,79,2497886900,12158164
+Industry,Professional services,2021,3769,99,2165540700,17290548
+Industry,Public administration,2021,10,0,6948900,0
+Industry,Real estate and rental,2021,1369,25,1181462200,3563008
+Industry,Retail trade,2021,6604,162,5119545000,29929666
+Industry,Transportation and warehousing,2021,2847,153,1153274100,18667158
+Industry,Utilities,2021,80,4,46290300,444473
+Industry,Wholesale trade,2021,2042,58,1851394400,15360721
+State,AK,1991,71,0,15302757,0
+State,AL,1991,252,30,59056733,2707519
+State,AR,1991,99,6,26423625,770964
+State,AS,1991,1,0,500000,0
+State,AZ,1991,222,11,60928406,900997
+State,CA,1991,3146,290,1034522043,51568462
+State,CO,1991,362,17,84891417,905201
+State,CT,1991,66,7,17406800,1063364
+State,DC,1991,12,1,3450900,228022
+State,DE,1991,38,4,5801700,387112
+State,FL,1991,352,32,90140964,3085944
+State,GA,1991,401,35,137079615,4560563
+State,GU,1991,7,0,660310,0
+State,HI,1991,53,0,6962688,0
+State,IA,1991,487,27,64517493,1503483
+State,ID,1991,226,8,35820319,209469
+State,IL,1991,492,48,112184055,5777875
+State,IN,1991,213,19,43074037,2495298
+State,KS,1991,388,39,64741309,3615345
+State,KY,1991,215,13,46067271,1400446
+State,LA,1991,115,10,26942225,623180
+State,MA,1991,220,16,36150241,1497527
+State,MD,1991,132,8,23551570,488461
+State,ME,1991,141,12,29622300,756118
+State,MI,1991,205,7,54966576,799339
+State,MN,1991,287,22,72130661,1775310
+State,MO,1991,485,26,82712378,2260701
+State,MP,1991,2,0,400000,0
+State,MS,1991,124,7,20151236,392156
+State,MT,1991,356,18,58755718,871936
+State,NC,1991,174,12,35159725,604764
+State,ND,1991,180,6,31618027,323467
+State,NE,1991,181,5,25073697,192360
+State,NH,1991,148,8,26089121,489155
+State,NJ,1991,207,9,53833200,601897
+State,NM,1991,175,8,33527101,409708
+State,NV,1991,129,11,24309435,992675
+State,NY,1991,912,65,181814135,4970567
+State,OH,1991,384,21,78867693,1920204
+State,OK,1991,199,8,47085593,863623
+State,OR,1991,210,5,39624169,765157
+State,PA,1991,362,13,68575014,777549
+State,PR,1991,171,1,29310900,45889
+State,RI,1991,44,8,10074000,626196
+State,SC,1991,109,6,31124492,535619
+State,SD,1991,222,12,30927325,993316
+State,TN,1991,223,9,65237532,1055741
+State,TQ,1991,1,0,150000,0
+State,TX,1991,1377,91,332194777,9526832
+State,UT,1991,222,6,43946943,424077
+State,VA,1991,142,17,37427704,2515991
+State,VI,1991,9,0,1258504,0
+State,VT,1991,225,14,36291984,753778
+State,WA,1991,537,21,112496456,1606157
+State,WI,1991,442,15,113341206,2080376
+State,WV,1991,84,9,17068072,724441
+State,WY,1991,85,4,13032106,125778
+State,AK,1992,131,5,39700710,287018
+State,AL,1992,391,38,90052398,4495197
+State,AR,1992,168,6,45187720,973636
+State,AZ,1992,203,3,57600750,198815
+State,CA,1992,3428,231,1180855134,42286026
+State,CO,1992,551,19,136557504,1646471
+State,CT,1992,157,6,62227943,523781
+State,DC,1992,19,2,5180145,146770
+State,DE,1992,45,0,11189250,0
+State,FL,1992,456,23,125735456,2120659
+State,GA,1992,567,28,204361655,3765485
+State,GU,1992,4,0,390000,0
+State,HI,1992,66,4,9565840,399601
+State,IA,1992,589,31,91300296,2092336
+State,ID,1992,259,6,49401171,281904
+State,IL,1992,546,49,143134759,6118251
+State,IN,1992,256,11,53589060,1290144
+State,KS,1992,606,48,102762203,3914327
+State,KY,1992,103,3,29292930,163773
+State,LA,1992,214,10,58740782,1041895
+State,MA,1992,382,17,78823738,1864574
+State,MD,1992,138,10,26163977,930129
+State,ME,1992,239,16,55596250,2398067
+State,MI,1992,257,2,73609841,109691
+State,MN,1992,371,8,97017409,1434781
+State,MO,1992,651,38,123195075,2549849
+State,MS,1992,251,15,57545777,941392
+State,MT,1992,421,6,74094275,536307
+State,NC,1992,262,13,58934912,760925
+State,ND,1992,245,10,39122815,398236
+State,NE,1992,284,8,48510074,588224
+State,NH,1992,369,23,78274050,2490572
+State,NJ,1992,284,11,82318750,2007589
+State,NM,1992,216,8,57822354,324514
+State,NV,1992,117,6,23970101,435939
+State,NY,1992,1248,56,226646542,3918470
+State,OH,1992,424,9,93034657,707851
+State,OK,1992,243,5,57831596,524108
+State,OR,1992,232,2,52421488,247944
+State,PA,1992,480,11,97877421,1503758
+State,PR,1992,313,6,52088536,755702
+State,RI,1992,91,8,17936090,969598
+State,SC,1992,118,6,36682181,548443
+State,SD,1992,285,13,47306769,883107
+State,TN,1992,286,14,82509023,1230954
+State,TQ,1992,2,0,150000,0
+State,TX,1992,2004,118,489386776,10885239
+State,UT,1992,292,8,65803590,640958
+State,VA,1992,200,9,56904933,1553480
+State,VI,1992,10,0,3196000,0
+State,VT,1992,283,18,48791084,1180053
+State,WA,1992,673,21,146693448,1559206
+State,WI,1992,515,9,151480503,1760295
+State,WV,1992,101,14,20524126,2571190
+State,WY,1992,112,8,18878720,333179
+State,AK,1993,211,5,46091241,198789
+State,AL,1993,392,26,99938056,3382182
+State,AR,1993,234,6,58965861,259496
+State,AZ,1993,239,4,67526669,222372
+State,CA,1993,3269,148,1065381186,19913205
+State,CO,1993,588,21,150847420,2394723
+State,CT,1993,218,15,79631974,2647998
+State,DC,1993,26,0,8493514,0
+State,DE,1993,56,2,10716039,145453
+State,FL,1993,658,27,210355604,3300130
+State,GA,1993,633,29,227594001,3997575
+State,GU,1993,7,0,1020000,0
+State,HI,1993,51,2,9030602,58280
+State,IA,1993,650,35,108560906,2089591
+State,ID,1993,258,5,58680736,156849
+State,IL,1993,602,22,172724622,2591763
+State,IN,1993,212,10,50354737,812560
+State,KS,1993,612,47,117097623,3790647
+State,KY,1993,124,8,37353510,1447071
+State,LA,1993,373,19,83437506,1777576
+State,MA,1993,423,19,86614164,1968094
+State,MD,1993,160,6,38901881,649914
+State,ME,1993,174,4,41912684,381508
+State,MI,1993,278,1,93928744,99590
+State,MN,1993,429,24,119831872,4369441
+State,MO,1993,710,53,137763504,4349311
+State,MS,1993,280,17,72922960,1779524
+State,MT,1993,454,11,92838193,575589
+State,NC,1993,312,19,84919649,2020845
+State,ND,1993,213,7,36296590,693000
+State,NE,1993,245,11,41001962,520421
+State,NH,1993,439,15,92764050,1185238
+State,NJ,1993,317,9,92311820,814945
+State,NM,1993,261,6,69173312,113891
+State,NV,1993,141,4,25576289,440354
+State,NY,1993,1446,72,279906552,6038356
+State,OH,1993,508,17,120342731,1182432
+State,OK,1993,264,17,60557172,1337110
+State,OR,1993,321,3,78239884,149321
+State,PA,1993,532,4,117398023,638555
+State,PR,1993,494,6,88415900,410964
+State,RI,1993,144,7,40160000,1210060
+State,SC,1993,132,5,46152025,456743
+State,SD,1993,259,13,45045400,1063234
+State,TN,1993,301,5,88961157,639602
+State,TQ,1993,1,0,950000,0
+State,TX,1993,2311,145,579438602,11738380
+State,UT,1993,258,6,63081594,464558
+State,VA,1993,197,6,61383631,516786
+State,VI,1993,18,2,5017600,632140
+State,VT,1993,301,14,55212127,659918
+State,WA,1993,837,23,199673195,2353336
+State,WI,1993,583,5,171385024,302624
+State,WV,1993,108,22,28067774,1629894
+State,WY,1993,101,3,18923956,91646
+State,  ,1994,1,0,0,0
+State,AK,1994,242,11,52111597,648920
+State,AL,1994,496,40,126819373,4553160
+State,AR,1994,535,61,88703754,3342450
+State,AZ,1994,322,11,88044853,829550
+State,CA,1994,3899,157,1274950793,18534868
+State,CO,1994,850,54,207206133,5340134
+State,CT,1994,411,34,129528403,4579816
+State,DC,1994,47,4,7034469,283241
+State,DE,1994,113,8,19836650,484460
+State,FL,1994,909,43,245706584,5828748
+State,GA,1994,790,46,268212675,5758657
+State,GU,1994,7,0,753000,0
+State,HI,1994,82,3,10891250,266183
+State,IA,1994,673,51,110544031,3256277
+State,ID,1994,295,11,57007487,975442
+State,IL,1994,833,56,199757997,6799098
+State,IN,1994,303,14,66135092,2090509
+State,KS,1994,676,50,115486376,4113901
+State,KY,1994,159,17,42997489,1657033
+State,LA,1994,715,65,108220513,3291653
+State,MA,1994,574,31,112002367,2664246
+State,MD,1994,341,28,62913198,3198622
+State,ME,1994,214,15,46327200,1058629
+State,MI,1994,377,6,113287790,283302
+State,MN,1994,584,32,129407818,3214948
+State,MO,1994,1032,100,176332470,7332498
+State,MS,1994,420,21,106397701,1430786
+State,MT,1994,591,18,105844980,949118
+State,NC,1994,362,37,84412336,2861638
+State,ND,1994,244,15,39415045,876669
+State,NE,1994,290,11,46009047,471883
+State,NH,1994,523,28,91003610,1189234
+State,NJ,1994,460,18,120208850,2867318
+State,NM,1994,368,31,69654275,2924294
+State,NV,1994,192,14,35948180,920682
+State,NY,1994,1799,120,355497057,9520364
+State,OH,1994,696,37,149983379,3491170
+State,OK,1994,462,51,83278255,2856001
+State,OR,1994,429,7,101339040,327378
+State,PA,1994,802,30,164263984,3311497
+State,PR,1994,692,9,114790656,482638
+State,RI,1994,181,8,32646070,642817
+State,SC,1994,214,9,58836526,641066
+State,SD,1994,338,23,56237662,1387696
+State,TN,1994,374,18,95328679,1749879
+State,TQ,1994,1,0,250000,0
+State,TX,1994,4044,413,707276082,26999573
+State,UT,1994,343,6,84021615,929022
+State,VA,1994,326,26,81037820,1979412
+State,VI,1994,15,1,5530200,39733
+State,VT,1994,383,22,59398376,1435055
+State,WA,1994,995,36,232570992,2423655
+State,WI,1994,821,34,201880604,1940832
+State,WV,1994,112,15,21097916,1001627
+State,WY,1994,167,11,32731275,499795
+State,AK,1995,299,14,46234921,676697
+State,AL,1995,611,58,95804931,4368362
+State,AR,1995,758,87,90029649,3943437
+State,AZ,1995,628,35,124874047,1776583
+State,CA,1995,5120,356,1171070797,26734331
+State,CO,1995,1212,106,203782393,8821641
+State,CT,1995,634,58,125160306,4181862
+State,DC,1995,73,5,9308200,171476
+State,DE,1995,109,7,14457559,323878
+State,FL,1995,1716,186,256135797,11695603
+State,GA,1995,1150,120,250682964,8574674
+State,GU,1995,15,1,1286000,50000
+State,HI,1995,137,6,15703250,319199
+State,IA,1995,987,70,103055439,4273966
+State,ID,1995,551,40,70550335,1817090
+State,IL,1995,1878,223,230367190,14230105
+State,IN,1995,454,38,67510519,2115092
+State,KS,1995,895,97,108882232,6151183
+State,KY,1995,369,34,46519196,1318002
+State,LA,1995,838,83,109011089,6794588
+State,MA,1995,1171,82,133589716,4017982
+State,MD,1995,700,65,90109096,3888203
+State,ME,1995,379,27,41533895,1009536
+State,MI,1995,938,40,150092713,1759460
+State,MN,1995,1476,119,168564665,6283544
+State,MO,1995,1475,148,166844589,7474205
+State,MP,1995,1,0,100000,0
+State,MS,1995,673,69,99428730,2650208
+State,MT,1995,789,54,98456182,2156297
+State,NC,1995,617,42,85447597,2192669
+State,ND,1995,388,36,39780101,1941842
+State,NE,1995,390,28,41327415,1293763
+State,NH,1995,545,46,69771197,2464537
+State,NJ,1995,1049,102,174762686,7048155
+State,NM,1995,542,52,54656395,2219501
+State,NV,1995,265,24,40197234,1334177
+State,NY,1995,2392,224,318574474,12015482
+State,OH,1995,1392,93,177597356,5711485
+State,OK,1995,705,95,81461977,4546752
+State,OR,1995,483,18,91083062,1282666
+State,PA,1995,1508,89,194170571,4948440
+State,PR,1995,985,40,111077603,1621953
+State,RI,1995,368,36,49285865,2596708
+State,SC,1995,328,28,58063404,1647977
+State,SD,1995,331,30,37564238,1405062
+State,TN,1995,640,51,89640556,2691080
+State,TQ,1995,1,0,330800,0
+State,TX,1995,4416,517,645386358,31526483
+State,UT,1995,588,25,100999715,1396514
+State,VA,1995,658,70,82937907,3637078
+State,VI,1995,23,3,2326000,101760
+State,VT,1995,490,51,56304751,2294144
+State,WA,1995,1451,86,211616589,4644767
+State,WI,1995,1427,79,207089926,3462682
+State,WV,1995,328,77,30582357,4722017
+State,WY,1995,350,27,33440277,1143733
+State,  ,1996,2,0,120000,0
+State,AK,1996,180,6,23560435,243487
+State,AL,1996,404,44,71475114,4094989
+State,AR,1996,481,59,54242201,4433184
+State,AZ,1996,768,33,216304965,3703428
+State,CA,1996,4999,357,1218230830,37719311
+State,CO,1996,942,69,180362714,4532223
+State,CT,1996,699,56,145231170,4444539
+State,DC,1996,58,11,9247500,982432
+State,DE,1996,83,4,12484449,116340
+State,FL,1996,1484,147,278612749,8751197
+State,GA,1996,861,74,219621591,7271326
+State,GU,1996,5,1,375000,67309
+State,HI,1996,117,10,13427216,327467
+State,IA,1996,695,61,69530496,2231799
+State,ID,1996,461,38,66743603,2805335
+State,IL,1996,1407,132,177481273,7892074
+State,IN,1996,355,24,59254778,2099592
+State,KS,1996,673,77,80339746,5325295
+State,KY,1996,297,33,50037205,2088344
+State,LA,1996,504,50,73862687,2794415
+State,MA,1996,1091,74,142215523,4346842
+State,MD,1996,668,72,88130387,4743337
+State,ME,1996,244,13,27514800,803824
+State,MI,1996,685,25,125897740,1472171
+State,MN,1996,1134,79,141074232,4567402
+State,MO,1996,1035,110,125709399,4967389
+State,MS,1996,343,23,52115614,978867
+State,MT,1996,508,31,60124073,1537618
+State,NC,1996,618,48,92380778,4041215
+State,ND,1996,333,30,33277180,1590811
+State,NE,1996,281,24,32373404,1309820
+State,NH,1996,379,24,45839648,1276895
+State,NJ,1996,1111,80,204173473,4472651
+State,NM,1996,370,40,51946169,2384656
+State,NV,1996,235,27,42025772,2221344
+State,NY,1996,2430,212,314919891,14568666
+State,OH,1996,1196,77,176231173,4953173
+State,OK,1996,595,84,74016472,5063469
+State,OR,1996,357,14,73744829,1242342
+State,PA,1996,1362,97,181523710,6831134
+State,PR,1996,790,22,93711566,1038366
+State,RI,1996,405,15,67839750,1323496
+State,SC,1996,267,20,50205113,1356933
+State,SD,1996,249,21,32200442,708137
+State,TN,1996,477,50,81179868,3043544
+State,TX,1996,3466,372,667124452,24493614
+State,UT,1996,424,20,68069595,1516870
+State,VA,1996,574,61,79385602,3297940
+State,VI,1996,7,0,944000,0
+State,VT,1996,274,21,29179517,695671
+State,WA,1996,1040,49,186886448,3697620
+State,WI,1996,887,46,134216489,2545370
+State,WV,1996,224,37,21796980,2697742
+State,WY,1996,204,20,22461156,562609
+State,  ,1997,1,0,100000,0
+State,AK,1997,90,7,16613952,512963
+State,AL,1997,354,30,73524441,3269660
+State,AR,1997,353,47,51786760,2654949
+State,AZ,1997,960,43,273563408,2474548
+State,CA,1997,5792,323,1665063299,34362688
+State,CO,1997,925,75,196274250,8875993
+State,CT,1997,642,54,154197615,6694159
+State,DC,1997,35,1,10277500,20655
+State,DE,1997,103,6,13892048,561252
+State,FL,1997,1370,95,330911601,8549843
+State,GA,1997,928,87,284130503,10918985
+State,GU,1997,19,1,1250000,15710
+State,HI,1997,162,17,16707447,585031
+State,IA,1997,553,48,59101375,2838951
+State,ID,1997,323,27,66916176,1753438
+State,IL,1997,1158,97,188121013,6866480
+State,IN,1997,338,30,67632305,2274222
+State,KS,1997,509,47,66100135,2758965
+State,KY,1997,329,39,49293985,2724752
+State,LA,1997,404,38,74189960,2386833
+State,MA,1997,1020,55,161039169,4453678
+State,MD,1997,635,44,119633280,5116534
+State,ME,1997,271,16,33505800,779331
+State,MI,1997,671,34,159940940,3014641
+State,MN,1997,1085,76,154903030,5486525
+State,MO,1997,872,83,123436278,6167339
+State,MP,1997,2,0,575000,0
+State,MS,1997,346,29,60826749,1166052
+State,MT,1997,503,32,74811396,2010726
+State,NC,1997,512,17,88009100,1007047
+State,ND,1997,226,15,24868875,573868
+State,NE,1997,242,18,37322370,1293730
+State,NH,1997,361,27,51972072,1151612
+State,NJ,1997,1202,58,270203965,5117833
+State,NM,1997,330,35,59241349,1798253
+State,NV,1997,231,17,58218286,1425180
+State,NY,1997,2413,222,359911914,17228900
+State,OH,1997,1387,96,227464628,8235444
+State,OK,1997,555,68,82903139,4403876
+State,OR,1997,426,35,98137234,3785974
+State,PA,1997,1508,95,213500446,5658185
+State,PR,1997,784,12,108679400,477452
+State,RI,1997,445,23,67519628,2236039
+State,SC,1997,200,11,45223821,817475
+State,SD,1997,188,14,21415319,659965
+State,TN,1997,408,34,94556490,2976406
+State,TX,1997,3341,281,868130021,31726413
+State,UT,1997,445,28,89752009,2415049
+State,VA,1997,576,46,102907352,3825659
+State,VI,1997,17,5,3065000,710598
+State,VT,1997,228,16,31933898,1037212
+State,WA,1997,854,42,165699059,3288618
+State,WI,1997,773,41,154107348,2811328
+State,WV,1997,272,45,29951353,2935968
+State,WY,1997,145,11,19906878,586395
+State,AK,1998,67,4,12240300,422757
+State,AL,1998,355,56,64675579,6725276
+State,AR,1998,356,47,60811133,4401433
+State,AZ,1998,834,37,234284538,6315775
+State,CA,1998,5990,378,1547471297,28840599
+State,CO,1998,820,69,193674525,6558894
+State,CT,1998,571,42,133716976,3877761
+State,DC,1998,53,6,9816199,257737
+State,DE,1998,100,12,16620600,1372815
+State,FL,1998,1368,96,382071538,12034832
+State,GA,1998,793,63,277198979,11201335
+State,GU,1998,25,4,4533870,259437
+State,HI,1998,137,10,15238852,427985
+State,IA,1998,457,46,54459368,2379717
+State,ID,1998,338,31,64657735,2352772
+State,IL,1998,915,73,180660867,8272747
+State,IN,1998,357,32,82066893,3177966
+State,KS,1998,406,24,66517362,2400572
+State,KY,1998,377,47,49720091,3083340
+State,LA,1998,288,23,62724939,3707538
+State,MA,1998,791,44,131430196,2513019
+State,MD,1998,566,37,91151069,3026126
+State,ME,1998,216,6,24898319,340528
+State,MI,1998,574,17,161461503,2088024
+State,MN,1998,1072,84,170178829,6888588
+State,MO,1998,789,74,110748106,5422855
+State,MP,1998,2,0,226000,0
+State,MS,1998,319,24,82224435,2959943
+State,MT,1998,385,17,52335184,865783
+State,NC,1998,480,20,98505445,1286731
+State,ND,1998,206,15,24502920,984120
+State,NE,1998,187,15,31904774,722030
+State,NH,1998,326,20,52973140,2950127
+State,NJ,1998,1143,75,259982000,7463328
+State,NM,1998,268,27,46326039,1333645
+State,NV,1998,305,36,87208157,3114774
+State,NY,1998,2253,201,362327142,16356140
+State,OH,1998,1219,85,199311742,8052742
+State,OK,1998,509,57,84091637,4818433
+State,OR,1998,374,39,85161790,3335560
+State,PA,1998,1423,95,214962784,7245319
+State,PR,1998,624,10,91729784,549273
+State,PW,1998,1,0,58000,0
+State,RI,1998,447,39,76340273,5266573
+State,SC,1998,193,9,64991299,1019355
+State,SD,1998,142,11,21675656,466185
+State,TN,1998,312,36,76015308,4067321
+State,TX,1998,3245,341,874027440,45721664
+State,UT,1998,402,24,77112841,2192857
+State,VA,1998,533,41,104722491,3596078
+State,VI,1998,19,1,2237000,30914
+State,VT,1998,217,16,32225429,617339
+State,WA,1998,783,45,192476186,5139307
+State,WI,1998,678,48,133342546,4022270
+State,WV,1998,250,48,37222022,5196705
+State,WY,1998,157,14,23001165,609572
+State,  ,1999,1,0,0,0
+State,AK,1999,60,1,12839880,210244
+State,AL,1999,331,41,77443731,5098565
+State,AR,1999,269,34,51391142,3254670
+State,AS,1999,1,0,50000,0
+State,AZ,1999,784,49,241681298,5741498
+State,CA,1999,6027,298,1728167849,28481111
+State,CO,1999,707,54,208219365,9795566
+State,CT,1999,661,63,137666540,6715126
+State,DC,1999,53,1,11872200,67644
+State,DE,1999,66,4,13713700,313516
+State,FL,1999,1509,117,455274888,17369367
+State,GA,1999,915,79,332571510,12554252
+State,GU,1999,59,4,6517996,257050
+State,HI,1999,154,11,15836244,461542
+State,IA,1999,365,37,50186629,2490595
+State,ID,1999,360,33,66700323,3110576
+State,IL,1999,999,96,200531631,8411162
+State,IN,1999,440,34,92141798,3722755
+State,KS,1999,390,47,66505690,4220000
+State,KY,1999,326,38,55126894,3302395
+State,LA,1999,343,35,97540150,2485048
+State,MA,1999,952,57,152379663,3561039
+State,MD,1999,531,28,112915703,2011564
+State,ME,1999,252,18,29015602,1372764
+State,MI,1999,716,25,205793489,3351400
+State,MN,1999,1025,62,185861511,4918933
+State,MO,1999,652,73,103284615,6131871
+State,MP,1999,3,0,130600,0
+State,MS,1999,311,16,90952514,1394958
+State,MT,1999,372,27,58620661,2148662
+State,NC,1999,501,39,128397478,4392616
+State,ND,1999,179,15,25820800,1335061
+State,NE,1999,247,21,40826860,1783906
+State,NH,1999,323,24,45267950,2247238
+State,NJ,1999,1081,57,285595250,6421541
+State,NM,1999,270,25,48141608,2930981
+State,NV,1999,330,37,87224699,3999583
+State,NY,1999,2275,178,345135357,17995276
+State,OH,1999,1292,72,263625589,8359600
+State,OK,1999,435,57,81602719,4749008
+State,OR,1999,427,36,119738020,5309924
+State,PA,1999,1384,68,240483848,5709070
+State,PR,1999,586,14,78112535,863198
+State,PW,1999,1,0,60000,0
+State,RI,1999,501,20,74108645,2263606
+State,SC,1999,220,17,66121526,1758370
+State,SD,1999,139,10,17536725,509623
+State,TN,1999,389,64,96212854,7568064
+State,TX,1999,3676,470,1134828728,94430941
+State,UT,1999,469,43,78489250,3451107
+State,VA,1999,576,47,133081596,7006701
+State,VI,1999,15,1,4761500,76514
+State,VT,1999,227,10,28254609,406417
+State,WA,1999,790,42,190058801,4252745
+State,WI,1999,742,43,141011697,3650877
+State,WV,1999,255,39,46817180,3567828
+State,WY,1999,133,15,21281377,1269992
+State,AK,2000,71,5,13211521,403537
+State,AL,2000,296,27,75975647,4888350
+State,AR,2000,318,37,52380025,2748501
+State,AZ,2000,748,33,235593550,3195005
+State,CA,2000,5612,214,1771479148,24589373
+State,CO,2000,708,38,244545208,5370606
+State,CT,2000,878,70,145808025,5075056
+State,DC,2000,53,2,16276300,523549
+State,DE,2000,83,5,15710439,325437
+State,FL,2000,1562,94,491202951,13001082
+State,GA,2000,898,62,321708196,11837027
+State,GU,2000,43,3,4709700,194059
+State,HI,2000,136,9,21443500,1255397
+State,IA,2000,394,43,51839690,4191590
+State,ID,2000,334,31,51478947,2901737
+State,IL,2000,961,62,200982226,7389140
+State,IN,2000,500,36,121060685,4355590
+State,KS,2000,366,34,67198364,2999491
+State,KY,2000,327,25,63756470,2707158
+State,LA,2000,415,27,90762185,3010035
+State,MA,2000,944,55,159943359,7041749
+State,MD,2000,519,21,111109074,2543715
+State,ME,2000,366,18,35875970,1624187
+State,MH,2000,1,0,60000,0
+State,MI,2000,786,18,232471641,1855119
+State,MN,2000,1024,50,208590588,7978284
+State,MO,2000,681,66,113534257,8132606
+State,MP,2000,1,0,400000,0
+State,MS,2000,299,16,66422094,1448794
+State,MT,2000,324,12,51709440,1077098
+State,NC,2000,450,27,111563731,3604137
+State,ND,2000,213,10,33342483,831597
+State,NE,2000,248,20,39339806,1546524
+State,NH,2000,462,19,43157100,1228036
+State,NJ,2000,1347,52,309026900,4135210
+State,NM,2000,249,12,50509292,945294
+State,NV,2000,321,34,90085024,2681403
+State,NY,2000,2759,213,422955228,15702839
+State,OH,2000,1272,74,264620897,7326221
+State,OK,2000,422,43,98183404,5368768
+State,OR,2000,436,33,113063350,3782678
+State,PA,2000,1474,52,270965970,4717959
+State,PR,2000,510,8,72502576,524243
+State,RI,2000,616,35,70594255,1512315
+State,SC,2000,218,9,56834791,1348262
+State,SD,2000,153,13,21387166,1046918
+State,TN,2000,311,32,74462111,2997250
+State,TX,2000,3519,368,1183357280,76449977
+State,UT,2000,548,54,90715200,5056177
+State,VA,2000,504,32,119849346,3118074
+State,VI,2000,11,0,925500,0
+State,VT,2000,169,7,27029430,373685
+State,WA,2000,819,36,221823761,3953680
+State,WI,2000,654,45,130166866,3185881
+State,WV,2000,151,24,24658261,1872149
+State,WY,2000,116,6,21010031,363257
+State,AK,2001,62,0,17707325,0
+State,AL,2001,243,14,62176732,1925390
+State,AR,2001,266,34,61544739,3308410
+State,AZ,2001,758,49,222807241,8297109
+State,CA,2001,5239,204,1567475100,21502553
+State,CO,2001,766,56,243904737,5839249
+State,CT,2001,877,58,127313665,4579700
+State,DC,2001,45,2,8921175,189743
+State,DE,2001,69,3,16769100,664974
+State,FL,2001,1639,97,477931213,11668253
+State,GA,2001,893,52,313605188,6680238
+State,GU,2001,35,1,3411683,86453
+State,HI,2001,122,5,21848975,522032
+State,IA,2001,359,27,51447475,1212306
+State,ID,2001,259,22,42959424,1684378
+State,IL,2001,895,63,187022821,5997438
+State,IN,2001,517,38,107275989,3345141
+State,KS,2001,323,24,55207408,2026898
+State,KY,2001,314,34,59931819,4310095
+State,LA,2001,392,29,110411127,4515352
+State,MA,2001,1484,86,197780065,4520084
+State,MD,2001,532,19,128403963,1809689
+State,ME,2001,263,24,27404173,1137645
+State,MI,2001,650,25,173132626,1779177
+State,MN,2001,1038,54,217323527,4301410
+State,MO,2001,698,53,123073031,5155673
+State,MP,2001,3,0,276000,0
+State,MS,2001,402,17,101609332,1506238
+State,MT,2001,329,7,69461200,424788
+State,NC,2001,543,35,147508010,4940785
+State,ND,2001,213,18,36510350,1885809
+State,NE,2001,231,15,34401000,1038168
+State,NH,2001,702,26,53945900,1277241
+State,NJ,2001,1531,82,324502740,5195029
+State,NM,2001,175,7,36729052,868251
+State,NV,2001,247,26,67618495,3901317
+State,NY,2001,2489,212,376197775,11838853
+State,OH,2001,1150,57,223742043,5816016
+State,OK,2001,409,39,94206997,3509297
+State,OR,2001,467,34,123539238,3689458
+State,PA,2001,1564,50,317650963,6601879
+State,PR,2001,641,19,58439632,1529108
+State,RI,2001,849,29,84335625,1229224
+State,SC,2001,229,6,59944267,876901
+State,SD,2001,152,10,23531553,491955
+State,TN,2001,329,26,97196058,1981553
+State,TX,2001,2913,219,909191963,36492742
+State,UT,2001,512,51,90002872,5759220
+State,VA,2001,489,21,125838023,2154076
+State,VI,2001,9,0,854000,0
+State,VT,2001,134,4,23646704,194109
+State,WA,2001,830,44,226128703,2008040
+State,WI,2001,795,41,166339088,2537627
+State,WV,2001,130,13,24791322,958953
+State,WY,2001,115,4,24985600,874976
+State,AK,2002,46,1,10553000,96832
+State,AL,2002,181,10,60520590,866639
+State,AR,2002,250,29,75601470,2193106
+State,AZ,2002,954,55,331460324,6848436
+State,CA,2002,7225,368,2260934854,24292971
+State,CO,2002,1023,85,315926832,10076677
+State,CT,2002,821,45,124161200,2412362
+State,DC,2002,65,3,17206300,332588
+State,DE,2002,121,12,22931344,1640682
+State,FL,2002,2152,148,630695572,17622573
+State,GA,2002,1013,67,378841895,11707403
+State,GU,2002,38,0,7771505,0
+State,HI,2002,137,6,19310509,517534
+State,IA,2002,391,40,66584900,2192586
+State,ID,2002,337,13,57252851,526896
+State,IL,2002,1039,80,237535174,8037948
+State,IN,2002,626,57,140197414,4891441
+State,KS,2002,424,24,78829849,2020219
+State,KY,2002,360,39,61149718,2909737
+State,LA,2002,338,25,104544343,3754924
+State,MA,2002,1898,88,203192147,3923003
+State,MD,2002,607,22,144429317,2355302
+State,ME,2002,324,26,40151450,1505054
+State,MI,2002,830,56,254450425,5273539
+State,MN,2002,1126,65,275476153,6466208
+State,MO,2002,788,81,143157171,9317954
+State,MP,2002,1,0,150000,0
+State,MS,2002,451,19,127318017,3333379
+State,MT,2002,354,14,72274490,1227989
+State,NC,2002,560,36,135258468,3359844
+State,ND,2002,215,11,42969600,707786
+State,NE,2002,287,19,47204970,1875180
+State,NH,2002,890,31,54334850,1985685
+State,NJ,2002,1849,112,406619600,5909273
+State,NM,2002,262,21,63221470,1547861
+State,NV,2002,383,34,73537500,1078216
+State,NY,2002,2593,238,444760404,12922988
+State,OH,2002,1282,88,278023884,7308663
+State,OK,2002,491,50,111336398,3548381
+State,OR,2002,548,32,137127036,2704299
+State,PA,2002,2790,124,365168230,5926956
+State,PR,2002,666,27,75246169,1026195
+State,PW,2002,1,0,75000,0
+State,RI,2002,818,25,66193700,691108
+State,SC,2002,288,13,80621386,1061769
+State,SD,2002,160,8,26501405,572922
+State,TN,2002,352,31,91894814,4572025
+State,TX,2002,3376,325,1022691575,38894367
+State,UT,2002,514,36,105164800,2508156
+State,VA,2002,561,28,149793044,2932511
+State,VI,2002,12,0,1605250,0
+State,VT,2002,139,3,30471413,397382
+State,WA,2002,1019,63,249658524,3745722
+State,WI,2002,974,57,197128897,4310679
+State,WV,2002,119,11,29005066,649174
+State,WY,2002,115,10,19654595,437573
+State,AK,2003,67,6,15030400,545764
+State,AL,2003,172,12,49316553,1367321
+State,AR,2003,302,31,62393791,2329534
+State,AZ,2003,1361,64,326023892,3558663
+State,CA,2003,9324,727,1969189827,27280482
+State,CO,2003,1090,88,262689948,8511127
+State,CT,2003,1033,60,118458329,2635241
+State,DC,2003,210,40,15836300,841318
+State,DE,2003,163,10,16080700,513614
+State,FL,2003,3465,342,492955411,16916679
+State,GA,2003,1309,106,305312651,4847122
+State,GU,2003,22,1,3017400,33129
+State,HI,2003,231,33,23429239,768753
+State,IA,2003,499,45,77655500,3201664
+State,ID,2003,458,21,58701550,1522528
+State,IL,2003,1399,119,254457145,7927671
+State,IN,2003,799,71,139898833,4289956
+State,KS,2003,495,39,69771080,2603121
+State,KY,2003,361,42,60472550,3665145
+State,LA,2003,357,19,75381500,1391568
+State,MA,2003,2314,129,189500152,5678121
+State,MD,2003,1106,110,120685382,2175127
+State,ME,2003,369,16,36113039,871541
+State,MI,2003,1402,138,265456286,7457816
+State,MN,2003,1380,84,288294469,7648741
+State,MO,2003,1071,101,151528013,6106953
+State,MS,2003,426,19,99842225,2250528
+State,MT,2003,455,30,66273065,531581
+State,NC,2003,751,75,126690354,3676632
+State,ND,2003,189,5,30519150,430547
+State,NE,2003,384,39,53551859,2903372
+State,NH,2003,1181,62,66951230,1415642
+State,NJ,2003,1765,106,343080450,4544218
+State,NM,2003,372,20,50777520,1014929
+State,NV,2003,566,67,82510185,1777741
+State,NY,2003,2966,244,383261675,11167122
+State,OH,2003,1617,98,301799012,7526720
+State,OK,2003,579,67,100440711,4115777
+State,OR,2003,724,45,121770900,2348964
+State,PA,2003,4125,212,365993025,8123346
+State,PR,2003,751,23,80419481,631428
+State,RI,2003,961,40,64961943,1255528
+State,SC,2003,416,26,70543688,1118450
+State,SD,2003,160,12,24895336,1402526
+State,TN,2003,424,45,86208940,5044790
+State,TX,2003,4677,541,904148647,36874571
+State,UT,2003,869,57,105899350,3095499
+State,VA,2003,743,56,122489394,2809746
+State,VI,2003,11,0,1771000,0
+State,VT,2003,245,6,33678730,519085
+State,WA,2003,1527,84,294643577,4148418
+State,WI,2003,1154,56,201274080,4074044
+State,WV,2003,171,14,31378692,506921
+State,WY,2003,140,6,24549400,409779
+State,AK,2004,87,9,12810101,734142
+State,AL,2004,279,24,73197484,1620893
+State,AR,2004,410,40,76874274,3334213
+State,AS,2004,2,1,75000,10019
+State,AZ,2004,1582,88,426504450,8365060
+State,CA,2004,10626,1088,2315485193,46578085
+State,CO,2004,1421,141,300726730,11584045
+State,CT,2004,1069,56,142645550,3873790
+State,DC,2004,191,35,18137900,231432
+State,DE,2004,241,19,24332818,668081
+State,FL,2004,4452,614,634155127,29453515
+State,FM,2004,1,0,250000,0
+State,GA,2004,1789,233,378808814,11080323
+State,GU,2004,40,1,6787700,17775
+State,HI,2004,358,34,27544400,557754
+State,IA,2004,670,68,102087510,4898959
+State,ID,2004,642,33,79982423,1391941
+State,IL,2004,1835,174,292807372,12604965
+State,IN,2004,888,69,151416138,4290413
+State,KS,2004,675,76,106185239,4480770
+State,KY,2004,567,67,88513761,4591520
+State,LA,2004,589,71,75909200,2139456
+State,MA,2004,2636,158,230836717,7574675
+State,MD,2004,1382,163,151299315,2812199
+State,ME,2004,322,19,42421909,1274117
+State,MI,2004,1686,146,343805828,9244853
+State,MN,2004,1617,101,308029779,10399086
+State,MO,2004,1275,144,195461828,8780707
+State,MP,2004,5,0,1400100,0
+State,MS,2004,436,33,109348309,1582440
+State,MT,2004,396,13,63031395,436771
+State,NC,2004,1125,126,188237138,6567145
+State,ND,2004,281,13,57329050,514017
+State,NE,2004,434,44,67933887,3376834
+State,NH,2004,1173,72,88427290,2669059
+State,NJ,2004,2211,146,442711600,10721563
+State,NM,2004,373,20,53255461,1046084
+State,NV,2004,578,65,113128766,5470223
+State,NY,2004,3876,418,456324897,23419510
+State,OH,2004,2016,167,335436536,10144466
+State,OK,2004,807,106,123706010,6263350
+State,OR,2004,801,39,156558345,1780987
+State,PA,2004,4112,315,441123073,15508430
+State,PR,2004,981,28,107658096,1425047
+State,RI,2004,978,44,82358278,1807781
+State,SC,2004,439,35,76835972,1705678
+State,SD,2004,215,17,33809489,1227025
+State,TN,2004,561,48,106390981,3552679
+State,TX,2004,5747,750,1055524642,45382486
+State,UT,2004,1461,77,150373795,3195271
+State,VA,2004,1103,120,161038937,3486852
+State,VI,2004,9,0,2622900,0
+State,VT,2004,285,9,47220230,346740
+State,WA,2004,1738,95,307359449,4406195
+State,WI,2004,1482,89,278587614,6946649
+State,WV,2004,180,33,29548200,1234213
+State,WY,2004,147,8,26202676,476335
+State,AK,2005,102,2,25387200,49981
+State,AL,2005,621,132,73169291,2940688
+State,AR,2005,465,73,76644310,3500392
+State,AS,2005,5,2,173000,65220
+State,AZ,2005,1552,168,396473516,9270765
+State,CA,2005,10199,1608,2367684111,96394917
+State,CO,2005,1730,232,321786070,19231142
+State,CT,2005,1304,120,160390044,9187787
+State,DC,2005,176,28,19140070,1864340
+State,DE,2005,275,46,22576200,1966154
+State,FL,2005,4442,843,726799671,55486980
+State,GA,2005,2115,401,450108646,21044778
+State,GU,2005,47,2,4706000,36460
+State,HI,2005,271,32,20824500,762572
+State,IA,2005,719,97,131316604,7587710
+State,ID,2005,781,50,97472334,2405294
+State,IL,2005,3129,430,391353879,23902283
+State,IN,2005,1520,210,206350045,12363409
+State,KS,2005,830,80,128741896,4022350
+State,KY,2005,663,101,89802644,6031990
+State,LA,2005,1077,136,94930100,2595820
+State,MA,2005,2582,289,247033500,13117830
+State,MD,2005,1402,175,190386480,8197508
+State,ME,2005,429,30,56748000,2352501
+State,MH,2005,1,0,666000,0
+State,MI,2005,2647,376,387430771,23892317
+State,MN,2005,1979,216,341795484,14442398
+State,MO,2005,1583,189,211979675,12453391
+State,MP,2005,5,0,396400,0
+State,MS,2005,578,84,92699804,2400941
+State,MT,2005,443,16,66767856,504350
+State,NC,2005,1468,227,198802529,7368841
+State,ND,2005,367,23,59510930,2111144
+State,NE,2005,483,53,68977693,4087559
+State,NH,2005,960,99,78080137,5517737
+State,NJ,2005,2813,381,476493590,22852188
+State,NM,2005,416,29,65221066,1272250
+State,NV,2005,654,122,143934534,9319431
+State,NY,2005,6752,1055,694495394,54500060
+State,OH,2005,4063,375,459764721,20008042
+State,OK,2005,763,85,126666266,4586871
+State,OR,2005,850,84,149633100,5247198
+State,PA,2005,4486,472,546864965,24131588
+State,PR,2005,1075,80,114545465,3098667
+State,PW,2005,5,1,150000,12698
+State,RI,2005,751,79,75768708,3692121
+State,SC,2005,582,70,103085155,3458391
+State,SD,2005,165,16,20842839,1021506
+State,TN,2005,857,145,126215266,8326275
+State,TX,2005,5922,880,1138620518,56803244
+State,UT,2005,1637,111,190399321,5389251
+State,VA,2005,1175,168,169311850,8080060
+State,VI,2005,40,6,3414180,132485
+State,VT,2005,357,18,39863700,839836
+State,WA,2005,1931,183,361322517,7375395
+State,WI,2005,1825,172,344666522,15847954
+State,WV,2005,240,31,26201684,475786
+State,WY,2005,116,3,22264025,78381
+State,AK,2006,125,8,33450180,398572
+State,AL,2006,611,165,84708390,8332577
+State,AR,2006,461,92,81359506,4714123
+State,AS,2006,4,1,465000,7711
+State,AZ,2006,1866,468,441303050,39240411
+State,CA,2006,11166,3170,2149785453,202713689
+State,CO,2006,1999,458,313551098,26826885
+State,CT,2006,1178,205,168905100,13244892
+State,DC,2006,200,43,29332900,2050968
+State,DE,2006,274,59,30118900,3080663
+State,FL,2006,4897,1662,755669709,112855396
+State,GA,2006,2399,741,508847850,48737504
+State,GU,2006,72,6,5104800,177535
+State,HI,2006,278,44,22457700,2259028
+State,IA,2006,604,103,108479368,7226356
+State,ID,2006,778,112,96673400,5899555
+State,IL,2006,3546,991,397741516,49637787
+State,IN,2006,1894,347,236509793,17390616
+State,KS,2006,687,107,90042610,7653629
+State,KY,2006,785,143,100190876,7176755
+State,LA,2006,665,88,78847907,2764060
+State,MA,2006,2306,414,226166192,22900194
+State,MD,2006,1438,299,191985824,17024007
+State,ME,2006,480,45,57649522,1910257
+State,MI,2006,3087,913,378231900,51396191
+State,MN,2006,1955,296,295865010,18427183
+State,MO,2006,1573,287,215357899,17863313
+State,MS,2006,587,110,106110383,2617086
+State,MT,2006,402,33,55892934,1614548
+State,NC,2006,1491,331,185432970,14479592
+State,ND,2006,311,32,47761923,2512607
+State,NE,2006,459,58,68524582,4677607
+State,NH,2006,821,111,75206050,5377647
+State,NJ,2006,2791,684,430513800,40548997
+State,NM,2006,396,40,62136876,2241430
+State,NV,2006,833,287,139462273,21497369
+State,NY,2006,6987,1607,629074050,77559992
+State,OH,2006,3590,666,437609946,34970615
+State,OK,2006,720,132,117996953,8501524
+State,OR,2006,1000,187,139301600,8764230
+State,PA,2006,3491,568,444192198,37437197
+State,PR,2006,831,116,82040685,4602749
+State,RI,2006,692,132,71102850,6032714
+State,SC,2006,540,123,96619600,6746117
+State,SD,2006,172,32,25562300,1679624
+State,TN,2006,1060,242,120024441,8485109
+State,TX,2006,6267,1204,1159508392,79102181
+State,UT,2006,1732,291,171602900,17692348
+State,VA,2006,1406,334,220280547,24205384
+State,VI,2006,30,3,1875500,34640
+State,VT,2006,367,29,44379900,962525
+State,WA,2006,2172,406,391601059,24538896
+State,WI,2006,1722,214,275228853,18107548
+State,WV,2006,245,39,31733863,894324
+State,WY,2006,122,5,21380255,125107
+State,AK,2007,136,13,34904100,1351559
+State,AL,2007,560,150,78948136,7495178
+State,AR,2007,420,87,75142370,3820864
+State,AZ,2007,2195,735,411804600,62659770
+State,CA,2007,12965,5070,2159683440,329070431
+State,CO,2007,2162,598,335583388,36478840
+State,CT,2007,959,210,134323500,14651461
+State,DC,2007,213,61,35220900,3418284
+State,DE,2007,185,40,25515800,3962535
+State,FL,2007,5023,2208,754897940,150380470
+State,GA,2007,2439,910,506728043,60027197
+State,GU,2007,61,8,4581000,229081
+State,HI,2007,282,57,27972200,2461311
+State,IA,2007,629,93,121459229,11005798
+State,ID,2007,1015,250,117981985,18913053
+State,IL,2007,3809,1205,385155496,56591471
+State,IN,2007,1730,332,254684436,17716898
+State,KS,2007,689,106,102443172,6249352
+State,KY,2007,857,155,109370790,9027646
+State,LA,2007,854,198,96049143,8416072
+State,MA,2007,1722,352,186667357,18727344
+State,MD,2007,1413,416,163578266,22057874
+State,ME,2007,429,44,52572050,3389951
+State,MI,2007,2755,757,340277766,39669660
+State,MN,2007,2011,348,321659473,29282505
+State,MO,2007,1704,344,223207072,23954490
+State,MP,2007,1,0,50000,0
+State,MS,2007,537,110,72772039,3452081
+State,MT,2007,349,28,48211741,2416104
+State,NC,2007,1552,401,248425868,24587824
+State,ND,2007,215,15,32050881,1764283
+State,NE,2007,462,60,65718350,6128732
+State,NH,2007,594,103,61087785,4096141
+State,NJ,2007,2821,856,432641400,41398662
+State,NM,2007,353,45,71351680,2606786
+State,NV,2007,911,374,145209800,30072213
+State,NY,2007,6735,1950,567079947,92938330
+State,OH,2007,3464,680,406981106,34261795
+State,OK,2007,795,153,148551906,9351720
+State,OR,2007,1296,283,151195357,15566717
+State,PA,2007,2925,465,345793584,27140843
+State,PR,2007,598,101,51624308,4850210
+State,RI,2007,428,86,41621800,3818894
+State,SC,2007,567,149,113808771,9899623
+State,SD,2007,191,33,27565054,2967894
+State,TN,2007,998,299,112856100,13661269
+State,TX,2007,6736,1518,1162133553,92197009
+State,UT,2007,2429,584,209286450,36629147
+State,VA,2007,1477,432,222065162,31114255
+State,VI,2007,15,4,612000,105418
+State,VT,2007,291,22,32772600,1084449
+State,WA,2007,2169,498,395249487,30018904
+State,WI,2007,1717,277,289140805,21858941
+State,WV,2007,279,38,33166480,2344880
+State,WY,2007,140,10,28988400,1026374
+State,AK,2008,110,6,36567500,1203599
+State,AL,2008,499,117,93905700,6830063
+State,AR,2008,269,38,63349605,3518934
+State,AZ,2008,1581,400,391601500,31834069
+State,CA,2008,7879,2478,1825926788,176486384
+State,CO,2008,1673,332,354390440,22572063
+State,CT,2008,635,97,123252990,7427746
+State,DC,2008,110,26,21743900,1069016
+State,DE,2008,131,29,15012600,902427
+State,FL,2008,3012,1079,632093828,78593155
+State,GA,2008,1738,546,424302798,40043161
+State,GU,2008,46,4,5438300,83459
+State,HI,2008,397,80,25636000,2615540
+State,IA,2008,585,58,140007606,8340865
+State,ID,2008,754,151,97205125,9552438
+State,IL,2008,2466,604,351266836,29003462
+State,IN,2008,1153,179,207199372,10874342
+State,KS,2008,545,66,90511030,5655804
+State,KY,2008,489,72,64491780,4938283
+State,LA,2008,757,104,92627677,4424822
+State,MA,2008,1182,156,175079440,10668693
+State,MD,2008,922,201,161509200,10632146
+State,ME,2008,342,32,44029400,1504957
+State,MI,2008,1689,277,267149281,17698044
+State,MN,2008,1590,203,294303264,19577069
+State,MO,2008,1194,174,199807033,12399751
+State,MS,2008,398,69,77312489,3432674
+State,MT,2008,293,27,53589962,1130142
+State,NC,2008,1172,206,226287850,13701980
+State,ND,2008,215,7,39545705,506732
+State,NE,2008,365,36,68526864,3327542
+State,NH,2008,483,51,56790650,2512913
+State,NJ,2008,1802,462,318049700,25885434
+State,NM,2008,303,38,61425651,2488156
+State,NV,2008,549,187,104161700,15482449
+State,NY,2008,4411,1095,473488703,45946101
+State,OH,2008,2489,339,344969792,16005331
+State,OK,2008,516,84,104172484,6375649
+State,OR,2008,898,152,169414090,9376001
+State,PA,2008,1836,232,320346946,19443806
+State,PR,2008,414,51,32635176,1544983
+State,RI,2008,289,40,41846587,3209876
+State,SC,2008,465,94,100514500,4327708
+State,SD,2008,221,22,38160740,3071795
+State,TN,2008,762,177,112975723,6110002
+State,TX,2008,4595,809,1008076713,62326370
+State,UT,2008,2570,624,250058700,30384129
+State,VA,2008,993,214,191988650,18005453
+State,VI,2008,13,1,4791000,45545
+State,VT,2008,219,19,30738400,1246182
+State,WA,2008,1740,346,352416509,24089268
+State,WI,2008,1545,183,265151206,13281806
+State,WV,2008,186,22,22481357,1057941
+State,WY,2008,117,5,32107464,175849
+State,AK,2009,111,1,21382262,14428
+State,AL,2009,327,43,73491966,4222776
+State,AR,2009,218,15,73671426,3052250
+State,AZ,2009,701,71,217808900,5789223
+State,CA,2009,3861,455,1098842800,26193269
+State,CO,2009,777,72,208929639,4387178
+State,CT,2009,436,17,81427000,967084
+State,DC,2009,49,4,7141200,179971
+State,DE,2009,73,8,16015000,1600146
+State,FL,2009,1172,151,314387269,11376113
+State,GA,2009,794,101,296461813,12036025
+State,GU,2009,45,1,5119300,16665
+State,HI,2009,287,23,20656400,546146
+State,IA,2009,545,39,160866257,5939330
+State,ID,2009,510,32,76233300,1782255
+State,IL,2009,1105,130,213648058,6412941
+State,IN,2009,743,46,175921851,4054590
+State,KS,2009,386,23,71182262,1167117
+State,KY,2009,380,32,71930807,3208999
+State,LA,2009,452,38,95123700,1387412
+State,MA,2009,1018,35,144540100,2572256
+State,MD,2009,539,54,105883350,5815236
+State,ME,2009,342,15,48208100,1397401
+State,MI,2009,905,45,212174950,1709058
+State,MN,2009,1371,76,291732804,8044385
+State,MO,2009,766,68,157967887,6183555
+State,MS,2009,577,46,105138322,2245065
+State,MT,2009,358,11,61003628,563925
+State,NC,2009,716,64,184324228,3253204
+State,ND,2009,216,7,39163860,396665
+State,NE,2009,361,18,90152189,2935656
+State,NH,2009,446,22,55945180,1498233
+State,NJ,2009,733,86,212691500,3271600
+State,NM,2009,250,16,65232500,347560
+State,NV,2009,264,37,70566100,2863507
+State,NY,2009,2057,156,348908306,7057691
+State,OH,2009,1495,84,260006870,5532888
+State,OK,2009,400,31,97600388,2652036
+State,OR,2009,544,38,109537600,1717487
+State,PA,2009,997,44,200055400,2992460
+State,PR,2009,241,15,21883300,533525
+State,RI,2009,289,12,46671700,496687
+State,SC,2009,271,30,62769100,460978
+State,SD,2009,176,11,39275300,516303
+State,TN,2009,475,77,95202750,2745527
+State,TX,2009,2672,216,781770907,20294248
+State,UT,2009,1700,208,173482500,7897063
+State,VA,2009,647,75,135964200,4412552
+State,VI,2009,11,3,825000,93155
+State,VT,2009,237,8,45344200,658149
+State,WA,2009,1060,77,256779330,6866777
+State,WI,2009,1314,68,280081020,5093730
+State,WV,2009,118,13,16894200,734664
+State,WY,2009,91,4,20322300,55221
+State,AK,2010,109,6,37378000,3168509
+State,AL,2010,301,14,86304000,769933
+State,AR,2010,278,17,83759200,711416
+State,AZ,2010,825,47,226588200,4055035
+State,CA,2010,4142,246,1424132800,13521813
+State,CO,2010,935,43,289323200,3577749
+State,CT,2010,476,13,97453900,1666223
+State,DC,2010,50,1,14787600,149943
+State,DE,2010,81,11,10683200,390716
+State,FL,2010,1410,98,390716900,7364792
+State,FM,2010,1,0,30500,0
+State,GA,2010,1019,82,424755600,9316925
+State,GU,2010,42,1,3854200,17350
+State,HI,2010,222,7,15548100,289209
+State,IA,2010,521,27,177235400,3254371
+State,ID,2010,497,20,85318700,1489567
+State,IL,2010,1398,86,394663400,11817803
+State,IN,2010,882,48,226948100,3260485
+State,KS,2010,424,21,89756400,848801
+State,KY,2010,456,21,102528600,999206
+State,LA,2010,504,31,92869300,1929453
+State,MA,2010,1340,34,194070700,1938413
+State,MD,2010,555,28,118776800,852869
+State,ME,2010,382,15,57050800,434905
+State,MI,2010,1183,35,318983800,1977368
+State,MN,2010,1325,67,325216500,8813097
+State,MO,2010,926,54,212163800,5372789
+State,MP,2010,1,0,1000000,0
+State,MS,2010,645,45,147828500,2879252
+State,MT,2010,360,12,64227100,404153
+State,NC,2010,922,47,216260800,2238330
+State,ND,2010,220,4,39754700,236901
+State,NE,2010,415,22,113457900,1797600
+State,NH,2010,469,21,58752700,1131322
+State,NJ,2010,821,28,271579200,2327186
+State,NM,2010,240,8,71384600,419211
+State,NV,2010,206,22,54834000,1240559
+State,NY,2010,2402,85,446921500,4394866
+State,OH,2010,1599,69,333489700,4204105
+State,OK,2010,424,26,118182000,2084543
+State,OR,2010,570,27,122679600,1418942
+State,PA,2010,1139,40,288411300,2077863
+State,PR,2010,237,13,20461700,547324
+State,RI,2010,294,7,49932100,183288
+State,SC,2010,275,20,78032000,909236
+State,SD,2010,205,8,41535900,244474
+State,TN,2010,519,25,115438300,2622194
+State,TX,2010,3015,156,962329500,14544591
+State,UT,2010,1039,48,141407000,3631822
+State,VA,2010,693,26,140267300,1633740
+State,VI,2010,16,1,892400,26183
+State,VT,2010,230,8,46758900,447494
+State,WA,2010,1119,55,326940000,4795142
+State,WI,2010,1328,48,350085300,4610579
+State,WV,2010,119,6,29089500,375653
+State,WY,2010,103,3,31914500,36399
+State,AK,2011,99,2,45614400,1234382
+State,AL,2011,339,14,153227200,2369195
+State,AR,2011,269,12,126020100,4860893
+State,AZ,2011,1002,37,402690100,2891952
+State,CA,2011,4905,170,2483427900,17122971
+State,CO,2011,1017,36,404919600,3387179
+State,CT,2011,515,18,148452900,1644759
+State,DC,2011,61,1,16200800,265287
+State,DE,2011,94,6,20299400,682679
+State,FL,2011,1688,86,672317800,10930652
+State,GA,2011,1215,38,833168800,5591687
+State,GU,2011,32,0,8691700,0
+State,HI,2011,211,6,30742800,241073
+State,IA,2011,501,28,206748800,7018248
+State,ID,2011,408,15,85078800,585235
+State,IL,2011,1543,87,545474900,11675250
+State,IN,2011,1089,41,382616200,4833302
+State,KS,2011,443,24,151320600,3538325
+State,KY,2011,507,28,153194700,1761847
+State,LA,2011,492,18,142082600,1463021
+State,MA,2011,1449,26,242790200,1608217
+State,MD,2011,645,26,190825700,4874579
+State,ME,2011,274,3,45136100,33120
+State,MI,2011,1746,52,588141900,4892125
+State,MN,2011,1478,35,487588700,3565383
+State,MO,2011,935,46,335728200,5434693
+State,MS,2011,659,36,230549400,3471897
+State,MT,2011,361,6,85958000,377165
+State,NC,2011,976,51,349207200,5118937
+State,ND,2011,218,4,64300300,304982
+State,NE,2011,419,18,121868900,2526306
+State,NH,2011,569,15,82568800,1745614
+State,NJ,2011,903,30,404084100,3389810
+State,NM,2011,205,5,71063800,145525
+State,NV,2011,272,18,83528500,3304577
+State,NY,2011,2928,87,728211400,7726065
+State,OH,2011,2426,92,531088100,4380208
+State,OK,2011,441,22,194276700,2896508
+State,OR,2011,592,17,176389200,505770
+State,PA,2011,1397,36,453208800,3843212
+State,PR,2011,455,29,38487400,1088924
+State,RI,2011,339,9,87352700,2230727
+State,SC,2011,277,12,162879400,788501
+State,SD,2011,141,1,28674300,85448
+State,TN,2011,457,20,211406900,4447093
+State,TX,2011,3517,142,1451419500,14302514
+State,UT,2011,1141,41,247660100,5494101
+State,VA,2011,658,30,206648500,6410355
+State,VI,2011,4,0,880000,0
+State,VT,2011,247,9,40464200,670729
+State,WA,2011,1174,32,533514900,5661776
+State,WI,2011,1608,45,646963200,8524204
+State,WV,2011,141,2,33189800,56084
+State,WY,2011,104,1,33592800,105643
+State,AK,2012,112,3,52935800,92686
+State,AL,2012,264,10,105677000,909490
+State,AR,2012,152,5,65621200,1321876
+State,AZ,2012,827,25,352996600,3623235
+State,CA,2012,4666,152,2237240900,16407395
+State,CO,2012,900,35,345245900,6757107
+State,CT,2012,432,11,124338200,2316300
+State,DC,2012,53,3,15708000,224650
+State,DE,2012,104,4,41521400,208219
+State,FL,2012,1482,64,627669300,10008057
+State,GA,2012,920,34,604703800,7701772
+State,GU,2012,43,3,5297400,113009
+State,HI,2012,218,6,21139900,292401
+State,IA,2012,414,24,153439800,2437138
+State,ID,2012,395,8,116567000,643115
+State,IL,2012,1378,46,463568900,5526760
+State,IN,2012,890,44,283824800,4522197
+State,KS,2012,389,22,113529700,3010354
+State,KY,2012,363,15,102379500,1233454
+State,LA,2012,377,15,97674000,933288
+State,MA,2012,1303,22,163335700,1901061
+State,MD,2012,491,21,159262900,2253132
+State,ME,2012,247,4,43690600,124459
+State,MI,2012,1513,31,484066700,2851682
+State,MN,2012,1221,37,370275600,5949423
+State,MO,2012,806,43,249381200,5246027
+State,MP,2012,1,0,100000,0
+State,MS,2012,382,14,102528000,612489
+State,MT,2012,272,4,61486800,596710
+State,NC,2012,623,16,295292800,1629123
+State,ND,2012,140,3,39492400,301336
+State,NE,2012,334,15,97349700,1493570
+State,NH,2012,452,9,56612700,298274
+State,NJ,2012,856,21,359355400,1612049
+State,NM,2012,197,3,61199700,669475
+State,NV,2012,237,9,61660000,206920
+State,NY,2012,2591,86,634142700,5027220
+State,OH,2012,2183,76,501905600,9024665
+State,OK,2012,353,14,142801700,982770
+State,OR,2012,569,22,156656800,1135726
+State,PA,2012,1171,36,365732400,5447261
+State,PR,2012,386,19,33354000,548197
+State,RI,2012,254,3,50611200,117332
+State,SC,2012,242,4,137270200,381603
+State,SD,2012,133,9,36605100,1166768
+State,TN,2012,301,10,172327700,1610681
+State,TX,2012,3079,101,1163626300,14397666
+State,UT,2012,1005,35,199388700,1676646
+State,VA,2012,496,17,185179200,2095084
+State,VI,2012,3,0,135000,0
+State,VT,2012,193,6,29947000,284689
+State,WA,2012,999,17,393156000,2033466
+State,WI,2012,1225,34,421572100,4201737
+State,WV,2012,122,2,38792800,23148
+State,WY,2012,95,3,20863900,166761
+State,AK,2013,102,0,50329200,0
+State,AL,2013,245,7,118434500,734668
+State,AR,2013,205,6,83941300,435672
+State,AZ,2013,805,23,365966600,3993358
+State,CA,2013,5181,135,2567599900,10768901
+State,CO,2013,976,24,369746500,2711813
+State,CT,2013,421,17,145934900,1698900
+State,DC,2013,62,2,23647800,203233
+State,DE,2013,104,4,38428100,207025
+State,FL,2013,1684,71,837447900,8068215
+State,GA,2013,1189,27,885932500,4388780
+State,GU,2013,54,1,5462200,8587
+State,HI,2013,221,5,27595800,222221
+State,IA,2013,384,15,133614100,1562879
+State,ID,2013,407,6,100448700,491548
+State,IL,2013,1337,55,576845800,10858073
+State,IN,2013,904,34,302828500,4673712
+State,KS,2013,383,16,124091400,1421438
+State,KY,2013,379,11,102200600,945770
+State,LA,2013,327,7,94735400,1496252
+State,MA,2013,1337,25,219761400,1941980
+State,MD,2013,570,8,215734400,784359
+State,ME,2013,291,8,52051200,1654818
+State,MI,2013,1597,29,509192800,2979839
+State,MN,2013,1210,37,389005700,6581922
+State,MO,2013,828,37,284454100,4506226
+State,MP,2013,1,0,2355000,0
+State,MS,2013,376,12,115770300,584214
+State,MT,2013,247,5,58863000,256080
+State,NC,2013,670,17,331656200,2382845
+State,ND,2013,122,4,28917800,182267
+State,NE,2013,320,20,80631000,2685843
+State,NH,2013,357,12,55771800,1135058
+State,NJ,2013,880,30,416911400,3951696
+State,NM,2013,223,6,89647700,280706
+State,NV,2013,280,10,108056100,1116397
+State,NY,2013,2415,80,666173000,7904549
+State,OH,2013,2400,65,502234900,3728075
+State,OK,2013,356,10,168603200,2234681
+State,OR,2013,591,9,215800500,2250894
+State,PA,2013,1280,34,504959700,4587207
+State,PR,2013,397,21,32822000,439755
+State,RI,2013,232,5,46165100,466050
+State,SC,2013,261,7,176091400,1644110
+State,SD,2013,85,4,38042200,687595
+State,TN,2013,346,7,194421800,462759
+State,TX,2013,3003,136,1467132500,13425339
+State,UT,2013,983,36,258382100,3163805
+State,VA,2013,580,17,245482300,5286736
+State,VI,2013,12,0,1242900,0
+State,VT,2013,154,8,20472200,484861
+State,WA,2013,1104,31,474081200,3513965
+State,WI,2013,1288,37,466328000,4684020
+State,WV,2013,130,2,36343300,418659
+State,WY,2013,89,6,26075700,606374
+State,AK,2014,103,4,53226400,53789
+State,AL,2014,348,29,171820500,4012015
+State,AR,2014,248,5,105643100,575647
+State,AZ,2014,893,28,409668600,3151498
+State,CA,2014,6157,217,3038644200,31134275
+State,CO,2014,1107,32,457895200,2809168
+State,CT,2014,463,7,154884000,390424
+State,DC,2014,66,2,27412400,130629
+State,DE,2014,127,3,33464600,147446
+State,FL,2014,1827,89,954639700,11611769
+State,FM,2014,1,0,30000,0
+State,GA,2014,1119,38,798459300,4931321
+State,GU,2014,57,5,5688300,75428
+State,HI,2014,346,11,27021300,311435
+State,IA,2014,331,10,96573000,1467761
+State,ID,2014,402,9,105776400,869149
+State,IL,2014,1469,51,586154800,8384561
+State,IN,2014,1074,34,343738400,2613674
+State,KS,2014,375,16,122171700,4920224
+State,KY,2014,430,16,107750700,1337225
+State,LA,2014,321,5,144778000,346150
+State,MA,2014,1845,41,255943300,3686118
+State,MD,2014,606,23,221330100,1616146
+State,ME,2014,303,6,44956600,140430
+State,MI,2014,1882,52,545244400,3727339
+State,MN,2014,1356,30,391396600,3101000
+State,MO,2014,881,49,322224500,6660817
+State,MP,2014,1,0,60000,0
+State,MS,2014,362,15,125773200,1458869
+State,MT,2014,262,11,72166400,482970
+State,NC,2014,706,22,361677300,2627617
+State,ND,2014,160,1,39329100,84417
+State,NE,2014,314,6,97027200,915777
+State,NH,2014,394,9,67386000,1458866
+State,NJ,2014,1086,44,444710700,4679502
+State,NM,2014,203,9,77320800,483173
+State,NV,2014,312,12,122816000,523404
+State,NY,2014,2756,98,747518200,13462311
+State,OH,2014,3103,124,575696300,8937926
+State,OK,2014,378,17,170246400,2301252
+State,OR,2014,646,25,239010800,2072897
+State,PA,2014,1448,42,458266500,4657386
+State,PR,2014,443,20,38381900,972483
+State,RI,2014,337,4,55272700,425063
+State,SC,2014,320,13,192872400,1975663
+State,SD,2014,106,5,31520400,598810
+State,TN,2014,353,10,192341600,937703
+State,TX,2014,3494,186,1634277900,22376005
+State,UT,2014,937,35,276777200,3893849
+State,VA,2014,633,26,277130900,3326763
+State,VI,2014,10,0,1070000,0
+State,VT,2014,183,5,25273500,237010
+State,WA,2014,1235,23,515602300,2449412
+State,WI,2014,1382,28,411053900,2377809
+State,WV,2014,116,3,31819400,410208
+State,WY,2014,91,6,35679600,138995
+State,AK,2015,133,4,70876300,526702
+State,AL,2015,413,25,196825000,2564985
+State,AR,2015,330,19,222409000,5670155
+State,AZ,2015,1122,49,518395500,6975488
+State,CA,2015,7762,320,3579550000,24644232
+State,CO,2015,1389,46,520354400,4701281
+State,CT,2015,565,13,170998700,1200549
+State,DC,2015,87,1,37103400,403628
+State,DE,2015,183,6,92714900,161262
+State,FL,2015,2669,143,1263256600,19514121
+State,GA,2015,1628,68,1075984700,6718023
+State,GU,2015,53,1,6588100,50873
+State,HI,2015,597,25,42738300,940150
+State,IA,2015,350,13,97298300,959374
+State,ID,2015,535,11,150134900,1109818
+State,IL,2015,1771,71,651372100,10413175
+State,IN,2015,1215,42,413973300,4625620
+State,KS,2015,398,15,150842500,2514576
+State,KY,2015,505,21,146410700,3063649
+State,LA,2015,371,17,168296100,2167752
+State,MA,2015,2082,59,287749800,4339416
+State,MD,2015,748,26,265494200,6511805
+State,ME,2015,393,7,59032900,496784
+State,MI,2015,2130,77,558703900,8191944
+State,MN,2015,1491,51,403030500,5874856
+State,MO,2015,988,34,323050500,4247409
+State,MP,2015,1,0,100000,0
+State,MS,2015,395,8,151224300,541798
+State,MT,2015,255,5,77254000,457875
+State,NC,2015,1039,45,502947600,7891520
+State,ND,2015,185,4,30991500,281348
+State,NE,2015,357,11,97975000,2288719
+State,NH,2015,428,10,63059900,753992
+State,NJ,2015,1437,58,613885800,5531846
+State,NM,2015,231,6,78675400,141622
+State,NV,2015,478,23,175577900,1689246
+State,NY,2015,3303,102,845444400,9431639
+State,OH,2015,3249,122,658979200,8313971
+State,OK,2015,460,24,203166100,7087324
+State,OR,2015,825,30,291762500,2202277
+State,PA,2015,1673,48,564488000,5699281
+State,PR,2015,513,30,42823400,678906
+State,RI,2015,281,7,54280800,573965
+State,SC,2015,400,15,244661600,2767374
+State,SD,2015,113,2,42573700,164391
+State,TN,2015,519,27,296191000,4056773
+State,TX,2015,4191,219,1963534300,26017983
+State,UT,2015,1061,38,359692300,3863452
+State,VA,2015,782,45,344097800,9218060
+State,VI,2015,18,1,4296700,132877
+State,VT,2015,248,5,37543500,236721
+State,WA,2015,1427,33,607628200,4325914
+State,WI,2015,1408,39,433667300,3880969
+State,WV,2015,94,5,26888100,400926
+State,WY,2015,93,6,28087200,876528
+State,AK,2016,130,5,64026200,651517
+State,AL,2016,463,25,194402700,2835924
+State,AR,2016,333,7,202348800,726204
+State,AZ,2016,1154,42,550286800,6567875
+State,CA,2016,7647,347,3588618800,32250374
+State,CO,2016,1552,51,612539000,3395265
+State,CT,2016,606,18,175996400,1471247
+State,DC,2016,93,1,23694500,118385
+State,DE,2016,148,6,63275800,251043
+State,FL,2016,3016,159,1406900000,16077610
+State,GA,2016,1669,72,1166839700,9931843
+State,GU,2016,46,2,6415200,42058
+State,HI,2016,346,12,29400600,345801
+State,IA,2016,366,11,128861900,628084
+State,ID,2016,485,15,134773900,1768342
+State,IL,2016,1618,62,614568200,11466168
+State,IN,2016,1203,41,374741443,4265785
+State,KS,2016,413,16,164086000,1875269
+State,KY,2016,466,19,156579300,4346361
+State,LA,2016,340,23,156566100,3852538
+State,MA,2016,2260,81,345786900,5838168
+State,MD,2016,762,25,249700700,5216846
+State,ME,2016,292,4,54923000,164247
+State,MH,2016,1,0,75000,0
+State,MI,2016,2228,58,631414100,4555427
+State,MN,2016,1479,52,452164700,3657114
+State,MO,2016,963,37,403546100,6879813
+State,MS,2016,419,13,126875100,1054679
+State,MT,2016,271,6,73322600,197349
+State,NC,2016,1164,38,692698200,3681974
+State,ND,2016,171,5,33449200,324801
+State,NE,2016,341,13,108505300,3200647
+State,NH,2016,461,5,69429000,288819
+State,NJ,2016,1475,47,627322900,6835798
+State,NM,2016,262,6,93044800,200759
+State,NV,2016,504,24,197552000,3378204
+State,NY,2016,3671,123,912238200,14283755
+State,OH,2016,2989,131,732363200,12678242
+State,OK,2016,486,23,216996800,2837726
+State,OR,2016,800,21,304864100,2314102
+State,PA,2016,1811,53,573393500,4600458
+State,PR,2016,537,13,54866800,374685
+State,RI,2016,363,14,55960600,1170708
+State,SC,2016,431,15,233944000,1081479
+State,SD,2016,117,4,42257500,1062052
+State,TN,2016,477,27,264354100,3012007
+State,TX,2016,4724,268,2248422400,33601195
+State,UT,2016,1005,33,401535000,3918803
+State,VA,2016,852,39,330870000,3717036
+State,VI,2016,7,0,1734000,0
+State,VT,2016,248,3,39590100,527201
+State,WA,2016,1520,34,662449100,3783351
+State,WI,2016,1327,35,480918400,7227736
+State,WV,2016,127,3,29097500,127227
+State,WY,2016,106,3,34719200,103286
+State,AK,2017,89,0,43528900,0
+State,AL,2017,414,24,194312000,2766354
+State,AR,2017,304,8,179275700,2273187
+State,AZ,2017,1174,45,619699500,5774420
+State,CA,2017,6995,310,3812608500,40483646
+State,CO,2017,1429,47,683058000,7278320
+State,CT,2017,627,17,186316700,1548567
+State,DC,2017,99,3,42195500,135036
+State,DE,2017,151,3,42591900,442047
+State,FL,2017,3254,194,1475956400,20354974
+State,FM,2017,1,0,100000,0
+State,GA,2017,1553,78,1183636500,16856242
+State,GU,2017,22,0,2834500,0
+State,HI,2017,237,17,38115400,573326
+State,IA,2017,358,14,116749400,2053049
+State,ID,2017,604,22,180989200,3421776
+State,IL,2017,1696,76,751254700,13320216
+State,IN,2017,1220,45,445668700,5161925
+State,KS,2017,388,8,161940700,1509152
+State,KY,2017,449,19,153530600,1663029
+State,LA,2017,326,17,153828300,2183283
+State,MA,2017,2297,127,312967500,7817301
+State,MD,2017,730,32,274456900,5908940
+State,ME,2017,284,5,65823800,603268
+State,MI,2017,2257,66,702041700,6536886
+State,MN,2017,1502,37,479775500,7653805
+State,MO,2017,929,38,381037900,5552106
+State,MS,2017,373,9,150044500,796127
+State,MT,2017,255,5,83365900,396237
+State,NC,2017,1258,55,708412800,5545991
+State,ND,2017,179,4,29951300,139482
+State,NE,2017,351,9,115374800,1380571
+State,NH,2017,465,11,75194900,809344
+State,NJ,2017,1974,125,659681600,12124316
+State,NM,2017,269,10,104998000,896321
+State,NV,2017,470,31,208782400,3645229
+State,NY,2017,3946,171,1007903400,13730246
+State,OH,2017,2933,102,835508000,11851369
+State,OK,2017,499,18,225233600,1966508
+State,OR,2017,779,24,374264800,2253307
+State,PA,2017,1801,65,601993100,6724514
+State,PR,2017,313,6,37294700,485970
+State,RI,2017,302,13,54258600,814809
+State,SC,2017,479,23,330079900,2184691
+State,SD,2017,125,6,44642600,841761
+State,TN,2017,452,26,251534400,3558256
+State,TX,2017,4550,308,2332927300,41236177
+State,UT,2017,971,29,402003600,4069012
+State,VA,2017,913,41,453103700,6519179
+State,VI,2017,6,0,7445000,0
+State,VT,2017,211,2,29042300,484731
+State,WA,2017,1397,31,720013500,4422973
+State,WI,2017,1164,30,452691600,3534255
+State,WV,2017,132,6,40699100,2125494
+State,WY,2017,106,0,26926000,0
+State,AK,2018,94,2,73562000,273736
+State,AL,2018,346,19,174280500,1917085
+State,AR,2018,319,12,187890100,1875316
+State,AZ,2018,1052,38,528410200,3952445
+State,CA,2018,6532,335,3615960600,43132634
+State,CO,2018,1304,48,681480900,5214947
+State,CT,2018,654,31,185499700,2839445
+State,DC,2018,102,2,44090700,125000
+State,DE,2018,167,6,62629100,933696
+State,FL,2018,3370,263,1575829500,31305401
+State,GA,2018,1532,73,1086575100,7698430
+State,GU,2018,14,1,4621000,42535
+State,HI,2018,184,5,36829100,685591
+State,IA,2018,314,8,125986200,716116
+State,ID,2018,482,6,143453900,306960
+State,IL,2018,1811,91,815127800,9740651
+State,IN,2018,1240,27,462326500,3666332
+State,KS,2018,337,12,153073800,2733705
+State,KY,2018,425,18,135591300,882698
+State,LA,2018,420,12,264792200,1495361
+State,MA,2018,1895,113,316658000,10410185
+State,MD,2018,897,42,282537800,4813664
+State,ME,2018,273,3,48696800,121021
+State,MI,2018,2298,73,646914000,7186436
+State,MN,2018,1380,45,413932400,8399710
+State,MO,2018,824,44,379940700,7475419
+State,MS,2018,349,9,138872100,896287
+State,MT,2018,205,2,52278500,135978
+State,NC,2018,1164,44,679635000,4872578
+State,ND,2018,157,6,32649900,524261
+State,NE,2018,281,7,92442000,1434999
+State,NH,2018,508,20,90748000,1155145
+State,NJ,2018,1921,113,704229400,7363072
+State,NM,2018,209,4,109413600,377744
+State,NV,2018,478,31,182546000,3689020
+State,NY,2018,3894,241,949995800,17326098
+State,OH,2018,3053,90,832122000,5594140
+State,OK,2018,450,20,222972100,3495675
+State,OR,2018,817,22,348755700,3159135
+State,PA,2018,1873,60,741210900,5052857
+State,PR,2018,244,2,45950200,79041
+State,RI,2018,276,13,46477200,910824
+State,SC,2018,535,43,289144600,5581282
+State,SD,2018,114,3,41729500,89220
+State,TN,2018,488,29,259030500,2716434
+State,TX,2018,4035,269,2458391400,41247814
+State,UT,2018,919,24,392421600,2383734
+State,VA,2018,933,61,390326400,12053649
+State,VI,2018,4,0,518400,0
+State,VT,2018,191,3,35201300,101783
+State,WA,2018,1430,34,704906000,5131114
+State,WI,2018,1151,33,453784400,5016848
+State,WV,2018,143,6,36093800,762101
+State,WY,2018,84,2,28722500,140436
+State,AK,2019,85,1,54710900,205045
+State,AL,2019,255,9,173097100,2771679
+State,AR,2019,279,12,135635100,1432587
+State,AZ,2019,957,34,517861300,4672789
+State,CA,2019,5527,267,3076518200,41017995
+State,CO,2019,1146,47,638790300,8186034
+State,CT,2019,571,17,195172000,1228160
+State,DC,2019,83,6,29504600,998352
+State,DE,2019,144,13,39638300,663301
+State,FL,2019,3007,190,1491264500,27071905
+State,GA,2019,1358,51,1006857100,14920431
+State,GU,2019,16,0,1502300,0
+State,HI,2019,122,8,30167400,676148
+State,IA,2019,321,9,115331100,1645553
+State,ID,2019,390,9,129198700,872368
+State,IL,2019,1552,73,747915700,9550921
+State,IN,2019,933,25,361736600,4352821
+State,KS,2019,348,11,140580700,1349625
+State,KY,2019,388,5,139291400,427221
+State,LA,2019,316,11,180723800,1018620
+State,MA,2019,1415,54,311583500,3255135
+State,MD,2019,779,42,272619800,9240172
+State,ME,2019,219,4,44263600,134124
+State,MI,2019,1813,43,590411600,5380445
+State,MN,2019,1284,22,443261800,4410296
+State,MO,2019,731,28,327286700,3389376
+State,MS,2019,297,8,128070800,471535
+State,MT,2019,174,2,67204600,153301
+State,NC,2019,995,35,581550700,3474049
+State,ND,2019,113,5,35501300,718375
+State,NE,2019,247,4,88622000,1045737
+State,NH,2019,414,5,87084700,289059
+State,NJ,2019,1607,72,645388400,6321777
+State,NM,2019,218,5,106433100,951273
+State,NV,2019,415,20,170627700,1195162
+State,NY,2019,2925,151,905722600,15183195
+State,OH,2019,2484,68,758027200,7037061
+State,OK,2019,426,9,177311000,1518144
+State,OR,2019,783,29,317059200,2979758
+State,PA,2019,1524,47,557854900,5003768
+State,PR,2019,333,4,47517300,396975
+State,RI,2019,195,4,63251200,327990
+State,SC,2019,482,24,276856000,2626605
+State,SD,2019,99,3,33155000,684913
+State,TN,2019,407,9,234945900,1127825
+State,TX,2019,3307,166,2238523500,41021783
+State,UT,2019,698,21,283517300,2374532
+State,VA,2019,789,45,379333900,8408325
+State,VI,2019,6,0,3876200,0
+State,VT,2019,191,4,28406100,179189
+State,WA,2019,1340,25,693481100,3149771
+State,WI,2019,958,18,378557900,4483437
+State,WV,2019,122,3,39783100,304434
+State,WY,2019,70,2,28475100,263107
+State,AK,2020,63,0,25484900,0
+State,AL,2020,245,10,164328700,2775775
+State,AR,2020,256,5,95137900,1395937
+State,AZ,2020,760,17,492817000,5590274
+State,CA,2020,4473,128,3060080700,17774579
+State,CO,2020,954,27,610112600,2579822
+State,CT,2020,379,3,143580900,344872
+State,DC,2020,58,2,17320000,526318
+State,DE,2020,115,2,55554100,1850238
+State,FL,2020,2082,92,1297730300,13657492
+State,GA,2020,1082,30,907327700,7254152
+State,GU,2020,9,0,1525500,0
+State,HI,2020,66,2,12470400,39287
+State,IA,2020,313,10,151935300,2837942
+State,ID,2020,323,4,113487800,631195
+State,IL,2020,1238,32,760859700,8201782
+State,IN,2020,811,14,408653000,2665312
+State,KS,2020,372,7,168231400,882144
+State,KY,2020,317,8,126955300,1344763
+State,LA,2020,254,8,173883000,1607138
+State,MA,2020,991,18,227475000,1460192
+State,MD,2020,538,12,205690400,534094
+State,ME,2020,185,3,35523000,95278
+State,MI,2020,1474,26,541856400,2502032
+State,MN,2020,1401,15,538917700,2525053
+State,MO,2020,679,17,309308700,5763421
+State,MS,2020,267,7,143007900,343846
+State,MT,2020,165,1,73363400,675020
+State,NC,2020,845,14,666304800,1937849
+State,ND,2020,129,0,37868400,0
+State,NE,2020,228,1,100304900,16815
+State,NH,2020,306,6,70536700,215199
+State,NJ,2020,1005,34,557771100,3636523
+State,NM,2020,177,4,97537000,292452
+State,NV,2020,293,19,148004500,1201739
+State,NY,2020,1783,82,703622000,5221990
+State,OH,2020,2202,45,680002000,6213432
+State,OK,2020,442,14,212242900,3707803
+State,OR,2020,633,14,310863500,868610
+State,PA,2020,1086,18,500694700,4998866
+State,PR,2020,261,0,44299900,0
+State,RI,2020,129,3,37526000,359883
+State,SC,2020,366,13,259563900,1129294
+State,SD,2020,146,2,48473700,408376
+State,TN,2020,351,11,230989600,1677646
+State,TX,2020,2674,90,2090716200,20955678
+State,UT,2020,686,11,365113200,1178162
+State,VA,2020,535,15,310179600,1738565
+State,VI,2020,3,0,1484700,0
+State,VT,2020,155,2,23563500,166635
+State,WA,2020,1069,26,662236900,6215627
+State,WI,2020,846,13,399216200,3299558
+State,WV,2020,162,0,46301100,0
+State,WY,2020,61,4,34637800,219986
+State,AK,2021,100,0,87164400,0
+State,AL,2021,299,8,249194100,5544653
+State,AR,2021,279,5,188635000,830553
+State,AZ,2021,930,19,817613600,2571527
+State,CA,2021,5121,109,5113992200,20438308
+State,CO,2021,1261,41,1029446500,4279719
+State,CT,2021,550,25,258047000,2422320
+State,DC,2021,75,8,40327100,1697929
+State,DE,2021,110,10,47668300,414711
+State,FL,2021,2771,140,2261869100,24371716
+State,GA,2021,1510,27,1549758700,4308934
+State,GU,2021,2,0,671000,0
+State,HI,2021,99,4,25010300,1085639
+State,IA,2021,347,4,173771800,383119
+State,ID,2021,385,3,252234700,264863
+State,IL,2021,1485,42,985012600,19264593
+State,IN,2021,1021,11,569254300,600345
+State,KS,2021,435,6,258985000,1722022
+State,KY,2021,402,7,220762600,489411
+State,LA,2021,318,14,254875600,3976651
+State,MA,2021,936,18,415080600,1530873
+State,MD,2021,580,37,330351900,2988768
+State,ME,2021,242,2,97013100,735909
+State,MI,2021,1833,31,855732400,5405383
+State,MN,2021,1767,32,883064200,5247014
+State,MO,2021,956,18,562876700,2520539
+State,MS,2021,334,10,198482900,812003
+State,MT,2021,243,3,137959200,117667
+State,NC,2021,961,14,922809200,1410399
+State,ND,2021,162,2,75615800,74708
+State,NE,2021,319,4,171630400,1902391
+State,NH,2021,368,4,139041600,205267
+State,NJ,2021,1245,47,950233500,3676305
+State,NM,2021,232,2,176139700,70534
+State,NV,2021,424,15,340433400,2727989
+State,NY,2021,2054,86,1244862100,8929530
+State,OH,2021,2832,71,1032932100,6209020
+State,OK,2021,535,6,349418700,575706
+State,OR,2021,676,15,476429700,2866783
+State,PA,2021,1386,40,847894800,10310967
+State,PR,2021,372,4,78167000,297861
+State,RI,2021,158,2,89855100,693647
+State,SC,2021,487,11,486796700,1630174
+State,SD,2021,146,5,71563700,579672
+State,TN,2021,507,13,466263800,5524925
+State,TX,2021,3566,124,3445849600,30049984
+State,UT,2021,816,22,568766500,4998892
+State,VA,2021,655,9,502894500,1262410
+State,VI,2021,8,0,5253400,0
+State,VT,2021,138,2,40630300,41449
+State,WA,2021,1258,13,980131500,1226650
+State,WI,2021,1183,24,709340300,9476267
+State,WV,2021,170,4,84476000,205746
+State,WY,2021,100,3,55364100,1204992
+Loan size,$150K to $350K,1991,4535,268,1078016339,37125408
+Loan size,$350K to $1M,1991,3203,168,1879018392,50827290
+Loan size,$50K to $150K,1991,5843,435,590057263,27205351
+Loan size,Over $1M,1991,154,8,193425212,3673752
+Loan size,Up to $50K,1991,2589,218,93857053,5738308
+Loan size,$150K to $350K,1992,6235,259,1485605504,35713868
+Loan size,$350K to $1M,1992,4430,174,2622633826,53973339
+Loan size,$50K to $150K,1992,7224,376,727321882,23819751
+Loan size,Over $1M,1992,236,4,293805333,2092144
+Loan size,Up to $50K,1992,3033,236,108602042,5691314
+Loan size,$150K to $350K,1993,6934,220,1655725675,28980015
+Loan size,$350K to $1M,1993,5151,144,3012028884,39055765
+Loan size,$50K to $150K,1993,7876,408,793303890,25605060
+Loan size,Over $1M,1993,290,2,363610243,750232
+Loan size,Up to $50K,1993,3114,238,114203137,6272511
+Loan size,$150K to $350K,1994,8355,351,1994260392,48293669
+Loan size,$350K to $1M,1994,5754,165,3345286444,47336196
+Loan size,$50K to $150K,1994,11071,798,1091929635,50926882
+Loan size,Not reported,1994,1,0,0,0
+Loan size,Over $1M,1994,432,6,534595412,3193935
+Loan size,Up to $50K,1994,6511,697,231037691,16786494
+Loan size,$150K to $350K,1995,8238,392,1948172349,55847186
+Loan size,$350K to $1M,1995,5049,151,2658428565,42790047
+Loan size,$50K to $150K,1995,18242,1666,1687056853,98557540
+Loan size,Not reported,1995,1,0,-120000,0
+Loan size,Over $1M,1995,236,4,302189478,2095519
+Loan size,Up to $50K,1995,16930,1984,578895566,48178338
+Loan size,$150K to $350K,1996,6978,341,1649680127,49565384
+Loan size,$350K to $1M,1996,4489,177,2563088753,53912284
+Loan size,$50K to $150K,1996,14923,1306,1385505313,78879321
+Loan size,Over $1M,1996,482,13,618403307,7051153
+Loan size,Up to $50K,1996,12866,1387,424303467,32867486
+Loan size,$150K to $350K,1997,7917,482,1870240901,69762662
+Loan size,$350K to $1M,1997,5814,194,3441230400,64072770
+Loan size,$50K to $150K,1997,13829,1096,1306971636,69452307
+Loan size,Over $1M,1997,729,17,950367007,10125485
+Loan size,Up to $50K,1997,10533,1004,354110425,24066164
+Loan size,$150K to $350K,1998,7565,468,1801430043,70620746
+Loan size,$350K to $1M,1998,5661,264,3394245421,90271870
+Loan size,$50K to $150K,1998,12432,1023,1183879080,66457193
+Loan size,Over $1M,1998,736,26,991244603,16607558
+Loan size,Up to $50K,1998,9623,990,321451146,24377153
+Loan size,$150K to $350K,1999,7438,457,1769117083,72675646
+Loan size,$350K to $1M,1999,6293,319,3824228864,123815268
+Loan size,$50K to $150K,1999,13367,1153,1347762751,78974549
+Loan size,Not reported,1999,1,0,0,0
+Loan size,Over $1M,1999,1062,58,1452802318,42299378
+Loan size,Up to $50K,1999,8936,859,289620001,21498820
+Loan size,$150K to $350K,2000,7235,327,1743028113,52999720
+Loan size,$350K to $1M,2000,6799,279,4199382413,118117101
+Loan size,$50K to $150K,2000,13283,936,1358637990,67935731
+Loan size,Over $1M,2000,1062,32,1404808208,26887476
+Loan size,Up to $50K,2000,9221,797,293512235,20395778
+Loan size,$150K to $350K,2001,6575,263,1591319460,44689184
+Loan size,$350K to $1M,2001,5921,176,3564677707,66308925
+Loan size,$50K to $150K,2001,13369,855,1397206001,64155464
+Loan size,Over $1M,2001,1271,27,1683563572,19994704
+Loan size,Up to $50K,2001,10184,864,313148086,21492725
+Loan size,$150K to $350K,2002,7111,323,1729101520,48801307
+Loan size,$350K to $1M,2002,6961,193,4196364897,66437326
+Loan size,$50K to $150K,2002,14486,1137,1535124973,84423487
+Loan size,Over $1M,2002,2013,34,2678617097,17995033
+Loan size,Up to $50K,2002,14613,1224,428668375,29361544
+Loan size,$150K to $350K,2003,7757,328,1876181138,50182373
+Loan size,$350K to $1M,2003,6348,140,3599395944,43427178
+Loan size,$50K to $150K,2003,15367,956,1624085750,70290741
+Loan size,Over $1M,2003,1416,19,1858379425,10704878
+Loan size,Up to $50K,2003,28220,3066,729931302,63801433
+Loan size,$150K to $350K,2004,8523,421,2067539879,67678715
+Loan size,$350K to $1M,2004,7537,191,4415977630,67635585
+Loan size,$50K to $150K,2004,17907,1302,1842382939,97469824
+Loan size,Over $1M,2004,1744,29,2476120723,18419646
+Loan size,Up to $50K,2004,35571,4659,968554505,106082846
+Loan size,$150K to $350K,2005,9394,648,2291914138,112787403
+Loan size,$350K to $1M,2005,7305,299,4357861819,109891750
+Loan size,$50K to $150K,2005,20187,2367,2039654571,180195554
+Loan size,Over $1M,2005,2292,65,3323130910,49375433
+Loan size,Up to $50K,2005,45247,7757,1194289338,181457092
+Loan size,$150K to $350K,2006,9307,1143,2283163225,210237895
+Loan size,$350K to $1M,2006,6736,511,4004474128,201017661
+Loan size,$50K to $150K,2006,17292,3813,1715357828,303815236
+Loan size,Over $1M,2006,2303,111,3401492390,104741774
+Loan size,Up to $50K,2006,50927,13705,1346471565,328106998
+Loan size,$150K to $350K,2007,9079,1335,2224256674,263906108
+Loan size,$350K to $1M,2007,6684,697,3964525074,301497492
+Loan size,$50K to $150K,2007,16685,4467,1636087234,358101069
+Loan size,Over $1M,2007,2218,124,3301560138,118135664
+Loan size,Up to $50K,2007,53596,17698,1451994946,446728259
+Loan size,$150K to $350K,2008,8095,913,1998670743,179221549
+Loan size,$350K to $1M,2008,6088,437,3599229858,190754452
+Loan size,$50K to $150K,2008,11406,1906,1146902142,153812501
+Loan size,Over $1M,2008,2287,80,3438588408,87294468
+Loan size,Up to $50K,2008,33731,9765,917043153,241859139
+Loan size,$150K to $350K,2009,6348,259,1578684788,46373542
+Loan size,$350K to $1M,2009,4484,118,2705168636,50703879
+Loan size,$50K to $150K,2009,7633,405,776794165,31151770
+Loan size,Over $1M,2009,1768,35,2646218292,36057821
+Loan size,Up to $50K,2009,16396,2255,431474398,43955355
+Loan size,$150K to $350K,2010,7189,204,1791444100,36335129
+Loan size,$350K to $1M,2010,5799,102,3497635900,43150817
+Loan size,$50K to $150K,2010,8029,315,820645600,23487801
+Loan size,Over $1M,2010,2458,30,3651748100,23647646
+Loan size,Up to $50K,2010,16434,1302,423272000,22830298
+Loan size,$150K to $350K,2011,8071,217,2001704800,36877547
+Loan size,$350K to $1M,2011,7890,132,4790957200,50585634
+Loan size,$50K to $150K,2011,9293,357,951137100,27656197
+Loan size,Over $1M,2011,4190,61,8017812500,58112025
+Loan size,Up to $50K,2011,16142,898,440326200,18877326
+Loan size,$150K to $350K,2012,7316,192,1848716000,33531858
+Loan size,$350K to $1M,2012,5901,111,3566939700,40113183
+Loan size,$50K to $150K,2012,8556,298,866695000,21274942
+Loan size,Over $1M,2012,3364,43,6541292500,34519117
+Loan size,Up to $50K,2012,13717,631,396594500,14910554
+Loan size,$150K to $350K,2013,7928,205,2007246300,37247107
+Loan size,$350K to $1M,2013,6683,114,4095352900,41929751
+Loan size,$50K to $150K,2013,8734,346,893202600,27453672
+Loan size,Over $1M,2013,4059,21,8085318300,22239728
+Loan size,Up to $50K,2013,12981,555,373745500,13034471
+Loan size,$150K to $350K,2014,7524,204,1953100300,38592819
+Loan size,$350K to $1M,2014,6758,108,4113962500,42527646
+Loan size,$50K to $150K,2014,11207,448,1189102300,38112130
+Loan size,Over $1M,2014,4547,38,9128212000,45541604
+Loan size,Up to $50K,2014,15872,813,460237600,17697379
+Loan size,$150K to $350K,2015,8836,291,2302473100,57134511
+Loan size,$350K to $1M,2015,7982,134,4841820100,48707784
+Loan size,$50K to $150K,2015,13493,614,1447281100,55949996
+Loan size,Over $1M,2015,5536,47,11175240000,53447156
+Loan size,Up to $50K,2015,19525,1046,547867800,22855474
+Loan size,$150K to $350K,2016,9247,348,2446264300,75682557
+Loan size,$350K to $1M,2016,8127,112,4943322100,41526098
+Loan size,$50K to $150K,2016,13922,676,1507931643,63701188
+Loan size,Over $1M,2016,5884,35,12180234100,42684681
+Loan size,Up to $50K,2016,19565,1019,517553300,21168863
+Loan size,$150K to $350K,2017,9351,404,2473145200,88160781
+Loan size,$350K to $1M,2017,8412,123,5146088900,52036749
+Loan size,$50K to $150K,2017,14636,818,1599235200,79994811
+Loan size,Over $1M,2017,6263,40,13338514400,49868166
+Loan size,Up to $50K,2017,17400,1027,490682100,24347213
+Loan size,$150K to $350K,2018,9581,422,2520043700,87924196
+Loan size,$350K to $1M,2018,8091,107,4983700800,42537445
+Loan size,$50K to $150K,2018,14001,961,1474628100,91182194
+Loan size,Over $1M,2018,6188,33,13360359500,43107842
+Loan size,Up to $50K,2018,16311,997,468526600,24484110
+Loan size,$150K to $350K,2019,9438,358,2483988300,78423098
+Loan size,$350K to $1M,2019,7316,120,4493117900,51172860
+Loan size,$50K to $150K,2019,10876,610,1178895500,59788361
+Loan size,Over $1M,2019,5506,38,12046045700,56917339
+Loan size,Up to $50K,2019,12522,653,349014500,14260524
+Loan size,$150K to $350K,2020,7253,165,1916344600,33416857
+Loan size,$350K to $1M,2020,6791,76,4229547000,30291307
+Loan size,$50K to $150K,2020,7739,298,836194200,28640467
+Loan size,Over $1M,2020,5582,34,12256258800,51045930
+Loan size,Up to $50K,2020,9078,368,264328900,8124088
+Loan size,$150K to $350K,2021,8734,169,2294456200,35450864
+Loan size,$350K to $1M,2021,11157,113,7033808200,50086651
+Loan size,$50K to $150K,2021,7729,335,832824500,31424363
+Loan size,Over $1M,2021,9671,56,21791712900,82566021
+Loan size,Up to $50K,2021,7858,503,224846600,10649534
+Loan type,Term loan,1991,16324,1097,3834374259,124570110
+Loan type,Line of credit,1992,10,6,3370000,1055430
+Loan type,Term loan,1992,21148,1043,5234598587,120234986
+Loan type,Line of credit,1993,3,3,1250000,676355
+Loan type,Term loan,1993,23362,1009,5937621828,99987227
+Loan type,Term loan,1994,32124,2017,7197109574,166537176
+Loan type,Line of credit,1995,27,10,10165000,2460187
+Loan type,Term loan,1995,48669,4187,7164457811,245008443
+Loan type,Line of credit,1996,50,26,7052600,2257693
+Loan type,Term loan,1996,39688,3198,6633928367,220017934
+Loan type,Line of credit,1997,193,92,15030500,4094145
+Loan type,Term loan,1997,38629,2701,7907889869,233385242
+Loan type,Line of credit,1998,456,247,27142600,8831066
+Loan type,Term loan,1998,35561,2524,7665107693,259503453
+Loan type,Line of credit,1999,660,204,42494200,9161078
+Loan type,Term loan,1999,36437,2642,8641036817,330102584
+Loan type,Line of credit,2000,1449,387,83523000,17241455
+Loan type,Term loan,2000,36151,1984,8915845959,269094351
+Loan type,Line of credit,2001,3062,548,167071112,22628532
+Loan type,Term loan,2001,34258,1637,8382843714,194012471
+Loan type,Line of credit,2002,6181,749,287706533,31403785
+Loan type,Term loan,2002,39003,2162,10280170329,215614913
+Loan type,Line of credit,2003,14524,1465,571207825,46124247
+Loan type,Term loan,2003,44584,3044,9116765734,192282356
+Loan type,Line of credit,2004,19819,1941,946680578,73209602
+Loan type,Term loan,2004,51463,4661,10823895098,284077014
+Loan type,Line of credit,2005,27980,3498,1424455166,142131462
+Loan type,Term loan,2005,56445,7638,11782395610,491575770
+Loan type,Line of credit,2006,35699,8559,1657709137,328680583
+Loan type,Term loan,2006,50866,10724,11093249999,819238981
+Loan type,Line of credit,2007,36821,11382,1709059613,435156044
+Loan type,Term loan,2007,51441,12939,10869364452,1053212548
+Loan type,Line of credit,2008,21986,5593,1147206759,214928170
+Loan type,Term loan,2008,39621,7508,9953227544,638013939
+Loan type,Line of credit,2009,9871,840,727745199,36066607
+Loan type,Term loan,2009,26758,2232,7410595080,172175761
+Loan type,Line of credit,2010,10159,424,881137400,21753367
+Loan type,Term loan,2010,29750,1529,9303608300,127698324
+Loan type,Line of credit,2011,13462,539,1512855400,28826333
+Loan type,Term loan,2011,32124,1126,14689082400,163282395
+Loan type,Line of credit,2012,12410,500,1267174800,26345901
+Loan type,Term loan,2012,26444,775,11953062900,118003753
+Loan type,Line of credit,2013,12078,445,1364222300,25261222
+Loan type,Term loan,2013,28307,796,14090643300,116643508
+Loan type,Line of credit,2014,14483,674,1401556100,34560166
+Loan type,Term loan,2014,31425,937,15443058600,147911413
+Loan type,Line of credit,2015,18158,899,1593567900,42614360
+Loan type,Term loan,2015,37214,1233,18721114200,195480562
+Loan type,Line of credit,2016,18783,896,1586209500,33629554
+Loan type,Term loan,2016,37962,1294,20009095943,211133833
+Loan type,Line of credit,2017,16718,814,1538453100,39218366
+Loan type,Term loan,2017,39344,1598,21509212700,255189354
+Loan type,Line of credit,2018,15504,797,1521359600,37272803
+Loan type,Term loan,2018,38668,1723,21285899100,251962983
+Loan type,Line of credit,2019,12215,562,1281083600,29072669
+Loan type,Term loan,2019,33443,1217,19269978300,231489511
+Loan type,Line of credit,2020,8666,288,1123476400,16493802
+Loan type,Term loan,2020,27777,653,18379197100,135024845
+Loan type,Line of credit,2021,9062,434,1590209500,21236447
+Loan type,Term loan,2021,36087,742,30587438900,188940987

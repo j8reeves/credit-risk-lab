@@ -2,13 +2,21 @@
 
 A Streamlit website for exploring credit risk, starting with defaults on SBA 7(a) small business loans.
 
-**Status:** early setup. The tabs are placeholders.
+**Status:** the Small Business Loans tab is built. The other two are planned.
 
 ## Tabs
 
 - **Small Business Loans:** SBA 7(a) loan defaults
 - **Company Credit Snapshot:** planned, using SEC EDGAR filings
 - **Credit Cycle Monitor:** planned, using FRED economic data
+
+## Method
+
+Loans are grouped by the fiscal year they were approved (vintage analysis). A loan counts as a default if it was charged off within 5 years of approval. Only years with a full 5 years of history are compared. Cancelled and undisbursed loans are left out.
+
+Banks usually define default as 90 or more days past due, but the SBA does not publish missed payments, so charge-off is used instead.
+
+Source: [SBA 7(a) and 504 FOIA data](https://data.sba.gov/dataset/7a-504-foia), updated quarterly.
 
 ## Run it locally (Windows PowerShell)
 
@@ -19,4 +27,13 @@ py -3.12-64 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 streamlit run app.py
+```
+
+## Refresh the data
+
+The app uses the small tables in `data/processed/`. To rebuild them from the SBA's files (about 900 MB), delete any older loan files in `data/raw/`, then run:
+
+```powershell
+python scripts/download_sba.py
+python scripts/summarize_sba.py
 ```
