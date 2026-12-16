@@ -1,0 +1,1767 @@
+lender_id,BankName,BankCity,BankState
+1,1NB Bank,Carlyle,IL
+2,1st Community FCU,San Angelo,TX
+3,1st Financial Bank USA,Dakota Dunes,SD
+4,1st Security Bank of Washington,Mountlake Terrace,WA
+5,1st Source Bank,South Bend,IN
+6,1st State Bank,Saginaw,MI
+7,1st Summit Bank,Johnstown,PA
+8,21st Century Bank,Loretto,MN
+9,"22nd State Bank, A Division of 22nd State Banking Company",Mobile,AL
+10,360 FCU,Windsor Locks,CT
+11,4Front Credit Union,Traverse City,MI
+12,5Star Bank,Colorado Springs,CO
+13,A N E C A FCU,Shreveport,LA
+14,ACC Capital,Little Rock,AR
+15,ACNB Bank,Gettysburg,PA
+16,"AMPAC Tri-State CDC, Inc.",Ontario,CA
+17,AVB Bank,Broken Arrow,OK
+18,AbbyBank,Abbotsford,WI
+19,Academy Bank National Association,Kansas City,MO
+20,Access Bank,Omaha,NE
+21,Access to Capital for Entrepreneurs,Cleveland,GA
+22,Accion Opportunity Fund Community Development,San Jose,CA
+23,Accompany Capital,New York,NY
+24,Accordia Bank,Provo,UT
+25,Achieva CU,Dunedin,FL
+26,Adams Bank & Trust,Ogallala,NE
+27,Adams Community Bank,Adams,MA
+28,Adelphi Bank,Columbus,OH
+29,Adventure CU,Grand Rapids,MI
+30,Affinity Plus FCU,Saint Paul,MN
+31,African Development Center,Minneapolis,MN
+32,"Agility Bank, National Association",Houston,TX
+33,Air Academy Federal Credit Union,Colorado Springs,CO
+34,"Alaska Growth Capital BIDCO, Inc.",Anchorage,AK
+35,"Alerus Financial, National Association",Grand Forks,ND
+36,Align Credit Union,Lowell,MA
+37,All Capital Bank,Locust Grove,OK
+38,All One Credit Union,Leominster,MA
+39,Alliance Bank,Francesville,IN
+40,Alliance Bank,Lake City,MN
+41,Alliance Catholic CU,Farmington Hills,MI
+42,Alliance Credit Union,Lubbock,TX
+43,Alma Bank,Astoria,NY
+44,Alpine Bank,Glenwood Springs,CO
+45,AltCap,Kansas City,MO
+46,AltaOne FCU,Ridgecrest,CA
+47,Altos Bank,Los Altos,CA
+48,Altra Federal Credit Union,Onalaska,WI
+49,Ambler Savings Bank,Ambler,PA
+50,"Amerant Bank, National Association",Coral Gables,FL
+51,AmeriState Bank,Atoka,OK
+52,America First Federal Credit Union,Riverdale,UT
+53,American Bank,Allentown,PA
+54,American Bank,Covington,LA
+55,"American Bank & Trust Company, Inc.",Bowling Green,KY
+56,American Bank and Trust,Sioux Falls,SD
+57,American Bank of Commerce,Wolfforth,TX
+58,American Bank of Freedom,Wellsville,MO
+59,"American Bank, National Association",Dallas,TX
+60,American Business Bank,Anaheim,CA
+61,"American Commerce Bank, National Association",Bremen,GA
+62,American Community Bank & Trust,Woodstock,IL
+63,American Community Bank of Indiana,Munster,IN
+64,American Continental Bank,City Of Industry,CA
+65,American Federal Bank,Fargo,ND
+66,American Momentum Bank,College Station,TX
+67,American National Bank and Trust,Wichita Falls,TX
+68,American National Bank of Minnesota,Baxter,MN
+69,American National Bank-Fox Cities,Appleton,WI
+70,American Pride Bank,Macon,GA
+71,American Riviera Bank,Santa Barbara,CA
+72,American United FCU,West Jordan,UT
+73,Americu CU,Rome,NY
+74,Ameris Bank,Atlanta,GA
+75,Amistad Bank,Del Rio,TX
+76,Andover State Bank,Andover,KS
+77,Androscoggin Savings Bank,Lewiston,ME
+78,Anstaff Bank,Green Forest,AR
+79,Apex Bank,Camden,TN
+80,Arbor Bank,Nebraska City,NE
+81,Arcadian Bank,Hartland,MN
+82,Arcata Economic Development Corporation,Eureka,CA
+83,Arize FCU,State College,PA
+84,Arizona Capital Source,Tucson,AZ
+85,Arizona Financial Credit Union,Phoenix,AZ
+86,Arkansas FCU,Little Rock,AR
+87,Arlo Bank,Springfield,MO
+88,Armstrong Bank,Muskogee,OK
+89,Arrow Bank National Association,Glens Falls,NY
+90,Arrowhead Federal Credit Union,Rancho Cucamonga,CA
+91,Arvest Bank,Fayetteville,AR
+92,Ascent Bank,Helena,MT
+93,Asian Bank,Philadelphia,PA
+94,Aspire Bank,Fargo,ND
+95,Assemblies of God CU,Springfield,MO
+96,Associated Bank National Association,Green Bay,WI
+97,Atlantic Regional Federal Credit Union,South Portland,ME
+98,Atlantic Union Bank,Richmond,VA
+99,Austin Bank Texas National Association,Jacksonville,TX
+100,Availa Bank,Carroll,IA
+101,Avana Bank,Abilene,TX
+102,Avidia Bank,Hudson,MA
+103,B:Side Capital,Denver,CO
+104,BANK,Wapello,IA
+105,BANK360,Cordell,OK
+106,BANKWEST,Rockford,MN
+107,"BBIF Captial, Inc.",Orlando,FL
+108,BDC Community Capital Corporation,Wakefield,MA
+109,BHCU D/B/A Propell Credit Union,Ridley Park,PA
+110,BHM Bank,Birmingham,AL
+111,BLC Community Bank,Little Chute,WI
+112,BMO Bank National Association,Chicago,IL
+113,BNC National Bank,Glendale,AZ
+114,"BOKF, National Association",Tulsa,OK
+115,BOM Bank,Natchitoches,LA
+116,"Baltimore Community Lending, Inc.",Baltimore,MD
+117,Banc of California,Los Angeles,CA
+118,BancFirst,Oklahoma City,OK
+119,Banco Popular de Puerto Rico,San Juan,PR
+120,Banesco USA,Miami,FL
+121,Bangor Savings Bank,Bangor,ME
+122,Bank CMG,Madison,WI
+123,"Bank First, N.A.",Manitowoc,WI
+124,Bank Five Nine,Oconomowoc,WI
+125,Bank Iowa,West Des Moines,IA
+126,Bank Michigan,Brooklyn,MI
+127,Bank Midwest,Spirit Lake,IA
+128,Bank OZK,Little Rock,AR
+129,"Bank of America, National Association",Charlotte,NC
+130,Bank of Ann Arbor,Ann Arbor,MI
+131,Bank of Bartlett,Bartlett,TN
+132,Bank of Belleville,Belleville,IL
+133,Bank of Bozeman,Bozeman,MT
+134,Bank of Bridger National Association,Bridger,MT
+135,Bank of Central Florida,Lakeland,FL
+136,Bank of Clarke,Berryville,VA
+137,Bank of Colorado,Fort Collins,CO
+138,Bank of Commerce,Duncan,OK
+139,Bank of Commerce,Greenwood,MS
+140,Bank of Dudley,Dudley,GA
+141,Bank of Franklin County,Washington,MO
+142,Bank of Guam,Hagatna (Agana),GU
+143,Bank of Hawaii,Honolulu,HI
+144,Bank of Hays,Hays,KS
+145,Bank of Hope,Los Angeles,CA
+146,Bank of Hydro,Hydro,OK
+147,Bank of Jackson Hole Trust,Jackson,WY
+148,Bank of Luxemburg,Luxemburg,WI
+149,Bank of New Hampshire,Laconia,NH
+150,Bank of Newington,Newington,GA
+151,Bank of O'Fallon,O'Fallon,IL
+152,Bank of Oak Ridge,Oak Ridge,NC
+153,Bank of Pontiac,Pontiac,IL
+154,Bank of Prairie Du Sac,Prairie Du Sac,WI
+155,Bank of San Francisco,San Francisco,CA
+156,Bank of Springfield,Springfield,IL
+157,Bank of St. Francisville,Saint Francisville,LA
+158,Bank of Sun Prairie,Sun Prairie,WI
+159,Bank of Travelers Rest,Travelers Rest,SC
+160,Bank of Utah,Ogden,UT
+161,Bank of Washington,Washington,MO
+162,Bank of Wisconsin Dells,Wisconsin Dells,WI
+163,Bank of the Flint Hills,Wamego,KS
+164,Bank of the Orient,San Francisco,CA
+165,Bank of the Rockies,Helena,MT
+166,Bank of the Southwest,Roswell,NM
+167,Bank of the Valley,Bellwood,NE
+168,Bank of the West,Grapevine,TX
+169,Bank3,Memphis,TN
+170,Bank7,Oklahoma City,OK
+171,BankCherokee,Saint Paul,MN
+172,BankFirst,Norfolk,NE
+173,BankFirst Financial Services,Columbus,MS
+174,BankGloucester,Gloucester,MA
+175,BankIowa,Cedar Rapids,IA
+176,BankNewport,Middletown,RI
+177,BankPlus,Belzoni,MS
+178,BankSouth,Greensboro,GA
+179,BankStar Financial,Elkton,SD
+180,"BankUnited, National Association",Miami Lakes,FL
+181,BankVista,Sartell,MN
+182,Bankers Trust Company,Des Moines,IA
+183,Bankwell Bank,New Canaan,CT
+184,Banner Bank,Walla Walla,WA
+185,Bar Harbor Bank & Trust,Bar Harbor,ME
+186,Barksdale FCU,Bossier City,LA
+187,"Barrington Bank & Trust Company, National Association",Barrington,IL
+188,Barwick Banking Company,Barwick,GA
+189,Bath Savings Institution,Bath,ME
+190,Bay State Savings Bank,Worcester,MA
+191,BayFirst National Bank,Saint Petersburg,FL
+192,BayPort Federal Credit Union,Newport News,VA
+193,Baybank,Gladstone,MI
+194,Baycoast Bank,Swansea,MA
+195,Beach Cities Commercial Bank,Irvine,CA
+196,Beacon Bank and Trust,Brookline,MA
+197,Beacon Business Bank National Association,San Francisco,CA
+198,Beacon Community Bank,Mount Pleasant,SC
+199,Belgrade State Bank,Belgrade,MO
+200,Bell Bank,Fargo,ND
+201,Bellwether Community CU,Manchester,NH
+202,Beneficial State Bank,Oakland,CA
+203,Better Banks,Peoria,IL
+204,"Beverly Bank & Trust Company, National Association",Chicago,IL
+205,Black Hills FCU,Rapid City,SD
+206,Blue Ridge Bank National Association,Martinsville,VA
+207,Blue Sky Bank,Pawhuska,OK
+208,Bonvenu Bank NA,Bossier City,LA
+209,Branson Bank,Branson,MO
+210,Bravera Bank,Dickinson,ND
+211,Bridgewater Bank,Saint Louis Park,MN
+212,BrightBridge Credit Union,Lawrence,MA
+213,"Brightbridge, Inc.",Chattanooga,TN
+214,Brighton Bank,Salt Lake City,UT
+215,Bristol County Savings Bank,Taunton,MA
+216,Bristol Morgan Bank,Oakfield,WI
+217,Broadway National Bank,San Antonio,TX
+218,Brooklyn Cooperative Federal Credit Union,Brooklyn,NY
+219,Bruning Bank,Bruning,NE
+220,Bryant Bank,Tuscaloosa,AL
+221,Buckeye State Bank,Powell,OH
+222,Builtwell Bank,Chattanooga,TN
+223,Burke & Herbert Bank & Trust Company,Alexandria,VA
+224,Busey Bank,Champaign,IL
+225,Business Development Corporation of South Carolina,Columbia,SC
+226,Business Finance Capital,Los Angeles,CA
+227,Business Initiative Corporation of New York,Bronx,NY
+228,"Business Resource Capital Specialty BIDCO, Inc.",New Orleans,LA
+229,Byline Bank,Chicago,IL
+230,CASE CU,Lansing,MI
+231,CBI Bank and Trust,Muscatine,IA
+232,CCFBank National Association,Altoona,WI
+233,CDC Small Business Finance Corp.,San Diego,CA
+234,CFBank National Association,Columbus,OH
+235,CIBC Bank USA,Chicago,IL
+236,CIBM Bank,Champaign,IL
+237,CLIMB Fund,Charleston,SC
+238,CNB Bank,Clearfield,PA
+239,"CNB Bank, Inc.",Berkeley Springs,WV
+240,"CRF Small Business Loan Company, LLC",Minneapolis,MN
+241,CS Bank,Eureka Springs,AR
+242,CTBC Bank Corp. (USA),Los Angeles,CA
+243,Cache Valley Bank,Logan,UT
+244,CalPrivate Bank,La Jolla,CA
+245,Caldwell Bank and Trust Company,Columbia,LA
+246,"California Bank of Commerce, NA",San Diego,CA
+247,California Coastal Certified Development Company,Salinas,CA
+248,California FarmLink,Aptos,CA
+249,California Federal Credit Union,Glendale,CA
+250,"California International Bank, A National Banking Association",Westminster,CA
+251,California Statewide Certified Development Corporation,Davis,CA
+252,Cambridge Savings Bank,Cambridge,MA
+253,Camden National Bank,Camden,ME
+254,Campbell County Bank,Herreid,SD
+255,Canvas Credit Union,Lone Tree,CO
+256,Canyon View Federal Credit Union,Salt Lake City,UT
+257,"Cape & Islands Community Development, Inc.",Centerville,MA
+258,Cape Ann Savings Bank,Gloucester,MA
+259,Cape and Coast Bank,Hyannis,MA
+260,Capital Bank,Houston,TX
+261,"Capital Bank, National Association",Rockville,MD
+262,Capital Certified Development Corporation,Austin,TX
+263,Capital Credit Union,Bismarck,ND
+264,Capital One National Association,Mclean,VA
+265,Capitol Bank,Madison,WI
+266,Capitol Federal Savings Bank,Topeka,KS
+267,Capitol National Bank,Lansing,MI
+268,"Carolina Community Impact, Inc.",Raleigh,NC
+269,Carolina Small Business Development Fund,Raleigh,NC
+270,Carson Bank,Mulvane,KS
+271,Carter FCU,Springhill,LA
+272,Cathay Bank,Los Angeles,CA
+273,Cayuga Lake National Bank,Union Springs,NY
+274,Cedar Rapids Bank and Trust Company,Cedar Rapids,IA
+275,Celtic Bank Corporation,Salt Lake City,UT
+276,"CenTrust Bank, A Division of SmartBiz Bank National Association",Northbrook,IL
+277,Centennial Bank,Conway,AR
+278,Centennial Bank,Trezevant,TN
+279,"Centerstone SBA Lending, Inc.",Los Angeles,CA
+280,Centier Bank,Whiting,IN
+281,Centra Credit Union,Columbus,IN
+282,Central Bank,Provo,UT
+283,Central Bank,Storm Lake,IA
+284,Central Bank,Tampa,FL
+285,Central Bank & Trust Co.,Lexington,KY
+286,Central National Bank,Junction City,KS
+287,Central Pacific Bank,Honolulu,HI
+288,Central State Bank,Calera,AL
+289,Central State Bank,Coralville,IA
+290,Central Virginia Federal Credit Union,Lynchburg,VA
+291,Centris Federal Credit Union,Omaha,NE
+292,Century Bank,Santa Fe,NM
+293,Century Bank and Trust,Coldwater,MI
+294,Certified Development Corporation of South Carolina,Columbia,SC
+295,Charlevoix State Bank,Charlevoix,MI
+296,Charter Bank,Johnston,IA
+297,Chelsea State Bank,Chelsea,MI
+298,Chemung Canal Trust Company,Elmira,NY
+299,Chippewa Valley Bank,Hayward,WI
+300,Choice Financial Group,Fargo,ND
+301,ChoiceOne Bank,Sparta,MI
+302,Christian Financial CU,Sterling Heights,MI
+303,Ciera Bank,Graham,TX
+304,Citadel FCU,Exton,PA
+305,"Citibank, N.A.",Sioux Falls,SD
+306,Citizens & Northern Bank,Wellsboro,PA
+307,Citizens 1st Bank,Tyler,TX
+308,Citizens Alliance Bank,Clara City,MN
+309,Citizens Bank,Elizabethton,TN
+310,Citizens Bank,Mooresville,IN
+311,Citizens Bank,Mukwonago,WI
+312,Citizens Bank & Trust,Guntersville,AL
+313,Citizens Bank & Trust Co,Hutchinson,MN
+314,Citizens Bank & Trust Company,Plaquemine,LA
+315,Citizens Bank Minnesota,New Ulm,MN
+316,Citizens Bank of Las Cruces,Las Cruces,NM
+317,"Citizens Bank of West Virginia, Inc",Elkins,WV
+318,"Citizens Bank, National Association",Providence,RI
+319,Citizens Business Bank National Association,Ontario,CA
+320,Citizens First Bank,Clinton,IA
+321,Citizens National Bank of Cheboygan,Cheboygan,MI
+322,Citizens Progressive Bank,Winnsboro,LA
+323,Citizens State Bank,Hudson,WI
+324,Citizens State Bank,Monticello,IA
+325,Citizens State Bank,Woodville,TX
+326,Citizens State Bank of La Crosse,La Crosse,WI
+327,Citizens State Bank of New Castle,New Castle,IN
+328,Citizens State Bank of Roseau,Roseau,MN
+329,Citizens Trust Bank,Atlanta,GA
+330,City & County CU,Saint Paul,MN
+331,City Bank,Lubbock,TX
+332,City Bank & Trust Co.,Lincoln,NE
+333,"City First Bank, National Association",Washington,DC
+334,City National Bank,Los Angeles,CA
+335,City National Bank of Florida,Coral Gables,FL
+336,City State Bank,Norwalk,IA
+337,Civista Bank,Sandusky,OH
+338,"Clare Bank, National Association",Platteville,WI
+339,Claremont Savings Bank,Claremont,NH
+340,Clear Lake Bank & Trust Company,Clear Lake,IA
+341,"Clear Mountain Bank, Inc.",Bruceton Mills,WV
+342,Cleveland State Bank,Cleveland,WI
+343,Climate First Bank,St. Petersburg,FL
+344,Clinton Savings Bank,Clinton,MA
+345,CoVantage CU,Antigo,WI
+346,Coast Central Credit Union,Eureka,CA
+347,Coast360 FCU,Maite,GU
+348,"Coastal Area District Development Authority, Inc.",Brunswick,GA
+349,Coastal Carolina National Bank,Myrtle Beach,SC
+350,Coastal Community Bank,Everett,WA
+351,Coastal Federal Credit Union,Raleigh,NC
+352,Coastal Heritage Bank,Weymouth,MA
+353,Coastal States Bank,Hilton Head Island,SC
+354,Coastal1 Credit Union,Pawtucket,RI
+355,Coasthills Federal Credit Union,Santa Maria,CA
+356,Cogent Bank,Orlando,FL
+357,Collins Community Credit Union,Cedar Rapids,IA
+358,Colonial Savings FA,Fort Worth,TX
+359,Colony Bank,Fitzgerald,GA
+360,Colorado Enterprise Fund,Denver,CO
+361,Columbia Bank,Fair Lawn,NJ
+362,Columbia Bank,Lake Oswego,OR
+363,Columbia Community CU,Vancouver,WA
+364,Commencement Bank,Tacoma,WA
+365,Commerce Bank,Kansas City,MO
+366,CommerceOne Bank,Birmingham,AL
+367,CommerceWest Bank,Irvine,CA
+368,Commercial Bank,Harrogate,TN
+369,Commercial Bank,Maryland Heights,MO
+370,Commercial Bank & Trust Company,Monticello,AR
+371,Commercial Bank of California,Irvine,CA
+372,Commercial Bank of Texas N.A.,Nacogdoches,TX
+373,Commercial Banking Company,Valdosta,GA
+374,Commercial State Bank,Wausa,NE
+375,Common Capital Inc.,Springfield,MA
+376,Commonwealth Business Bank,Los Angeles,CA
+377,Commonwealth National Bank,Mobile,AL
+378,Community 1st CU,Ottumwa,IA
+379,Community Bank,Dunlap,IA
+380,Community Bank,Topeka,KS
+381,Community Bank Delaware,Lewes,DE
+382,Community Bank and Trust,Neosho,MO
+383,Community Bank of Louisiana,Mansfield,LA
+384,Community Bank of Mississippi,Flowood,MS
+385,Community Bank of Oelwein,Oelwein,IA
+386,Community Bank of Pickens County,Jasper,GA
+387,Community Bank of Santa Maria,Santa Maria,CA
+388,"Community Bank, National Association",Canton,NY
+389,Community Banking Company,Fitzgerald,GA
+390,"Community Banks of Colorado, A Division of NBH Bank",Greenwood Village,CO
+391,Community Capital Development Corporation,Dublin,OH
+392,"Community Capital New York, Inc.",Elmsford,NY
+393,Community Choice CU,Farmington Hills,MI
+394,Community Financial Services Bank,Benton,KY
+395,Community First Bank,Boscobel,WI
+396,Community First Bank of Indiana,Kokomo,IN
+397,Community First Bank of the Heartland,Mount Vernon,IL
+398,Community First CU,Neenah,WI
+399,Community First Capital Corp,Lancaster,PA
+400,Community First National Bank,Manhattan,KS
+401,Community Investment Corporation,Hamden,CT
+402,Community National Bank,Derby,VT
+403,Community National Bank,Seneca,KS
+404,Community National Bank & Trust,Chanute,KS
+405,Community National Bank and Trust of Texas,Corsicana,TX
+406,Community Partners Savings Bank,Salem,IL
+407,Community Resource Bank,Northfield,MN
+408,Community Savings Bank,Edgewood,IA
+409,"Community Star CU, Inc.",Elyria,OH
+410,Community State Bank,Bradley,AR
+411,Community State Bank,Galva,IL
+412,Community State Bank,Union Grove,WI
+413,Community State Bank of Rock Falls,Rock Falls,IL
+414,"Community Trust Bank, Inc.",Pikeville,KY
+415,Community Unity Bank,Birmingham,MI
+416,Community West Bank,Fresno,CA
+417,CommunityAmerica Federal Credit Union,Lenexa,KS
+418,CommunityWorks,Greenville,SC
+419,ConnectOne Bank,Englewood Cliffs,NJ
+420,"Connecticut Community Bank, National Association",Norwalk,CT
+421,Consumers Credit Union,Kalamazoo,MI
+422,Consumers National Bank,Minerva,OH
+423,Continental Bank,Salt Lake City,UT
+424,"Cooperativa de Ahorro y Cr<ac,e>dito de Arecibo (COOPACA)",Arecibo,PR
+425,CorTrust Bank National Association,Mitchell,SD
+426,Core Bank,Omaha,NE
+427,Cornerstone Bank,Fargo,ND
+428,Cornerstone Bank,Worcester,MA
+429,Cornerstone Bank,York,NE
+430,Cornerstone Capital Bank SSB,Houston,TX
+431,Cornhusker Bank,Lincoln,NE
+432,Corp. Financiamiento Empresarial del Comercio y Comunidades (COFECC),San Juan,PR
+433,Coulee Bank,La Crosse,WI
+434,Country Bank for Savings,Ware,MA
+435,County Bank,Brunswick,MO
+436,County National Bank,Hillsdale,MI
+437,Countybank,Greenwood,SC
+438,Covington County Bank,Collins,MS
+439,Cowboy Bank,Kremlin,OK
+440,Craft Bank,Atlanta,GA
+441,Credit Union One,Ferndale,MI
+442,Crews Bank and Trust,Wauchula,FL
+443,Cross River Bank,Fort Lee,NJ
+444,Crossroads Bank,Wabash,IN
+445,"Crystal Lake Bank & Trust Company, National Association",Crystal Lake,IL
+446,Custer Federal State Bank,Broken Bow,NE
+447,Customers Bank,Malvern,PA
+448,Cy Fair Federal Credit Union,Houston,TX
+449,Cyprus Federal Credit Union,West Jordan,UT
+450,D. L. Evans Bank,Burley,ID
+451,DFCU Financial,Dearborn,MI
+452,DR Bank,Darien,CT
+453,Dacotah Bank,Aberdeen,SD
+454,Dakota Western Bank,Bowman,ND
+455,Dayspring Bank,Gothenburg,NE
+456,Dean Co-operative Bank,Franklin,MA
+457,Decatur County Bank,Decaturville,TN
+458,Dedham Institution for Savings,Dedham,MA
+459,Deerwood Bank,Waite Park,MN
+460,Denver Savings Bank,Denver,IA
+461,Desert Financial Credit Union,Phoenix,AZ
+462,Desert Rivers FCU,Moab,UT
+463,Devon Bank,Chicago,IL
+464,Dime Commercial Bank,Hauppauge,NY
+465,Directions CU,Toledo,OH
+466,Diversified Members Credit Union,Detroit,MI
+467,Dominion Bank,Dallas,TX
+468,Douglas National Bank,Douglas,GA
+469,Drake Bank,Saint Paul,MN
+470,Dream First Bank National Association,Syracuse,KS
+471,DreamSpring,Albuquerque,NM
+472,Dundee Bank,Omaha,NE
+473,EECU,Fort Worth,TX
+474,ELGA Credit Union,Grand Blanc,MI
+475,ESL FCU,Rochester,NY
+476,Eagle Rock Bank,Rochester,MN
+477,EagleBank,Bethesda,MD
+478,East Cambridge Savings Bank,Cambridge,MA
+479,East West Bank,Pasadena,CA
+480,East Wisconsin Savings Bank,Kaukauna,WI
+481,EastRise Federal Credit Union,Williston,VT
+482,Eastern Bank,Boston,MA
+483,Eastern Maine Development Corporation,Bangor,ME
+484,Eaton Community Bank,Charlotte,MI
+485,Echelon Bank,Clearwater,FL
+486,Eclipse Bank Inc,Louisville,KY
+487,Economic Development Bank for Puerto Rico,San Juan,PR
+488,Economic and Community Development Institute,Columbus,OH
+489,Edison National Bank,Fort Myers,FL
+490,Educators Credit Union,Mount Pleasant,WI
+491,Elevate Bank National Association,Sedan,KS
+492,Embassy National Bank,Lawrenceville,GA
+493,Embers Credit Union,Marquette,MI
+494,Empire State Bank,Staten Island,NY
+495,Emprise Bank,Wichita,KS
+496,Encore Bank,Little Rock,AR
+497,Endeavor Bank,San Diego,CA
+498,Enterprise Bank,Allison Park,PA
+499,Enterprise Bank,Omaha,NE
+500,Enterprise Bank & Trust,Clayton,MO
+501,EntreBank,Bloomington,MN
+502,Equity Bank,Andover,KS
+503,Ergo Bank,Markesan,WI
+504,Esquire Bank National Association,Jericho,NY
+505,Essential Credit Union,Baton Rouge,LA
+506,Essex Bank,Essex,CT
+507,EverBank National Association,Jacksonville,FL
+508,EverTrust Bank,City Of Industry,CA
+509,Evergreen Business Capital,Seattle,WA
+510,Evergreen National Bank,Evergreen,CO
+511,Everwise Credit Union,South Bend,IN
+512,Evolve Bank and Trust,West Memphis,AR
+513,Exchange Bank,Kearney,NE
+514,Exchange Bank,Milledgeville,GA
+515,Exchange Bank,Santa Rosa,CA
+516,Exchange Bank and Trust Company,Perry,OK
+517,F & M Bank and Trust Company,Manchester,GA
+518,"FCN Bank, National Association",Brookville,IN
+519,FCNB Bank,Steelville,MO
+520,FDIC - Community Bank & Trust-West Georgia,Lagrange,GA
+521,FFB Bank,Fresno,CA
+522,FMS Bank,Fort Morgan,CO
+523,FNB Bank,Goodland,KS
+524,FNB Bank Inc,Romney,WV
+525,"FNB Bank, Inc.",Mayfield,KY
+526,FNBC Bank,Ash Flat,AR
+527,FNBC Bank and Trust,La Grange,IL
+528,FWBank,Chicago,IL
+529,Fairfax State Savings Bank,Fairfax,IA
+530,Fairfield County Bank,Ridgefield,CT
+531,Falcon National Bank,Foley,MN
+532,Fall River Five Cents Savings Bank d/b/a BankFive,Fall River,MA
+533,FandM Bank,Edmond,OK
+534,"Farm Credit Services of Western Arkansas, FLCA/PCA",Russelville,AR
+535,Farmers & Merchants Bank,Upperco,MD
+536,Farmers & Merchants Bank & Trust,Marinette,WI
+537,Farmers & Merchants Bank of Long Beach,Long Beach,CA
+538,Farmers Bank & Trust,Atwood,KS
+539,Farmers Bank and Trust,Great Bend,KS
+540,Farmers Savings Bank,Colesburg,IA
+541,Farmers State Bank,Marion,IA
+542,Farmers State Bank,Victor,MT
+543,Farmers State Bank,Waterloo,IA
+544,"Farmers State Bank of Alto Pass, Illinois",Alto Pass,IL
+545,Farmers State Bank of Western Illinois,Alpha,IL
+546,Farmers Trust and Savings Bank,Earling,IA
+547,Farmers and Merchants Bank,Lakeland,GA
+548,Farmers and Merchants Bank,Laotto,IN
+549,"Farmers and Merchants Bank of Mound City, Kansas",Mound City,KS
+550,Farmers and Merchants Savings Bank,Manchester,IA
+551,Farmers and Merchants State Bank of New York Mills Incorporated,New York Mills,MN
+552,Fibre FCU,Longview,WA
+553,Fidelity Bank,Mandeville,LA
+554,"Fidelity Bank, National Association",Wichita,KS
+555,Fidelity Co-Operative Bank,Leominster,MA
+556,Fidelity Deposit and Discount Bank,Dunmore,PA
+557,Fifth Third Bank,Cincinnati,OH
+558,FinWise Bank,Murray,UT
+559,Financial Center First CU,Indianapolis,IN
+560,Financial Plus CU,Flint,MI
+561,Financial Resources Federal Credit Union,Branchburg,NJ
+562,FirsTier Bank,Kimball,NE
+563,First American Bank,Artesia,NM
+564,First American Bank,Elk Grove Village,IL
+565,First American Capital Corp.,Hales Corners,WI
+566,First Bank,Clewiston,FL
+567,First Bank,Hamilton,NJ
+568,First Bank,Mccomb,MS
+569,First Bank,Southern Pines,NC
+570,First Bank,Waverly,IA
+571,First Bank & Trust,Brookings,SD
+572,First Bank Richmond,Richmond,IN
+573,First Bank and Trust Co,Duncan,OK
+574,"First Bank and Trust of Memphis, A Division of Bank19",Memphis,TX
+575,First Bank of Central Ohio,Worthington,OH
+576,First Bank of Owasso,Owasso,OK
+577,First Bank of the Lake,Osage Beach,MO
+578,First Bankers Trust Company National Association,Quincy,IL
+579,First Business Bank,Madison,WI
+580,First Capital Bank,Quanah,TX
+581,First Central Bank,Cambridge,NE
+582,First Central Bank McCook,Mccook,NE
+583,First Central Savings Bank,Glen Cove,NY
+584,First Children's Finance,Minneapolis,MN
+585,First Citizens Bank,Mason City,IA
+586,First Citizens Community Bank,Mansfield,PA
+587,First Citizens State Bank,Whitewater,WI
+588,First City Bank,Alpharetta,GA
+589,First Command Bank,Fort Worth,TX
+590,First Commerce Bank,Lakewood,NJ
+591,First Commercial Bank (USA),Alhambra,CA
+592,"First Commercial Bank, National Association",Seguin,TX
+593,First Commonwealth Bank,Indiana,PA
+594,First Commonwealth FCU,Allentown,PA
+595,First Community Bank,Batesville,AR
+596,First Community Bank,Bluefield,VA
+597,First Community Bank,Lexington,SC
+598,First Community CU,Jamestown,ND
+599,First Community Credit Union,Chesterfield,MO
+600,First Dakota National Bank,Yankton,SD
+601,First Eagle Bank,Chicago,IL
+602,First Enterprise Bank,Oklahoma City,OK
+603,First FarmBank,Greeley,CO
+604,First Farmers Bank and Trust Co,Converse,IN
+605,First Farmers and Merchants Bank,Columbia,TN
+606,First Fed Bank,Port Angeles,WA
+607,First Federal Bank,Lake City,FL
+608,First Federal Community Bank National Association,Dover,OH
+609,"First Federal Community Bank, SSB",Paris,TX
+610,First Federal Savings Bank,Evansville,IN
+611,First Federal Savings Bank,Huntington,IN
+612,First Federal Savings Bank,Twin Falls,ID
+613,First Federal Savings and Loan Association of Lakewood,Lakewood,OH
+614,First Fidelity Bank,Oklahoma City,OK
+615,First Financial Bank,Abilene,TX
+616,First Financial Bank,Cincinnati,OH
+617,First Financial Bank,El Dorado,AR
+618,"First Financial Bank, National Association",Terre Haute,IN
+619,First General Bank,Rowland Heights,CA
+620,First Guaranty Bank,Hammond,LA
+621,First Harrison Bank,Corydon,IN
+622,First Hawaiian Bank,Honolulu,HI
+623,First Heritage Bank,Centralia,KS
+624,First Heritage Federal Credit Union,Corning,NY
+625,First Horizon Bank,Memphis,TN
+626,First Independent Bank,Aurora,MO
+627,First International Bank and Trust,Watford City,ND
+628,First Internet Bank of Indiana,Fishers,IN
+629,First Interstate Bank,Billings,MT
+630,First Liberty Bank,Liberty,TX
+631,First Merchants Bank,Indianapolis,IN
+632,"First Mid Bank & Trust, National Association",Mattoon,IL
+633,First Midwest Bank of the Ozarks,Poplar Bluff,MO
+634,"First Montana Bank, Inc.",Missoula,MT
+635,First National Bank,Alamogordo,NM
+636,First National Bank,Altavista,VA
+637,First National Bank,Damariscotta,ME
+638,First National Bank,Fort Pierre,SD
+639,First National Bank,Oldham,SD
+640,First National Bank & Trust Co,Iron Mountain,MI
+641,First National Bank & Trust Company of McAlester,Mcalester,OK
+642,First National Bank Alaska,Anchorage,AK
+643,"First National Bank Ames, Iowa",Ames,IA
+644,First National Bank North,Walker,MN
+645,First National Bank and Trust,Phillipsburg,KS
+646,First National Bank and Trust Company of Weatherford d/b/a First Bank Texas,Weatherford,TX
+647,First National Bank of Coffee County,Douglas,GA
+648,First National Bank of Michigan,Kalamazoo,MI
+649,First National Bank of Oklahoma,Oklahoma City,OK
+650,First National Bank of Omaha,Omaha,NE
+651,First National Bank of Pana,Pana,IL
+652,First National Bank of Pennsylvania,Greenville,PA
+653,First National Bank of Pulaski,Pulaski,TN
+654,"First National Bank, Cortez",Cortez,CO
+655,First National Community Bank,Chatsworth,GA
+656,First National Community Bank,New Richmond,WI
+657,First Nebraska Bank,Valley,NE
+658,First New Mexico Bank Las Cruces,Las Cruces,NM
+659,First Northern Bank of Wyoming,Buffalo,WY
+660,First Oklahoma Bank,Jenks,OK
+661,First Option Bank,Osawatomie,KS
+662,First PREMIER Bank,Sioux Falls,SD
+663,First Pacific Bank,Whittier,CA
+664,First Peoples Bank,Pine Mountain,GA
+665,First Port City Bank,Bainbridge,GA
+666,First Pryority Bank,Pryor,OK
+667,First Resource Bank,Exton,PA
+668,First Resource Bank,Lino Lakes,MN
+669,First Savings Bank,Beresford,SD
+670,First Seacoast Bank,Dover,NH
+671,First Security Bank,Byron,MN
+672,First Security Bank,Mackinaw,IL
+673,First Security Bank,Searcy,AR
+674,First Security Bank & Trust Company,Charles City,IA
+675,First Security Bank and Trust Company,Oklahoma City,OK
+676,First Service Bank,Greenbrier,AR
+677,First Service Credit Union,Houston,TX
+678,First Southern Bank,Waycross,GA
+679,First Southwest Bank,Durango,CO
+680,First State Bank,Buxton,ND
+681,First State Bank,Clute,TX
+682,First State Bank,Eastpointe,MI
+683,First State Bank,Junction,TX
+684,First State Bank,New London,WI
+685,First State Bank,Shallowater,TX
+686,First State Bank,Waynesboro,MS
+687,First State Bank & Trust,Williston,ND
+688,First State Bank Nebraska,Lincoln,NE
+689,First State Bank and Trust,Bayport,MN
+690,First State Bank and Trust,Monticello,IL
+691,First State Bank and Trust,Tonganoxie,KS
+692,First State Bank and Trust Company Inc,Caruthersville,MO
+693,First State Bank of Forsyth,Forsyth,MT
+694,First State Bank of Le Center,Le Center,MN
+695,First State Bank of Michigan,Decatur,MI
+696,First State Bank of Middlebury,Middlebury,IN
+697,First State Bank of Texas,Orange,TX
+698,First State Community Bank,Farmington,MO
+699,First U.S. Community CU,Sacramento,CA
+700,First US Bank,Birmingham,AL
+701,First United Bank,Dimmitt,TX
+702,First United Bank,Park River,ND
+703,First United Bank and Trust Company,Durant,OK
+704,First Utah Bank,Salt Lake City,UT
+705,First Western Bank & Trust,Minot,ND
+706,"First Western SBLC, LLC d/b/a Peachtree Group",Dallas,TX
+707,First Western Trust Bank,Denver,CO
+708,"First Westroads Bank, Inc",Omaha,NE
+709,First-Citizens Bank & Trust Company,Raleigh,NC
+710,FirstBank,Nashville,TN
+711,FirstBank Puerto Rico,Santurce,PR
+712,Firstar Bank,Sallisaw,OK
+713,Firstrust Savings Bank,Conshohocken,PA
+714,Five Star Bank,Rancho Cordova,CA
+715,Five Star Bank,Rochester,NY
+716,Five Star Credit Union,Dothan,AL
+717,Flagship Bank,Clearwater,FL
+718,"Flagship Enterprise Center, Inc. (dba Bankable)",Anderson,IN
+719,Flagstar Bank National Association,Hicksville,NY
+720,FlatIrons Bank,Boulder,CO
+721,Flint Community Bank,Albany,GA
+722,Florence Bank,Florence,MA
+723,"Florida Capital Bank, National Association",Jacksonville,FL
+724,"Florida First Capital Finance Corporation, Inc.",Tallahassee,FL
+725,"Forcht Bank, National Association",Lexington,KY
+726,Foresight Bank,Plainview,MN
+727,Foresight Bank,Winnebago,IL
+728,Forte Bank,Hartford,WI
+729,Fortifi Bank,Berlin,WI
+730,Fortis Bank,Denver,CO
+731,Fortress Bank,Peoria,IL
+732,Fortuna Bank,Grandview Heights,OH
+733,Forward Bank,Marshfield,WI
+734,"Four States Bank, Inc.",Carthage,MO
+735,Fox Communities CU,Appleton,WI
+736,Fox Valley Savings Bank,Fond Du Lac,WI
+737,Frandsen Bank and Trust,Arden Hills,MN
+738,Frankenmuth Credit Union,Frankenmuth,MI
+739,Franklin Savings Bank,Farmington,ME
+740,Franklin Savings Bank,Franklin,NH
+741,Freedom Bank,Columbia Falls,MT
+742,Freedom Financial Bank,West Des Moines,IA
+743,Freedom First Federal Credit Union,Roanoke,VA
+744,Fremont Bank,Fremont,CA
+745,Fresno Community Development Financial Institution dba Access Plus Capital,Fresno,CA
+746,Frontier Bank,Sioux Falls,SD
+747,Frontier Bank of Texas,Elgin,TX
+748,Frost Bank,San Antonio,TX
+749,"Fulton Bank, National Association",Lancaster,PA
+750,Fusion Bank,Larned,KS
+751,GBC International Bank,Los Angeles,CA
+752,GBank,Las Vegas,NV
+753,GECU,El Paso,TX
+754,GTE FCU d/b/a GTE Financial,Tampa,FL
+755,Gainey Business Bank,Scottsdale,AZ
+756,Gateway Bank,Mendota Heights,MN
+757,Gateway Bank FSB,Oakland,CA
+758,Gateway First Bank,Jenks,OK
+759,Gather FCU,Lihue,HI
+760,General Electric Credit Union,Cincinnati,OH
+761,Genesee Regional Bank,Rochester,NY
+762,Genisys CU,Auburn Hills,MI
+763,Georgia Banking Company,Atlanta,GA
+764,Georgia Community Bank,Albany,GA
+765,Georgia's Own Credit Union,Atlanta,GA
+766,German American Bank,Jasper,IN
+767,Gesa CU,Richland,WA
+768,Gibsland Bank & Trust Company,Gibsland,LA
+769,Glacier Bank,Kalispell,MT
+770,Glenwood State Bank Incorporated,Glenwood,MN
+771,Global Federal Credit Union,Anchorage,AK
+772,Global One Bank,Houston,TX
+773,Golden Bank National Association,Houston,TX
+774,Golden Valley Bank,Chico,CA
+775,Grand Ridge National Bank,Wheaton,IL
+776,Grand River Bank,Grandville,MI
+777,Grand Valley Bank,Heber City,UT
+778,Granite Bank,Cold Spring,MN
+779,Granite FCU,Salt Lake City,UT
+780,Grant County State Bank,Swayzee,IN
+781,Grasshopper Bank National Association,New York,NY
+782,Great American Bank,Lawrence,KS
+783,Great Oaks Bank,Richmond Hill,GA
+784,Great Plains National Bank,Elk City,OK
+785,Great Plains State Bank,Petersburg,NE
+786,Great Southern Bank,Springfield,MO
+787,Greater East Texas Certified Development Company,Tyler,TX
+788,Greater Iowa CU,Ames,IA
+789,Greater State Bank,Mcallen,TX
+790,Green Belt Bank & Trust,Iowa Falls,IA
+791,Green Mountain CU,South Burlington,VT
+792,GreenWay Bank,Van Wert,OH
+793,Greenfield Co-Operative Bank,Greenfield,MA
+794,Greylock Federal Credit Union,Pittsfield,MA
+795,Grove Bank,Grove City,MN
+796,"Grow America Fund, Incorporated",New York,NY
+797,Growth Capital Corp.,Cleveland,OH
+798,Guaranty Bank,Springfield,MO
+799,Guaranty Bank and Trust Company,Belzoni,MS
+800,Gulf Capital Bank,Houston,TX
+801,Gulf Coast Bank,Abbeville,LA
+802,Gulf Coast Bank and Trust Company,New Orleans,LA
+803,Gulf Coast Business Bank,Fort Myers,FL
+804,Gulfside Bank,P.O. Box 1824,FL
+805,Guthrie County State Bank,Panora,IA
+806,HAPO Community CU,Richland,WA
+807,HOMEBANK,Palmyra,MO
+808,Haddon Savings Bank,Haddon Heights,NJ
+809,Hana Bank USA National Association,Fort Lee,NJ
+810,Hancock Whitney Bank,Gulfport,MS
+811,Hanmi Bank,Los Angeles,CA
+812,Hanover Community Bank,Mineola,NY
+813,Hanscom FCU,Hanscom Air Force Base,MA
+814,Happen Bank,Lehi,UT
+815,Harborstone CU,Lakewood,WA
+816,"Harlem Entrepreneurial Fund, LLC",New York,NY
+817,Harmony Bank,Dallas,TX
+818,"Harvest Small Business Finance, LLC",Laguna Hills,CA
+819,Haverhill Bank,Haverhill,MA
+820,Hawaii National Bank,Honolulu,HI
+821,Hawthorn Bank,Jefferson City,MO
+822,Heartland Bank,Somers,IA
+823,Heartland Bank and Trust Company,Bloomington,IL
+824,Hebron Savings Bank,Hebron,MD
+825,Henderson State Bank,Henderson,NE
+826,Hendricks County Bank and Trust Company,Brownsburg,IN
+827,Heritage Bank,Olympia,WA
+828,Heritage Bank,Topeka,KS
+829,Heritage Bank Inc,Burlington,KY
+830,Heritage Bank of the Ozarks,Lebanon,MO
+831,"Heritage Bank, National Association",Spicer,MN
+832,Heritage Community Bank,Union,MO
+833,Heritage Family FCU,Rutland,VT
+834,Heritage Federal Credit Union,Newburgh,IN
+835,Herring Bank,Amarillo,TX
+836,Hershey Bank,Hershey,NE
+837,Hiawatha National Bank,Hager City,WI
+838,High Plains Bank,Flagler,CO
+839,High Point Federal Credit Union,Olean,NY
+840,Highland Bank,St. Paul,MN
+841,Highmark FCU,Rapid City,SD
+842,Highpoint Community Bank,Hastings,MI
+843,Hills Bank and Trust Company,Hills,IA
+844,"Hinsdale Bank & Trust Company, National Association",Hinsdale,IL
+845,Holy Rosary Regional CU,Rochester,NH
+846,Holyoke CU,Holyoke,MA
+847,Home Bank of California,San Diego,CA
+848,"Home Bank, National Association",Lafayette,LA
+849,"Home Bank, SB",Martinsville,IN
+850,Home Loan State Bank,Grand Junction,CO
+851,"Home State Bank, National Association",Crystal Lake,IL
+852,HomeBank Texas,Seagoville,TX
+853,HomePride Bank,Mansfield,MO
+854,HomeTown Bank,Carver,MN
+855,HomeTrust Bank,Asheville,NC
+856,Homefield Credit Union,North Grafton,MA
+857,Hometown Bank,Kent,OH
+858,Hometown Bank of Corbin Inc d/b/a Hometown Bank,Corbin,KY
+859,Hometown Credit Union,Kulm,ND
+860,Honor Bank,Honor,MI
+861,Honor CU,Berrien Springs,MI
+862,Horicon Bank,Horicon,WI
+863,Horizon Bank,Michigan City,IN
+864,Horizon Bank SSB,Austin,TX
+865,Houghton State Bank,Red Oak,IA
+866,Houston Federal Credit Union,Sugar Land,TX
+867,Hudson Valley Federal Credit Union,Poughkeepsie,NY
+868,Huron Community Bank,East Tawas,MI
+869,Huron Valley State Bank,Milford,MI
+870,Hyperion Bank,Philadelphia,PA
+871,IH Mississippi Valley Credit Union,Moline,IL
+872,"INB, National Association",Springfield,IL
+873,INTRUST Bank National Association,Wichita,KS
+874,Icon Business Bank,Riverside,CA
+875,Idaho Central CU,Chubbuck,ID
+876,Idaho First Bank,Mccall,ID
+877,Idaho Trust Bank,Boise,ID
+878,Ideal CU,Woodbury,MN
+879,InBank,Raton,NM
+880,InFirst Bank,Indiana,PA
+881,Incommons Bank NA,Mexia,TX
+882,IncredibleBank,Wausau,WI
+883,Independent Bank,Grand Rapids,MI
+884,Indiana Members CU,Indianapolis,IN
+885,Industrial Bank,Washington,DC
+886,Inova Federal Credit Union,Elkhart,IN
+887,"Institute Capital, Inc.",Durham,NC
+888,Institution for Savings In Newburyport and its Vicinity,Newburyport,MA
+889,Integrity Bank & Trust,Monument,CO
+890,Integro Bank,Phoenix,AZ
+891,InterBank,Oklahoma City,OK
+892,International Finance Bank,Miami,FL
+893,Intracoastal Bank,Palm Coast,FL
+894,Ion Bank,Naugatuck,CT
+895,Iowa State Bank,Algona,IA
+896,Iowa State Bank,Des Moines,IA
+897,Iowa State Bank,Hull,IA
+898,"Iowa State Bank and Trust Company of Fairfield, Iowa",Fairfield,IA
+899,Isabella Bank,Mount Pleasant,MI
+900,Ives Bank,Danbury,CT
+901,Ixonia Bank,Ixonia,WI
+902,"JPMorgan Chase Bank, National Association",Columbus,OH
+903,James Polk Stone Community Bank,Portales,NM
+904,Jeanne D' Arc CU,Lowell,MA
+905,Jefferson Bank,San Antonio,TX
+906,Jewett City Savings Bank,Jewett City,CT
+907,John Marshall Bank,Reston,VA
+908,Johnson Bank,Racine,WI
+909,Jonah Bank of Wyoming,Casper,WY
+910,Jordan Federal Credit Union,South Jordan,UT
+911,Justine Petersen Housing & Reinvestment Corporation,St. Louis,MO
+912,KCB Bank,Lakin,KS
+913,Katahdin Trust Company,Patten,ME
+914,Kellogg Community CU,Battle Creek,MI
+915,Kendall Bank,Overland Park,KS
+916,Kennebunk Savings Bank,Kennebunk,ME
+917,Kensington Bank,Kensington,MN
+918,KeyBank National Association,Cleveland,OH
+919,KeyPoint CU,San Jose,CA
+920,Kinecta FCU,Manhattan Beach,CA
+921,Kirkpatrick Bank,Edmond,OK
+922,Kish Bank,Belleville,PA
+923,KodaBank,Drayton,ND
+924,LAF CU,Lansing,MI
+925,LGE Community CU,Atlanta,GA
+926,Lafayette Federal Credit Union,Rockville,MD
+927,"Lafayette Square SBLC, LLC",Miami,FL
+928,Lake City Bank,Warsaw,IN
+929,Lake Country Community Bank,Morristown,MN
+930,Lake Elmo Bank,Lake Elmo,MN
+931,"Lake Forest Bank & Trust Company, National Association",Lake Forest,IL
+932,Lake Michigan CU,Grand Rapids,MI
+933,Lake Ridge Bank,Middleton,WI
+934,Lake Trust CU,Brighton,MI
+935,Lakeview Bank,Lakeville,MN
+936,Land of Lincoln Credit Union,Decatur,IL
+937,Landmark Bank,Clinton,LA
+938,Landmark Credit Union,Brookfield,WI
+939,Landmark National Bank,Manhattan,KS
+940,Langley FCU,Newport News,VA
+941,Laona State Bank,Laona,WI
+942,Lea County State Bank,Hobbs,NM
+943,"Leader Bank, National Association",Arlington,MA
+944,Ledyard National Bank,Norwich,VT
+945,Lee Bank,Lee,MA
+946,Legacy Bank,Hinton,OK
+947,Legacy Bank,Murrieta,CA
+948,Legacy Bank & Trust Company,Mt. Grove,MO
+949,Legacy Redevelopment Corporation,Milwaukee,WI
+950,Legacy State Bank,Loganville,GA
+951,Legence Bank,Eldorado,IL
+952,Legends West Bank,Lewellen,NE
+953,"Lendistry SBLC, LLC",Los Angeles,CA
+954,Levo Federal Credit Union,Sioux Falls,SD
+955,Lexicon Bank,Las Vegas,NV
+956,Liberty Bank,Middletown,CT
+957,Liberty Bank,Poulsbo,WA
+958,Liberty Bank and Trust Company,New Orleans,LA
+959,Liberty National Bank,Sioux City,IA
+960,"Libertyville Bank & Trust Company, National Association",Libertyville,IL
+961,"LiftFund, Inc.",San Antonio,TX
+962,Lighthouse Federal Credit Union,Dover,NH
+963,Lincoln Savings Bank,Reinbeck,IA
+964,Live Oak Banking Company,Wilmington,NC
+965,Locality Bank,Fort Lauderdale,FL
+966,Logansport Savings Bank,Logansport,IN
+967,Lone Oak Bank National Association,Eldorado,TX
+968,Lone Star Bank,Houston,TX
+969,Lone Star National Bank,Pharr,TX
+970,Lower East Side People's Federal Credit Union,New York City,NY
+971,Loyal Trust Bank,Johns Creek,GA
+972,Luana Savings Bank,Luana,IA
+973,Lyons Federal Bank,Lyons,KS
+974,MI Bank,Bloomfield Township,MI
+975,"MVB Bank, Inc.",Fairmont,WV
+976,MY CU,Bloomington,MN
+977,Mabrey Bank,Bixby,OK
+978,"Macatawa Bank, National Association",Holland,MI
+979,Machias Savings Bank,Machias,ME
+980,Madison County Bank,Madison,NE
+981,Magnifi Financial CU,Melrose,MN
+982,Magyar Bank,New Brunswick,NJ
+983,Main Bank,Albuquerque,NM
+984,Main Street Bank,Marlborough,MA
+985,Main Street Launch,Oakland,CA
+986,MainStreet Bank,Fairfax,VA
+987,Maine Community Bank,Portland,ME
+988,Maine State CU,Augusta,ME
+989,Manasquan Bank,Wall Township,NJ
+990,Manhattan Bank,Manhattan,MT
+991,Manufacturers Bank and Trust Company,Forest City,IA
+992,Manufacturers and Traders Trust Company,Buffalo,NY
+993,Marion & Polk Schools CU,Salem,OR
+994,Martha's Vineyard Bank,Edgartown,MA
+995,Mascoma Bank,Lebanon,NH
+996,Mazuma CU,Overland Park,KS
+997,McCoy FCU,Orlando,FL
+998,Mechanics Bank,Walnut Creek,CA
+999,Mechanics Cooperative Bank,Taunton,MA
+1000,Mechanics and Farmers Bank,Durham,NC
+1001,Mega Bank,San Gabriel,CA
+1002,Members Cooperative Credit Union,Duluth,MN
+1003,Mercantile Bank,Grand Rapids,MI
+1004,Merchants & Marine Bank,Pascagoula,MS
+1005,Merchants Bank of Indiana,Carmel,IN
+1006,"Merchants Bank, National Association",Winona,MN
+1007,Merchants Commercial Bank,Charlotte Amalie,VI
+1008,Merchants and Planters Bank,Newport,AR
+1009,Meredith Village Savings Bank,Meredith,NH
+1010,Meridian Bank,Malvern,PA
+1011,Meriwest Credit Union,San Jose,CA
+1012,Merrimack County Savings Bank,Concord,NH
+1013,Methuen Co-operative Bank,Methuen,MA
+1014,Metro City Bank,Doraville,GA
+1015,"Metro Community Development, Inc.",Flint,MI
+1016,Michigan Certified Development Corporation,East Lansing,MI
+1017,Michigan Schools and Government Credit Union,Clinton Township,MI
+1018,Michigan State University Federal Credit Union,East Lansing,MI
+1019,Micro Enterprise Services of Oregon (Pedagogy Institute),Portland,OR
+1020,Mid Minnesota Federal Credit Union,Baxter,MN
+1021,Mid Penn Bank,Millersburg,PA
+1022,Mid-Missouri Bank,Springfield,MO
+1023,MidCountry Bank,Bloomington,MN
+1024,MidFirst Bank,Oklahoma City,OK
+1025,MidSouth Bank,Dothan,AL
+1026,Middlesex Savings Bank,Natick,MA
+1027,Midflorida CU,Lakeland,FL
+1028,Midland States Bank,Effingham,IL
+1029,"Midstates Bank, National Association",Council Bluffs,IA
+1030,Midwest Bank,Detroit Lakes,MN
+1031,Midwest Bank,Pierce,NE
+1032,Midwest BankCentre,Saint Louis,MO
+1033,Midwest Regional Bank,Festus,MO
+1034,Milestone Bank,Salt Lake City,UT
+1035,Millennial Bank,Leeds,AL
+1036,Millennium Bank,Des Plaines,IL
+1037,Millennium Bank,Ooltewah,TN
+1038,Milwaukee Economic Development Corporation,Milwaukee,WI
+1039,Minnesota Lakes Bank,Delano,MN
+1040,Minnstar Bank National Association,Lake Crystal,MN
+1041,Minnwest Bank,Redwood Falls,MN
+1042,Mission Bank,Bakersfield,CA
+1043,Mission Valley Bank,Sun Valley,CA
+1044,Montana Community Development Corp.,Missoula,MT
+1045,Montecito Bank and Trust,Santa Barbara,CA
+1046,Monterey County Bank,Monterey,CA
+1047,Monterra Credit Union,Redwood City,CA
+1048,Moody National Bank,Galveston,TX
+1049,Morton Community Bank,Morton,IL
+1050,Mountain America FCU,Sandy,UT
+1051,"Mountain Bizcapital, Inc.",Asheville,NC
+1052,Mountain Pacific Bank,Everett,WA
+1053,Mountain Valley Bank,Walden,CO
+1054,Mountain Valley Bank National Association,Elkins,WV
+1055,Mountain West Small Business Finance,Salt Lake City,UT
+1056,Mt McKinley Bank,Fairbanks,AK
+1057,My Kind of Bank National Association,Ottertail,MN
+1058,NBKC Bank,Leawood,KS
+1059,"NBT Bank, National Association",Norwich,NY
+1060,NEPA Alliance Business Finance Corporation,Pittston,PA
+1061,NYBDC Local Development Corporation dba Pursuit Community Finance,Latham,NY
+1062,National Bank of Commerce,Superior,WI
+1063,National Bank of Middlebury,Middlebury,VT
+1064,"National Cooperative Bank, National Association",Hillsboro,OH
+1065,National Exchange Bank and Trust,Fond Du Lac,WI
+1066,National Institutes of Health Federal Credit Union,Rockville,MD
+1067,"Native American Bank, National Association",Denver,CO
+1068,Navigant CU,Smithfield,RI
+1069,Navy FCU,Vienna,VA
+1070,Nebraska Bank of Commerce,Lincoln,NE
+1071,Nebraska State Bank and Trust Company,Broken Bow,NE
+1072,NebraskaLand Bank,North Platte,NE
+1073,Needham Bank,Needham,MA
+1074,Neighborhood National Bank,El Cajon,CA
+1075,Neighborhood National Bank,Mora,MN
+1076,Neighborhood Trust Federal Credit Union,New York City,NY
+1077,New Carlisle Federal Savings Bank,New Carlisle,OH
+1078,New Frontier Bank,Saint Charles,MO
+1079,"New Horizon Bank, National Association",Powhatan,VA
+1080,New Market Bank,Elko New Market,MN
+1081,New Millennium Bank,Fort Lee,NJ
+1082,New Omni Bank National Association,Alhambra,CA
+1083,New Valley Bank & Trust,Springfield,MA
+1084,New York Business Development Corporation,Latham,NY
+1085,NewBank,Flushing,NY
+1086,Newburyport Five Cents Savings Bank,Newburyport,MA
+1087,"Newtek Bank, National Association",Miami,FL
+1088,Newtown Savings Bank,Newtown,CT
+1089,"NexTier Bank, National Association",Kittanning,PA
+1090,Nicolet National Bank,Green Bay,WI
+1091,Nizari Progressive FCU,Sugar Land,TX
+1092,NobleBank & Trust,Anniston,AL
+1093,North American Banking Company,Roseville,MN
+1094,North Brookfield Savings Bank,North Brookfield,MA
+1095,North Central Massachusetts Development Corporation,Fitchburg,MA
+1096,North Country Federal Credit Union,South Burlington,VT
+1097,North Easton Savings Bank,South Easton,MA
+1098,North Shore Bank,Brookfield,WI
+1099,North Shore Bank of Commerce,Duluth,MN
+1100,North Star Community Credit Union,Maddock,ND
+1101,North State Bank,Raleigh,NC
+1102,North Valley Bank,Zanesville,OH
+1103,"Northbrook Bank & Trust Company, National Association",Northbrook,IL
+1104,Northeast Bank,Lewiston,ME
+1105,Northeast Bank,Minneapolis,MN
+1106,"Northeast Entrepreneur Fund, Inc.",Duluth,MN
+1107,Northeast Georgia Bank,Lavonia,GA
+1108,Northern Bank and Trust Company,Woburn,MA
+1109,Northern Great Lakes Initiatives,Marquette,MI
+1110,Northern State Bank of Thief River Falls,Thief River Falls,MN
+1111,Northern State Bank of Virginia,Virginia,MN
+1112,Northfield Savings Bank,Northfield,VT
+1113,Northrim Bank,Anchorage,AK
+1114,Northwest Bank,Boise,ID
+1115,Northwest Bank,Spencer,IA
+1116,Northwest Bank,Warren,PA
+1117,"Northwestern Bank, National Association",Dilworth,MN
+1118,Norway Savings Bank,Norway,ME
+1119,Numerica CU,Spokane Valley,WA
+1120,Nusenda FCU,Albuquerque,NM
+1121,O Bee Credit Union,Lacey,WA
+1122,O'Bannon Banking Company,Buffalo,MO
+1123,OMB Bank,Springfield,MO
+1124,Oak Bank,Fitchburg,WI
+1125,Oak Valley Community Bank,Oakdale,CA
+1126,Oak View National Bank,Warrenton,VA
+1127,OakStar Bank,Springfield,MO
+1128,Oakwood Bank,Pigeon Falls,WI
+1129,Oakworth Capital Bank,Birmingham,AL
+1130,Ocean Bank,Miami,FL
+1131,"OceanFirst Bank, National Association",Toms River,NJ
+1132,Oconee State Bank,Watkinsville,GA
+1133,Ohnward Bank & Trust,Cascade,IA
+1134,Oklahoma's Federal Credit Union,Oklahoma City,OK
+1135,Old Glory Bank,Elmore City,OK
+1136,Old National Bank,Evansville,IN
+1137,Old Plank Trail Community Bank National Association,Mokena,IL
+1138,Old Second National Bank,Aurora,IL
+1139,Olympia Federal Savings and Loan Association,Olympia,WA
+1140,Omni Community Credit Union,Battle Creek,MI
+1141,OnPoint Community Credit Union,Portland,OR
+1142,One Community Bank,Oregon,WI
+1143,One Florida Bank,Orlando,FL
+1144,One World Bank,Dallas,TX
+1145,OneAZ CU,Phoenix,AZ
+1146,Oostburg State Bank,Oostburg,WI
+1147,Open Bank,Los Angeles,CA
+1148,Opportunity Bank of Montana,Helena,MT
+1149,Opportunity Resource Fund,Lansing,MI
+1150,OptimumBank,Fort Lauderdale,FL
+1151,Oriental Bank,San Juan,PR
+1152,Origin Bank,Choudrant,LA
+1153,Orrstown Bank,Harrisburg,PA
+1154,Osgood Bank,Osgood,OH
+1155,Ouachita Valley Federal Credit Union,West Monroe,LA
+1156,Outdoor Bank,Manhattan,KS
+1157,Owen County State Bank,Spencer,IN
+1158,Oxford Bank,Oxford,MI
+1159,Ozark Bank,Ozark,MO
+1160,Ozona Bank,Ozona,TX
+1161,PACE Finance Corporation,Los Angeles,CA
+1162,PBandT Bank,Pueblo,CO
+1163,PCB Bank,Los Angeles,CA
+1164,PCR Small Business Development,Los Angeles,CA
+1165,PFCU,Portland,MI
+1166,"PNC Bank, National Association",Wilmington,DE
+1167,PS Bank,Wyalusing,PA
+1168,Pacific Alliance Bank,San Gabriel,CA
+1169,Pacific National Bank,Miami,FL
+1170,Pan American Bank & Trust,Melrose Park,IL
+1171,Paper City Savings Bank S A,Wisconsin Rapids,WI
+1172,Paradise Bank,Boca Raton,FL
+1173,Paragon Bank,Memphis,TN
+1174,Park State Bank,Duluth,MN
+1175,Park State Bank & Trust,Woodland Park,CO
+1176,Park View FCU,Harrisonburg,VA
+1177,Parke Bank,Sewell,NJ
+1178,Partner Community Capital,Charles Town,WV
+1179,Partners Bank of California,Mission Viejo,CA
+1180,Passumpsic Savings Bank,Saint Johnsbury,VT
+1181,Pathfinder Bank,Oswego,NY
+1182,Pathward National Association,Sioux Falls,SD
+1183,Pathway Bank,Cairo,NE
+1184,"Patriot Bank, National Association",Stamford,CT
+1185,Peach State Federal Credit Union,Lawrenceville,GA
+1186,Peapack Private Bank and Trust,Bedminster,NJ
+1187,Pendleton Community Bank Inc,Franklin,WV
+1188,Penn Community Bank,Doylestown,PA
+1189,Pentucket Bank,Haverhill,MA
+1190,People Driven CU,Southfield,MI
+1191,People's Bank of Seneca,Seneca,MO
+1192,PeopleFund,Austin,TX
+1193,Peoples Bank,Bellingham,WA
+1194,Peoples Bank,Lyons,GA
+1195,Peoples Bank,Marietta,OH
+1196,Peoples Bank,Mendenhall,MS
+1197,Peoples Bank,Munster,IN
+1198,Peoples Bank & Trust,Buford,GA
+1199,Peoples Bank & Trust,Pana,IL
+1200,Peoples Bank and Trust Company,Edmond,OK
+1201,Peoples Bank and Trust Company,Mcpherson,KS
+1202,Peoples Bank of Alabama,Cullman,AL
+1203,Peoples Bank of Commerce,Medford,OR
+1204,Peoples Exchange Bank,Winchester,KY
+1205,Peoples National Bank National Association,Mcleansboro,IL
+1206,Peoples National Bank of Kewanee,Kewanee,IL
+1207,Peoples Security Bank and Trust Company,Scranton,PA
+1208,Peoples State Bank,Wausau,WI
+1209,Peoples State Bank of Plainview,Plainview,MN
+1210,Peoples Trust Company of St. Albans,Saint Albans,VT
+1211,PeoplesBank,Holyoke,MA
+1212,Peru Federal Savings Bank,Peru,IL
+1213,Phoenixville Federal Bank and Trust,Phoenixville,PA
+1214,Pikes Peak National Bank,Colorado Springs,CO
+1215,Pillar Bank,Baldwin,WI
+1216,Pine River State Bank,Pine River,MN
+1217,Pineland Bank,Alma,GA
+1218,Pinnacle Bank,Lincoln,NE
+1219,Pinnacle Bank,Morgan Hill,CA
+1220,Pinnacle Bank,Nashville,TN
+1221,Pioneer Bank,Mapleton,MN
+1222,Pioneer Bank,Roswell,NM
+1223,Pioneer Bank,Stanley,VA
+1224,Pioneer Bank & Trust,Belle Fourche,SD
+1225,Plains State Bank,Humble,TX
+1226,PlainsCapital Bank,Dallas,TX
+1227,Planters Bank Inc,Hopkinsville,KY
+1228,Planters Bank and Trust Company,Indianola,MS
+1229,Planters First Bank,Cordele,GA
+1230,Platinum Bank,Oakdale,MN
+1231,Platinum Federal Credit Union,Duluth,GA
+1232,Platte Valley Bank,Scottsbluff,NE
+1233,Platte Valley Bank,Torrington,WY
+1234,Plumas Bank,Quincy,CA
+1235,Point Breeze Credit Union,Hunt Valley,MD
+1236,Points West Community Bank,Windsor,CO
+1237,Ponce Bank National Association,New York City,NY
+1238,Pony Express Bank,Braymer,MO
+1239,Poppy Bank,Santa Rosa,CA
+1240,Popular Bank,New York,NY
+1241,Port 51 Lending LLC,New York,NY
+1242,Port Richmond Savings,Philadelphia,PA
+1243,Portage Community Bank,Ravenna,OH
+1244,Potomac Bank,Charles Town,WV
+1245,Prairie State Bank and Trust,Springfield,IL
+1246,Prairie Sun Bank,Milan,MN
+1247,Preferred Bank,Los Angeles,CA
+1248,Premier Bank,Maplewood,MN
+1249,Premier Bank Minnesota,Hastings,MN
+1250,Premier Bank National Association,Omaha,NE
+1251,"Prestamos CDFI, LLC",Phoenix,AZ
+1252,Prevail Bank,Medford,WI
+1253,Primary Bank,Bedford,NH
+1254,Prime Security Bank,Karlstad,MN
+1255,Primesouth Bank,Blackshear,GA
+1256,Primis Bank,Tappahannock,VA
+1257,Prince George's Financial Services Corporation,Largo,MD
+1258,PriorityOne Bank,Magee,MS
+1259,ProGrowth Bank,Nicollet,MN
+1260,Profinium Inc,Truman,MN
+1261,PromiseOne Bank,Duluth,GA
+1262,Prospera CU,Appleton,WI
+1263,Prosperity Bank,El Campo,TX
+1264,Providence Bank and Trust,South Holland,IL
+1265,Provident Bank,Jersey City,NJ
+1266,Purdue Federal Credit Union,West Lafayette,IN
+1267,PyraMax Bank FSB,Greenfield,WI
+1268,QNB Bank,Quakertown,PA
+1269,Quad City Bank and Trust Company,Bettendorf,IA
+1270,Quaint Oak Bank,Southampton,PA
+1271,R Bank,Round Rock,TX
+1272,RCB Bank,Claremore,OK
+1273,Raccoon Valley Bank,Perry,IA
+1274,Rayne State Bank & Trust Company,Rayne,LA
+1275,Reading Co-Operative Bank,Reading,MA
+1276,"Readycap Lending, LLC",Berkeley Heights,NJ
+1277,Red River Bank,Alexandria,LA
+1278,Red River Employees Federal Credit Union,Texarkana,TX
+1279,Red River State Bank,Halstad,MN
+1280,Redemption Bank,Salt Lake City,UT
+1281,Redstone Bank,Centennial,CO
+1282,Redwood CU,Santa Rosa,CA
+1283,Redwood Capital Bank,Eureka,CA
+1284,Regent Bank,Tulsa,OK
+1285,Region IV Development Corporation,Twin Falls,ID
+1286,Regional FCU,Hammond,IN
+1287,Regions Bank,Birmingham,AL
+1288,Reliabank Dakota,Estelline,SD
+1289,Reliance Bank,Faribault,MN
+1290,Reliance Savings Bank,Altoona,PA
+1291,Reliance State Bank,Story City,IA
+1292,Reliant Community Federal Credit Union,Sodus,NY
+1293,Relyance Bank,White Hall,AR
+1294,Renasant Bank,Tupelo,MS
+1295,Republic Bank & Trust Company,Louisville,KY
+1296,Rhinebeck Bank,Rhinebeck,NY
+1297,Ridgewood Savings Bank,Ridgewood,NY
+1298,River Bank,Stoddard,WI
+1299,River Bank and Trust,Prattville,AL
+1300,River City Bank,Rome,GA
+1301,RiverBank,Pocahontas,AR
+1302,RiverBank,Spokane,WA
+1303,RiverHills Bank,Milford,OH
+1304,RiverHills Bank,Vicksburg,MS
+1305,Riverstone Bank,Eagle,NE
+1306,Riverview Bank,Vancouver,WA
+1307,Robins Financial CU,Warner Robins,GA
+1308,Rockland Trust Company,Rockland,MA
+1309,Rocky Mountain Bank and Trust,Florence,CO
+1310,Rolling Hills Bank & Trust,Atlantic,IA
+1311,Rollstone Bank & Trust,Fitchburg,MA
+1312,Route 31 Federal Credit Union,Muskegon,MI
+1313,Royal Banks of Missouri,University City,MO
+1314,Royal Business Bank,Los Angeles,CA
+1315,Rural Community Assistance Corporation,West Sacramento,CA
+1316,SAFE CU,Folsom,CA
+1317,STAR Financial Bank,Fort Wayne,IN
+1318,Sabre Finance,Birmingham,AL
+1319,Saco and Biddeford Savings Institution,Saco,ME
+1320,Salem Five Cents Savings Bank,Salem,MA
+1321,Sanibel Captiva Community Bank,Sanibel,FL
+1322,"Santander Bank, National Association",Wilmington,DE
+1323,Sauk Valley Bank & Trust Company,Sterling,IL
+1324,Savings Bank of Walpole,Walpole,NH
+1325,Sawyer Savings Bank,Saugerties,NY
+1326,Scale Bank,Edina,MN
+1327,"Schaumburg Bank & Trust Company, National Association",Schaumburg,IL
+1328,SeaComm Federal Credit Union,Massena,NY
+1329,Seaboard FCU,Bucksport,ME
+1330,Seacoast National Bank,Stuart,FL
+1331,Seattle Economic Development Fund dba Community Ca,Tukwila,WA
+1332,Security Bank,Laurel,NE
+1333,Security Bank,Tulsa,OK
+1334,Security Bank & Trust Company,Glencoe,MN
+1335,Security Bank Minnesota,Albert Lea,MN
+1336,Security Bank USA,Bemidji,MN
+1337,Security Bank of Pulaski County,St. Robert,MO
+1338,Security CU,Holly,MI
+1339,Security Federal Bank,Aiken,SC
+1340,Security Federal Savings Bank,Logansport,IN
+1341,Security Financial Bank,Durand,WI
+1342,Security First Bank of North Dakota,New Salem,ND
+1343,Security National Bank of Omaha,Omaha,NE
+1344,Security Savings Bank,Canton,SD
+1345,Security Service FCU,San Antonio,TX
+1346,Security State Bank,Basin,WY
+1347,Security State Bank,Sutherland,IA
+1348,Security State Bank and Trust,Fredericksburg,TX
+1349,Securityplus Federal Credit Union,Baltimore,MD
+1350,Select Bank,Forest,VA
+1351,Sentry Bank,Saint Joseph,MN
+1352,Servbank National Association,Oswego,IL
+1353,Service 1st Federal Credit Union,Danville,PA
+1354,Service FCU,Portsmouth,NH
+1355,ServisFirst Bank,Birmingham,AL
+1356,Sharon & Crescent United CU,Sharon,MA
+1357,Sherburne State Bank,Becker,MN
+1358,Shinhan Bank America,New York,NY
+1359,"Shore United Bank, National Association",Easton,MD
+1360,Shoreham Bank,Warwick,RI
+1361,Signal Financial FCU,Kensington,MD
+1362,Silver Lake Bank,Topeka,KS
+1363,Simmons Bank,Pine Bluff,AR
+1364,Skyline National Bank,Independence,VA
+1365,Small Business Assistance Corporation,Savannah,GA
+1366,Small Business Bank,Lenexa,KS
+1367,SmartBank,Pigeon Forge,TN
+1368,Sno Falls CU,North Bend,WA
+1369,Solera National Bank,Lakewood,CO
+1370,Solutions North Bank,Stockton,KS
+1371,Solvay Bank,Solvay,NY
+1372,"SomerCor 504, Inc.",Chicago,IL
+1373,Somerset Regal Bank,Bound Brook,NJ
+1374,Somerset Trust Company,Somerset,PA
+1375,Sonata Bank,Brentwood,TN
+1376,Sound Credit Union,Tacoma,WA
+1377,"South Central Bank, Inc.",Glasgow,KY
+1378,"South Central Kansas Economic Development District, Inc.",Wichita,KS
+1379,South Coast Bank & Trust,Brunswick,GA
+1380,South Eastern Economic Development Corporation,Taunton,MA
+1381,South Louisiana Bank,Houma,LA
+1382,South Ottumwa Savings Bank,Ottumwa,IA
+1383,South Shore Bank,Weymouth,MA
+1384,South Story Bank & Trust,Slater,IA
+1385,SouthPoint Bank,Birmingham,AL
+1386,"SouthStar Bank, S.S.B.",Moulton,TX
+1387,"SouthState Bank, National Association",Winter Haven,FL
+1388,SouthWest Bank,Odessa,TX
+1389,"Southern AgCredit, FLCA",Hattiesburg,MS
+1390,Southern Bancorp Bank,Arkadelphia,AR
+1391,Southern Bank,Poplar Bluff,MO
+1392,Southern Bank and Trust Company,Mount Olive,NC
+1393,Southern Michigan Bank & Trust,Coldwater,MI
+1394,SouthernTrust Bank,Goreville,IL
+1395,Southwest Heritage Bank,Scottsdale,AZ
+1396,Southwest Louisiana Credit Union,Lake Charles,LA
+1397,Southwest Missouri Bank,Carthage,MO
+1398,Southwestern National Bank,Houston,TX
+1399,Sovereign Bank,Shawnee,OK
+1400,Spectra Bank,Fort Worth,TX
+1401,SpiritBank,Tulsa,OK
+1402,Spokane Teachers Credit Union,Liberty Lake,WA
+1403,Spring Bank,Brookfield,WI
+1404,Spring Bank,New York City,NY
+1405,Springs Valley Bank & Trust Company,French Lick,IN
+1406,St Cloud Financial Credit Union,Sartell,MN
+1407,St Lawrence Federal Credit Union,Ogdensburg,NY
+1408,"St. Charles Bank & Trust Company, National Association",Saint Charles,IL
+1409,St. Clair County State Bank,Osceola,MO
+1410,St. Johns Bank and Trust Company,Saint Louis,MO
+1411,St. Louis Bank,St. Louis,MO
+1412,St. Mary's Bank,Manchester,NH
+1413,St. Mary's CU,Marlborough,MA
+1414,Starion Bank,Bismarck,ND
+1415,State Bank,Brownsburg,IN
+1416,State Bank Financial,La Crosse,WI
+1417,State Bank of Bottineau,Bottineau,ND
+1418,State Bank of Chandler,Chandler,MN
+1419,State Bank of Lake Park,Lake Park,MN
+1420,State Bank of Southern Utah,Cedar City,UT
+1421,State Bank of Table Rock,Table Rock,NE
+1422,State Bank of Taunton,Taunton,MN
+1423,State Bank of Texas,Irving,TX
+1424,"State Bank of the Lakes, National Association",Antioch,IL
+1425,State Empl CU,Santa Fe,NM
+1426,State Nebraska Bank & Trust,Wayne,NE
+1427,State Savings Bank,Frankfort,MI
+1428,State Savings Bank,West Des Moines,IA
+1429,Stearns Bank National Association,Saint Cloud,MN
+1430,Stellar Bank,Houston,TX
+1431,"Sterling Federal Bank, F.S.B.",Sterling,IL
+1432,Stock Yards Bank & Trust Company,Louisville,KY
+1433,Stockman Bank of Montana,Miles City,MT
+1434,Stone Bank,Mountain View,AR
+1435,Strafford Economic Development Corporation,Dover,NH
+1436,Studio Bank,Nashville,TN
+1437,Sturdy Savings Bank,Stone Harbor,NJ
+1438,Sturgis Bank & Trust Company,Sturgis,MI
+1439,Sullivan Bank,Sullivan,MO
+1440,Summit Bank,Eugene,OR
+1441,Summit CU,Cottage Grove,WI
+1442,Summit State Bank,Santa Rosa,CA
+1443,Suncoast CU,Tampa,FL
+1444,Sundance State Bank,Sundance,WY
+1445,Sunflower Bank National Association,Dallas,TX
+1446,Sunnyside Federal Savings and Loan Association of Irvington,Irvington,NY
+1447,Sunrise Banks National Association,Saint Paul,MN
+1448,Sunshine State Economic Development Corporation,Clearwater,FL
+1449,Sunwest Bank,Sandy,UT
+1450,Superior National Bank,Hancock,MI
+1451,Susser Bank,Dallas,TX
+1452,Sutton Bank,Attica,OH
+1453,"T Bank, National Association",Dallas,TX
+1454,TBA CU,Traverse City,MI
+1455,"TD Bank, National Association",Wilmington,DE
+1456,TS Bank,Treynor,IA
+1457,Table Rock Community Bank,Kimberling City,MO
+1458,Taunton FCU,Taunton,MA
+1459,Team One CU,Saginaw,MI
+1460,Technology Credit Union,San Jose,CA
+1461,Telhio Credit Union Inc,Columbus,OH
+1462,Texas Advantage Community Bank National Association,Alvin,TX
+1463,Texas Bank,Henderson,TX
+1464,Texas Capital Bank,Dallas,TX
+1465,Texas Champion Bank,Corpus Christi,TX
+1466,Texas First Bank,Texas City,TX
+1467,Texas Gulf Bank National Association,Houston,TX
+1468,Texas National Bank of Jacksonville,Jacksonville,TX
+1469,Texas Republic Bank National Association,Frisco,TX
+1470,Texas Security Bank,Dallas,TX
+1471,Texas Traditions Bank,Katy,TX
+1472,TexasBank,Fort Worth,TX
+1473,Texell CU,Temple,TX
+1474,The Adirondack Trust Company,Saratoga Springs,NY
+1475,The American National Bank of Texas,Terrell,TX
+1476,The Andover Bank,Andover,OH
+1477,The Apple Creek Banking Company,Apple Creek,OH
+1478,The Bancorp Bank National Association,Sioux Falls,SD
+1479,The Bank,Oberlin,KS
+1480,The Bank of Brodhead,Brodhead,WI
+1481,The Bank of Canton,Canton,MA
+1482,The Bank of Clovis,Clovis,NM
+1483,The Bank of Commerce,Idaho Falls,ID
+1484,The Bank of Edison,Edison,GA
+1485,The Bank of Elk River,Elk River,MN
+1486,The Bank of Houston,Houston,MO
+1487,The Bank of Kaukauna,Kaukauna,WI
+1488,The Bank of Missouri,Perryville,MO
+1489,The Bank of New Glarus,New Glarus,WI
+1490,The Bank of Tampa,Tampa,FL
+1491,The Bennington State Bank,Salina,KS
+1492,The Bippus State Bank,Huntington,IN
+1493,The Callaway Bank,Fulton,MO
+1494,The Canandaigua National Bank and Trust Company,Canandaigua,NY
+1495,The Cape Cod Five Cents Savings Bank,Hyannis,MA
+1496,The Central Trust Bank,Jefferson City,MO
+1497,The Citizens Bank,Batesville,AR
+1498,The Citizens Bank of Edmond,Edmond,OK
+1499,The Citizens Bank of Weston,Weston,WV
+1500,The Citizens National Bank of Bluffton,Bluffton,OH
+1501,The Citizens National Bank of Meridian,Meridian,MS
+1502,The Citizens National Bank of Park Rapids,Park Rapids,MN
+1503,The City National Bank of Colorado City,Colorado City,TX
+1504,The Clinton National Bank,Clinton,IA
+1505,The Commercial Bank,Crawford,GA
+1506,The Commercial Bank,De Kalb,MS
+1507,"The Commercial and Savings Bank of Millersburg, Ohio",Millersburg,OH
+1508,The Community Bank,Zanesville,OH
+1509,The Cooperative Bank,Roslindale,MA
+1510,The Croghan Colonial Bank,Fremont,OH
+1511,The Dart Bank,Mason,MI
+1512,The Dime Bank,Honesdale,PA
+1513,The Ephrata National Bank,Ephrata,PA
+1514,"The Exchange State Bank of St Paul, Kansas",Saint Paul,KS
+1515,The Fahey Banking Company,Marion,OH
+1516,The Farmers National Bank of Canfield,Canfield,OH
+1517,The Farmers State Bank of Westmoreland,Westmoreland,KS
+1518,The Farmers and Merchants Bank,Berlin,WI
+1519,The Farmers and Merchants National Bank of Fairview,Fairview,OK
+1520,The Farmers and Merchants State Bank,Archbold,OH
+1521,The Fidelity Bank,Fuquay Varina,NC
+1522,The First Bank and Trust Company,Lebanon,VA
+1523,The First National Bank Bellevue,Bellevue,OH
+1524,"The First National Bank and Trust Co, Chickasha, Oklahoma",Chickasha,OK
+1525,The First National Bank in Sioux Falls,Sioux Falls,SD
+1526,The First National Bank of Absecon,Absecon,NJ
+1527,The First National Bank of Ballinger,Ballinger,TX
+1528,The First National Bank of Bastrop,Bastrop,TX
+1529,The First National Bank of Bemidji,Bemidji,MN
+1530,The First National Bank of Carmi,Carmi,IL
+1531,The First National Bank of Dennison,Dennison,OH
+1532,The First National Bank of Elmer,Elmer,NJ
+1533,The First National Bank of Evant,Evant,TX
+1534,The First National Bank of Fort Smith,Fort Smith,AR
+1535,The First National Bank of Hutchinson,Hutchinson,KS
+1536,The First National Bank of McGregor d/b/a TFNB Your Bank for Life,Mcgregor,TX
+1537,The First National Bank of Milaca,Milaca,MN
+1538,The First National Bank of Waterloo,Waterloo,IL
+1539,The First Security Bank,Beaver,OK
+1540,The Fisher National Bank,Fisher,IL
+1541,The Freedom Bank of Virginia,Fairfax,VA
+1542,The Genoa Banking Company,Genoa,OH
+1543,The Granger National Bank,Granger,TX
+1544,The Harbor Bank of Maryland,Baltimore,MD
+1545,The Harrison County Bank,Lost Creek,WV
+1546,The Hicksville Bank,Hicksville,OH
+1547,The Hocking Valley Bank,Athens,OH
+1548,The Home Loan Savings Bank,Coshocton,OH
+1549,The Home National Bank of Thorntown,Thorntown,IN
+1550,The Honesdale National Bank,Honesdale,PA
+1551,The Hopeton State Bank,Hopeton,OK
+1552,The Huntington National Bank,Columbus,OH
+1553,The Juniata Valley Bank,Mifflintown,PA
+1554,The Lowell Five Cent Savings Bank,Tewksbury,MA
+1555,The Lyon County State Bank,Emporia,KS
+1556,The Lyons National Bank,Lyons,NY
+1557,The MINT National Bank,Kingwood,TX
+1558,The Merchants & Citizens Bank,Mcrae,GA
+1559,The Millyard Bank,Nashua,NH
+1560,The Mortgage Capital Development Corporation,Oakland,CA
+1561,The Napoleon State Bank,Napoleon,IN
+1562,The National Bank of Adams County of West Union,West Union,OH
+1563,The National Bank of Blacksburg,Blacksburg,VA
+1564,The National Bank of Indianapolis,Indianapolis,IN
+1565,The National Bank of Malvern,Malvern,PA
+1566,The National Capital Bank of Washington,Washington,DC
+1567,The New Washington State Bank,New Washington,IN
+1568,The Nodaway Valley Bank,Maryville,MO
+1569,The North Salem State Bank,North Salem,IN
+1570,The Northland Foundation,Duluth,MN
+1571,The Ohio Valley Bank Company,Gallipolis,OH
+1572,The Paducah Bank and Trust Company,Paducah,KY
+1573,The Park Bank,Madison,WI
+1574,The Park National Bank,Newark,OH
+1575,The Payne County Bank,Perkins,OK
+1576,The Pecos County State Bank,Fort Stockton,TX
+1577,The Peoples Bank,Pratt,KS
+1578,The Peoples Community Bank,Mazomanie,WI
+1579,The Pittsfield Co-operative Bank,Pittsfield,MA
+1580,The Portage County Bank,Almond,WI
+1581,The Riddell National Bank,Brazil,IN
+1582,The Savings Bank,Wakefield,MA
+1583,The Shelby State Bank,Shelby,MI
+1584,The State Bank and Trust Company,Defiance,OH
+1585,The State Bank of Faribault,Faribault,MN
+1586,The State Exchange Bank,Lamont,OK
+1587,The Stephenson National Bank and Trust,Marinette,WI
+1588,The Tri-County Bank,Stuart,NE
+1589,The Union Bank Company,Columbus Grove,OH
+1590,The Union State Bank of Everest,Everest,KS
+1591,The Upstate National Bank,Ogdensburg,NY
+1592,The Walton State Bank,Walton,KS
+1593,The Washington Trust Company of Westerly,Westerly,RI
+1594,The Yellowstone Bank,Laurel,MT
+1595,Think Mutual Bank,Rochester,MN
+1596,Third Coast Bank,Humble,TX
+1597,Thomaston Savings Bank,Thomaston,CT
+1598,Three Rivers Bank of Montana,Kalispell,MT
+1599,Three Rivers Federal Credit Union,Fort Wayne,IN
+1600,Thumb Bank & Trust,Pigeon,MI
+1601,Timberland Bank,Hoquiam,WA
+1602,Timberline Bank,Grand Junction,CO
+1603,Time Bank,Park Ridge,IL
+1604,Tinker FCU,Oklahoma City,OK
+1605,Tioga-Franklin Savings Bank,Philadelphia,PA
+1606,"Titan Bank, National Association",Mineral Wells,TX
+1607,Together CU,Saint Louis,MO
+1608,Tompkins Community Bank,Ithaca,NY
+1609,Torrington Savings Bank,Torrington,CT
+1610,Touchmark National Bank,Alpharetta,GA
+1611,Town & Country Bank and Trust Company,Bardstown,KY
+1612,"Town Bank, National Association",Hartland,WI
+1613,Town and Country Bank,Salem,MO
+1614,Town and Country CU,Minot,ND
+1615,TowneBank,Portsmouth,VA
+1616,Tradition Capital Bank,Wayzata,MN
+1617,Traditional Bank Inc,Mount Sterling,KY
+1618,TrailWest Bank,Lolo,MT
+1619,"TransPecos Banks, SSB.",Pecos,TX
+1620,Travis CU,Vacaville,CA
+1621,Trenton Business Assistance Corporation,Princeton,NJ
+1622,"Triad Bank, National Association",Tulsa,OK
+1623,Triad Business Bank,Greensboro,NC
+1624,Triangle CU,Nashua,NH
+1625,Troy Bank & Trust Company,Troy,AL
+1626,TruBank,Indianola,IA
+1627,TruFund Financial Services Inc,New York,NY
+1628,TruNorth Bank,Easthampton,MA
+1629,True Access Capital Corporation,Wilmington,DE
+1630,True Community CU,Jackson,MI
+1631,Truist Bank,Charlotte,NC
+1632,Truliant FCU,Winston-Salem,NC
+1633,Trustmark Bank,Jackson,MS
+1634,Tucson FCU,Tucson,AZ
+1635,Twin Cedars Bank,Bussey,IA
+1636,"U.S. Bank, National Association",Cincinnati,OH
+1637,UBank,Huntington,TX
+1638,"UMB Bank, National Association",Kansas City,MO
+1639,US Century Bank,Doral,FL
+1640,US Eagle FCU,Albuquerque,NM
+1641,US Metro Bank,Garden Grove,CA
+1642,Ultima Bank Minnesota,Winger,MN
+1643,UniBank for Savings,Whitinsville,MA
+1644,Unified Bank,Martins Ferry,OH
+1645,Union Bank,Grand Rapids,MI
+1646,Union Bank,Morrisville,VT
+1647,Union Bank and Trust Company,Lincoln,NE
+1648,Union Bank and Trust Company,Minneapolis,MN
+1649,Union National Bank,Elgin,IL
+1650,Union Savings Bank,Danbury,CT
+1651,Union State Bank of Hazen,Hazen,ND
+1652,United Bank,Atmore,AL
+1653,United Bank,Fairfax,VA
+1654,United Bank,Zebulon,GA
+1655,United Bank and Trust,Marysville,KS
+1656,United Bank of Iowa,Ida Grove,IA
+1657,United Bank of Michigan,Grand Rapids,MI
+1658,United Bank of Philadelphia,Philadelphia,PA
+1659,United Bank of Union,Union,MO
+1660,United Business Bank,Walnut Creek,CA
+1661,United Community Bank,Chatham,IL
+1662,United Community Bank,Greenville,SC
+1663,United Community Bank,Perham,MN
+1664,United Cumberland Bank,Whitley City,KY
+1665,United FCU,Saint Joseph,MI
+1666,United Midwest Savings Bank National Association,De Graff,OH
+1667,United Minnesota Bank,New London,MN
+1668,United Pacific Bank,City Of Industry,CA
+1669,United Prairie Bank,Mountain Lake,MN
+1670,United Republic Bank,Elkhorn,NE
+1671,UnitedOne Credit Union,Manitowoc,WI
+1672,Unity Bank,Augusta,WI
+1673,Unity Bank,Clinton,NJ
+1674,Unity National Bank of Houston,Houston,TX
+1675,University Bank,Ann Arbor,MI
+1676,University of Virginia Community Credit Union Inc,Charlottesville,VA
+1677,Univest Bank and Trust Co,Souderton,PA
+1678,Upper Peninsula State Bank,Escanaba,MI
+1679,Utah First FCU,Salt Lake City,UT
+1680,Utah Independent Bank,Salina,UT
+1681,Vallant Bank,Elberton,GA
+1682,Valley Bank of Ronan,Ronan,MT
+1683,"Valley Economic Development Partners, Inc.",Youngstown,OH
+1684,Valley First Federal Credit Union,Modesto,CA
+1685,Valley Isle Community FCU,Kahului,HI
+1686,Valley National Bank,Passaic,NJ
+1687,Valliance Bank,Oklahoma City,OK
+1688,Vantage Bank,Kent,MN
+1689,"Vast Bank, National Association",Tulsa,OK
+1690,"VelocitySBA, LLC",Irving,TX
+1691,Ventura National Bank and Trust,Harveyville,KS
+1692,VeraBank National Association,Henderson,TX
+1693,Verimore Bank,Brookfield,MO
+1694,Vermont 504 Corporation,Montpelier,VT
+1695,"Vermont Community Loan Fund, Inc.",Montpelier,VT
+1696,Vermont FCU,Burlington,VT
+1697,Viking Bank National Association,Alexandria,MN
+1698,Village Bank,Saint Francis,MN
+1699,"Village Bank and Trust, National Association",Arlington Heights,IL
+1700,Virginia National Bank,Charlottesville,VA
+1701,Vision Bank,Ada,OK
+1702,VisionBank,Saint Louis Park,MN
+1703,VisionBank of Iowa,Ames,IA
+1704,WaFd Bank,Seattle,WA
+1705,Wadena State Bank,Wadena,MN
+1706,Walden Mutual Bank,Concord,NH
+1707,Waldo State Bank,Waldo,WI
+1708,Wallis Bank,Wallis,TX
+1709,Wasatch Peaks FCU,Ogden,UT
+1710,Washington Trust Bank,Spokane,WA
+1711,Waterfall Bank,Clearwater,FL
+1712,Watertown Savings Bank,Watertown,NY
+1713,Waukesha State Bank,Waukesha,WI
+1714,Wayne Bank,Honesdale,PA
+1715,WebBank,Salt Lake City,UT
+1716,Webster Five Cents Savings Bank,Webster,MA
+1717,"Welch State Bank of Welch, Okla",Welch,OK
+1718,Welcome State Bank,Welcome,MN
+1719,Wells Fargo Bank National Association,Sioux Falls,SD
+1720,Wells River Savings Bank,Wells River,VT
+1721,"WesBanco Bank, Inc.",Wheeling,WV
+1722,West Bank,West Des Moines,IA
+1723,West Central Development Corporation,Perrysburg,OH
+1724,West Coast Community Bank,Santa Cruz,CA
+1725,West Gate Bank,Lincoln,NE
+1726,West Shore Bank,Ludington,MI
+1727,West Texas National Bank,Midland,TX
+1728,West Union Bank,West Union,WV
+1729,West Valley National Bank,Goodyear,AZ
+1730,WestStar Bank,El Paso,TX
+1731,Westerly Community CU,Westerly,RI
+1732,Western Alliance Bank,Phoenix,AZ
+1733,Western Bank,Lordsburg,NM
+1734,Western Bank,Lubbock,TX
+1735,Western Commerce Bank,Carlsbad,NM
+1736,Western Nebraska Bank,Curtis,NE
+1737,Western State Bank,Devils Lake,ND
+1738,Western Vista Federal Credit Union,Cheyenne,WY
+1739,Westfield Bank,Westfield,MA
+1740,Westside State Bank,Westside,IA
+1741,Whatcom Educational CU,Bellingham,WA
+1742,"Wheaton Bank & Trust Company, National Association",Wheaton,IL
+1743,Wildfire Credit Union,Saginaw,MI
+1744,Wilmington Savings Fund Society FSB,Wilmington,DE
+1745,Wilson & Muir Bank & Trust Company,Bardstown,KY
+1746,Wilson Bank & Trust,Lebanon,TN
+1747,Windsor Federal Bank,Windsor,CT
+1748,Wings Credit Union,Colorado Springs,CO
+1749,Wintrust Bank National Association,Chicago,IL
+1750,Wisconsin Women's Business Initiative Corporation,Milwaukee,WI
+1751,Wisdom Heritage Bank,Alva,OK
+1752,Wolf River Community Bank,Hortonville,WI
+1753,Wood and Huston Bank,Marshall,MO
+1754,Woodford State Bank,Monroe,WI
+1755,"Woodlands Community Lenders, Inc.",Elkins,WV
+1756,Woodlands National Bank,Hinckley,MN
+1757,Woori America Bank,New York,NY
+1758,Workers FCU,Littleton,MA
+1759,Worthington Bank,Arlington,TX
+1760,Wright Patt Credit Union Inc,Beavercreek,OH
+1761,Wyoming Capital Access,Casper,WY
+1762,"Zions Bancorporation, National Association",Salt Lake City,UT
+1763,b1BANK,Baton Rouge,LA
+1764,bankcda,Coeur D'Alene,ID
+1765,i3 Bank,Bennington,NE
+1766,iTHINK Financial Credit Union,Delray Beach,FL

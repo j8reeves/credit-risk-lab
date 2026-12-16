@@ -16,6 +16,8 @@ GRAY = "rgba(128, 128, 128, 0.35)"
 MIN_LOANS = 1_000  # smaller groups give unreliable rates
 MAX_BARS = 15
 SMALL_SAMPLE = 100
+MIN_SIMILAR = 30  # widen the lender search below this many loans
+TOP_LENDERS = 10
 SIZE_ORDER = [
     "Up to $50K", "$50K to $150K", "$150K to $350K", "$350K to $1M", "Over $1M",
 ]
@@ -68,19 +70,98 @@ def show_rate(column, label, rate, average, help_text):
     column.metric(label, f"{rate:.1%}", delta, delta_color="inverse", help=help_text)
 
 
-def show_lookup(lookup, last_year, window):
-    st.subheader("How have loans like this one performed?")
-
+def pick_loan(table, key):
+    """Show the state, industry and loan size inputs, and return the choices."""
     def options(column):
-        names = lookup[column].unique()
+        names = [name for name in table[column].unique() if name != "All"]
         return ["All"] + sorted(name for name in names if "ot reported" not in name)
 
     left, middle, right = st.columns(3)
-    choices = {
-        "Industry": left.selectbox("Industry", options("Industry"), key="lookup_industry"),
-        "State": middle.selectbox("State", options("State"), key="lookup_state"),
-        "Loan size": right.selectbox("Loan size", ["All"] + SIZE_ORDER, key="lookup_size"),
+    return {
+        "State": left.selectbox("State", options("State"), key=f"{key}_state"),
+        "Industry": middle.selectbox("Industry", options("Industry"), key=f"{key}_industry"),
+        "Loan size": right.selectbox("Loan size", ["All"] + SIZE_ORDER, key=f"{key}_size"),
     }
+
+
+def find_terms(terms, choices):
+    """Return the one row of typical terms for these choices, or None."""
+    match = terms[
+        (terms["State"] == choices["State"])
+        & (terms["Industry"] == choices["Industry"])
+        & (terms["Loan size"] == choices["Loan size"])
+    ]
+    return None if match.empty else match.iloc[0]
+
+
+def show_find_a_lender(terms, counts, lenders):
+    st.subheader("Who makes loans like yours?")
+    choices = pick_loan(terms, "lender")
+
+    # With too few similar loans, ignore industry first, then loan size.
+    similar = find_terms(terms, choices)
+    widened = []
+    for column, label in [("Industry", "all industries"), ("Loan size", "all loan sizes")]:
+        if similar is not None and similar["loans"] >= MIN_SIMILAR:
+            break
+        if choices[column] != "All":
+            choices[column] = "All"
+            widened.append(label)
+            similar = find_terms(terms, choices)
+    if widened:
+        st.info(f"Few loans matched, so these results include {' and '.join(widened)}.")
+    if similar["loans"] < MIN_SIMILAR:
+        st.warning(f"Only {similar['loans']} loans matched, so treat these as rough examples.")
+
+    years = f"{similar['first_year']} to {similar['last_year']}"
+    with st.container(border=True):
+        with st.container(horizontal=True):
+            st.metric("Typical amount", f"${similar['amount']:,.0f}", width=150)
+            st.metric(
+                "Interest rate", f"{similar['rate']:.2f}%", width=150,
+                help="The rate when the loan was approved. Many SBA rates change over time.",
+            )
+            st.metric("Time to repay", f"{similar['term_months'] / 12:.3g} years", width=150)
+            st.metric(
+                "SBA guarantee", f"{similar['guaranteed']:.0%}", width=150,
+                help="The share the SBA promises to repay the lender if the loan goes bad. "
+                "You still owe the full loan.",
+            )
+        st.caption(
+            f"The middle value of {similar['loans']:,} similar loans approved in fiscal years {years}"
+        )
+
+    matches = counts
+    for column, choice in choices.items():
+        if choice != "All":
+            matches = matches[matches[column] == choice]
+    top = (
+        matches.groupby("lender_id", as_index=False)["loans"].sum()
+        .merge(lenders, on="lender_id")
+        .sort_values(["loans", "BankName"], ascending=[False, True])
+        .head(TOP_LENDERS)
+    )
+    top["Based in"] = top["BankCity"] + ", " + top["BankState"]
+
+    st.markdown("#### Lenders with the most similar loans")
+    st.dataframe(
+        top[["BankName", "loans", "Based in"]],
+        hide_index=True, width="stretch",
+        column_config={
+            "BankName": st.column_config.TextColumn("Lender", width="medium"),
+            "loans": st.column_config.NumberColumn("Loans", format="localized", width="small"),
+        },
+    )
+    st.caption(
+        "This is a starting point, not a recommendation. The SBA lists the lender that holds "
+        "each loan now, which may not be the one that made it. The data only covers approved "
+        "loans, so it can't show your odds of approval."
+    )
+
+
+def show_lookup(lookup, last_year, window):
+    st.subheader("How have loans like this one performed?")
+    choices = pick_loan(lookup, "lookup")
     with_crisis = st.toggle(
         "Include the 2008 crisis",
         help=f"Off: loans approved in fiscal years 2010 to {last_year}. On: 2001 to {last_year}.",
@@ -348,41 +429,48 @@ people interested in credit, so feel free to reach out below.
 
 st.set_page_config(page_title="Credit Risk Lab", layout="centered")
 st.title("Credit Risk Lab")
-st.caption("Historical performance of SBA 7(a) small business loans")
-
-window = st.radio(
-    "Count a loan as a default if it was charged off",
-    [2, 5],
-    index=1,
-    format_func=lambda years: f"Within {years} years",
-    horizontal=True,
-)
-st.caption(
-    "Charge-offs are recorded months after a loan stops paying, so recent years may look "
-    "slightly better than they will end up. The SBA also made payments on many loans in "
-    "2020 and 2021 as COVID-era relief, which likely lowered defaults."
-)
+st.caption("A plain-English guide to SBA 7(a) small business loans")
 
 
-def load_window(name):
+def load_window(name, window):
     """Load a table and keep only the rows for the chosen window."""
     table = load_table(name)
     return table[table["window_years"] == window]
 
 
-vintage_table = load_window("sba_vintages")
-lookup_tab, trends_tab, compare_tab, about_tab = st.tabs(["Lookup", "Trends", "Compare", "About"])
+lender_tab, risk_tab, about_tab = st.tabs(["Find a Lender", "Loan Risk", "About"])
 
-with lookup_tab:
-    show_lookup(load_window("sba_lookup"), vintage_table["fiscal_year"].max(), window)
+with lender_tab:
+    show_find_a_lender(
+        load_table("lender_terms"), load_table("lender_counts"), load_table("lenders")
+    )
 
-with trends_tab:
-    show_headlines(vintage_table, window)
-    show_trend(vintage_table, window)
-    show_curves(load_table("sba_curves"), window)
+with risk_tab:
+    window = st.radio(
+        "Count a loan as a default if it was charged off",
+        [2, 5],
+        index=1,
+        format_func=lambda years: f"Within {years} years",
+        horizontal=True,
+    )
+    st.caption(
+        "Charge-offs are recorded months after a loan stops paying, so recent years may look "
+        "slightly better than they will end up. The SBA also made payments on many loans in "
+        "2020 and 2021 as COVID-era relief, which likely lowered defaults."
+    )
+    vintage_table = load_window("sba_vintages", window)
+    lookup_tab, trends_tab, compare_tab = st.tabs(["Lookup", "Trends", "Compare"])
 
-with compare_tab:
-    show_breakdown(load_window("sba_segments"), window)
+    with lookup_tab:
+        show_lookup(load_window("sba_lookup", window), vintage_table["fiscal_year"].max(), window)
+
+    with trends_tab:
+        show_headlines(vintage_table, window)
+        show_trend(vintage_table, window)
+        show_curves(load_table("sba_curves"), window)
+
+    with compare_tab:
+        show_breakdown(load_window("sba_segments", window), window)
 
 with about_tab:
     show_about(vintage_table)

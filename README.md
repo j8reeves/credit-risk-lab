@@ -8,6 +8,7 @@ A Streamlit website for exploring credit risk, starting with defaults on SBA 7(a
 
 ## Sections
 
+- **Find a Lender:** typical terms and the most active lenders for a state, industry, and loan size
 - **Lookup:** default and loss rates for an industry, state, and loan size
 - **Trends:** default rates by approval year and loan age
 - **Compare:** default rates by industry, state, loan size, or loan type
@@ -40,4 +41,5 @@ The app uses the small tables in `data/processed/`. To rebuild them from the SBA
 ```powershell
 python scripts/download_sba.py
 python scripts/summarize_sba.py
+python scripts/summarize_lenders.py
 ```

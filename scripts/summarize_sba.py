@@ -31,7 +31,8 @@ NEVER_FUNDED = ["CANCLD", "COMMIT"]
 COLUMNS = [
     "AsOfDate", "GrossApproval", "ApprovalDate", "ApprovalFY", "NaicsCode",
     "ProjectState", "LoanStatus", "ChargeOffDate", "GrossChargeOffAmount",
-    "RevolverStatus",
+    "RevolverStatus", "BankName", "BankCity", "BankState", "InitialInterestRate",
+    "TermInMonths", "SBAGuaranteedApproval",
 ]
 
 SIZE_LIMITS = [0, 50_000, 150_000, 350_000, 1_000_000, float("inf")]
@@ -81,8 +82,8 @@ STATES = {
 }
 
 
-def load_loans():
-    """Read every raw file and return the funded loans, plus the as-of date."""
+def load_loans(leave_out=NEVER_FUNDED):
+    """Read every raw file and return the loans we want, plus the as-of date."""
     files = sorted(RAW_DIR.glob("FOIA_7a_*.csv"))
     if not files:
         raise SystemExit("No loan files found. Run scripts/download_sba.py first.")
@@ -99,13 +100,14 @@ def load_loans():
     unique = len(loans)
     as_of = pd.to_datetime(loans["AsOfDate"]).max()
 
-    loans = loans[~loans["LoanStatus"].isin(NEVER_FUNDED)].copy()
+    loans = loans[~loans["LoanStatus"].isin(leave_out)].copy()
     for column in ["ApprovalDate", "ChargeOffDate"]:
         loans[column] = pd.to_datetime(loans[column])
-    for column in ["GrossApproval", "GrossChargeOffAmount", "ApprovalFY"]:
+    for column in ["GrossApproval", "GrossChargeOffAmount", "ApprovalFY",
+                   "InitialInterestRate", "TermInMonths", "SBAGuaranteedApproval"]:
         loans[column] = pd.to_numeric(loans[column])
 
-    print(f"{total:,} rows, {total - unique:,} exact repeats removed, {len(loans):,} funded loans")
+    print(f"{total:,} rows, {total - unique:,} exact repeats removed, {len(loans):,} loans kept")
     return loans, as_of
 
 
