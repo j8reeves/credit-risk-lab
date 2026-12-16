@@ -1,4 +1,4 @@
-"""Credit Risk Lab: the Streamlit app. Run with: streamlit run app.py"""
+"""Lenders Lens: the Streamlit app. Run with: streamlit run app.py"""
 
 from pathlib import Path
 
@@ -6,6 +6,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
+SITE_NAME = "Lenders Lens"
 DATA_DIR = Path(__file__).parent / "data" / "processed"
 SOURCE_URL = "https://data.sba.gov/dataset/7a-504-foia"
 FRED_URL = "https://fred.stlouisfed.org/series/DRTSCIS"
@@ -127,7 +128,7 @@ def keep_similar(table, choices):
 # ---------- Pages ----------
 
 def home_page():
-    st.title("Credit Risk Lab")
+    st.title(SITE_NAME)
     st.caption("SBA 7(a) loan data for small business owners")
     st.space("small")
 
@@ -447,7 +448,7 @@ This site is not affiliated with the SBA or the Federal Reserve.
 
 # ---------- Start the app ----------
 
-HOME = st.Page(home_page, title="Credit Risk Lab", default=True)
+HOME = st.Page(home_page, title=SITE_NAME, default=True)
 LENDERS = st.Page(lenders_page, title="Find a Lender", url_path="find-a-lender")
 PROFILE = st.Page(profile_page, title="Lender Profile", url_path="lender-profile")
 CONDITIONS = st.Page(conditions_page, title="Lending Conditions", url_path="lending-conditions")

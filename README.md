@@ -1,4 +1,4 @@
-# Credit Risk Lab
+# Lenders Lens
 
 A website that helps small business owners research SBA 7(a) loans: who lends, on what terms, and how often similar loans are charged off.
 
