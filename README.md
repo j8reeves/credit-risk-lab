@@ -9,7 +9,8 @@ A Streamlit website for exploring credit risk, starting with defaults on SBA 7(a
 ## Sections
 
 - **Find a Lender:** typical terms and the most active lenders for a state, industry, and loan size
-- **Loan Risk:** how often similar loans went bad, with a 2-year or 5-year view
+- **Lender Profile:** one lender's loans per year, typical loan amount, top industries, and charge-off rate
+- **Loan Risk:** charge-off rates for similar loans, within 2 or 5 years
 - **About:** method, limitations, and source
 - **Planned:** Company Credit Snapshot (SEC EDGAR) and Credit Cycle Monitor (FRED)
 

@@ -69,7 +69,7 @@ def find_terms(terms, choices):
 
 
 def show_find_a_lender(terms, counts, lenders):
-    st.subheader("Who makes loans like yours?")
+    st.subheader("Find SBA lenders for your business")
     choices = pick_loan(terms, "lender")
 
     # With too few similar loans, ignore industry first, then loan size.
@@ -83,26 +83,26 @@ def show_find_a_lender(terms, counts, lenders):
             widened.append(label)
             similar = find_terms(terms, choices)
     if widened:
-        st.info(f"Few loans matched, so these results include {' and '.join(widened)}.")
+        st.info(f"Limited data for this selection. Results include {' and '.join(widened)}.")
     if similar["loans"] < MIN_SIMILAR:
-        st.warning(f"Only {similar['loans']} loans matched, so treat these as rough examples.")
+        st.warning(f"Based on only {similar['loans']} loans. Results may not be representative.")
 
     years = f"{similar['first_year']} to {similar['last_year']}"
     with st.container(border=True):
         with st.container(horizontal=True):
-            st.metric("Typical amount", f"${similar['amount']:,.0f}", width=150)
+            st.metric("Typical loan amount", f"${similar['amount']:,.0f}", width=150)
             st.metric(
                 "Interest rate", f"{similar['rate']:.2f}%", width=150,
-                help="The rate when the loan was approved. Many SBA rates change over time.",
+                help="The rate at approval. Many SBA loans have variable rates.",
             )
-            st.metric("Time to repay", f"{similar['term_months'] / 12:.3g} years", width=150)
+            st.metric("Loan term", f"{similar['term_months'] / 12:.3g} years", width=150)
             st.metric(
                 "SBA guarantee", f"{similar['guaranteed']:.0%}", width=150,
-                help="The share the SBA promises to repay the lender if the loan goes bad. "
-                "You still owe the full loan.",
+                help="The share of the loan the SBA guarantees to the lender. "
+                "The borrower is still responsible for the full balance.",
             )
         st.caption(
-            f"The middle value of {similar['loans']:,} similar loans approved in fiscal years {years}"
+            f"Median of {similar['loans']:,} similar loans approved in fiscal years {years}"
         )
 
     matches = counts
@@ -117,7 +117,7 @@ def show_find_a_lender(terms, counts, lenders):
     )
     top["Based in"] = top["BankCity"] + ", " + top["BankState"]
 
-    st.markdown("#### Lenders with the most similar loans")
+    st.markdown("#### Most active lenders")
     st.dataframe(
         top[["BankName", "loans", "Based in"]],
         hide_index=True, width="stretch",
@@ -127,23 +127,70 @@ def show_find_a_lender(terms, counts, lenders):
         },
     )
     st.caption(
-        "This is a starting point, not a recommendation. The SBA lists the lender that holds "
-        "each loan now, which may not be the one that made it. The data only covers approved "
-        "loans, so it can't show your odds of approval."
+        "Ranked by number of similar loans. This is not a recommendation. Loans are listed under "
+        "their current holder, which may differ from the original lender. The data covers "
+        "approved loans only, so it cannot show approval odds."
     )
 
 
-def out_of(rate, base):
-    """Turn 0.048 into "5 out of 100"."""
-    if rate == 0:
-        return "None"
-    count = round(rate * base)
-    return f"{count if count else 'Under 1'} out of {base:,}"
+def show_lender_profile(lenders, counts, years, vintages):
+    st.subheader("Look up a lender")
+    labels = lenders["BankName"] + " (" + lenders["BankCity"] + ", " + lenders["BankState"] + ")"
+    chosen = st.selectbox("Lender", labels, index=None, placeholder="Type a lender's name")
+    if chosen is None:
+        st.caption("Includes lenders with SBA 7(a) loans approved in the last 3 fiscal years.")
+        return
+    lender = lenders[labels == chosen].iloc[0]
+
+    average = vintages["defaults"].sum() / vintages["loans"].sum()
+    enough = lender["funded_loans"] >= SMALL_SAMPLE
+    with st.container(border=True):
+        with st.container(horizontal=True):
+            st.metric("Loans, last 3 years", f"{lender['recent_loans']:,}", width=180)
+            st.metric("Typical loan amount", f"${lender['typical_amount']:,.0f}", width=180)
+            st.metric(
+                "Charge-off rate",
+                f"{lender['charged_off'] / lender['funded_loans']:.1%}" if enough else "Limited data",
+                width=180,
+                help="Share of loans written off as a loss within 5 years of approval.",
+            )
+        first, last = vintages["fiscal_year"].min(), vintages["fiscal_year"].max()
+        if enough:
+            st.caption(
+                f"Charge-off rate is based on {lender['funded_loans']:,} loans approved from "
+                f"{first} to {last}. The SBA average is {average:.1%}."
+            )
+        else:
+            st.caption(f"A charge-off rate requires at least {SMALL_SAMPLE} loans from {first} to {last}.")
+
+    st.markdown("#### Loans approved per year")
+    own_years = years[years["lender_id"] == lender["lender_id"]]
+    figure = go.Figure(
+        go.Bar(
+            x=own_years["fiscal_year"], y=own_years["loans"],
+            marker=dict(color=BLUE, cornerradius=4),
+            hovertemplate="%{x}: %{y:,} loans<extra></extra>",
+        )
+    )
+    figure.update_xaxes(
+        showgrid=False, tickformat="d", dtick=4,
+        range=[years["fiscal_year"].min() - 0.6, years["fiscal_year"].max() + 0.6],
+    )
+    figure.update_yaxes(tickformat=",d", rangemode="tozero", nticks=6)
+    show_chart(figure, 260, "lender_years")
+
+    st.markdown("#### Top industries")
+    own_loans = counts[counts["lender_id"] == lender["lender_id"]]
+    shares = own_loans.groupby("Industry")["loans"].sum() / own_loans["loans"].sum()
+    top = shares.drop("Not reported", errors="ignore").nlargest(5)
+    st.markdown("\n".join(f"- {name}: {share:.0%}" for name, share in top.items()))
+    st.caption(
+        "Share of the lender's loans over the last 3 fiscal years. Lenders serve different "
+        "types of businesses, so a higher charge-off rate does not necessarily mean weaker lending."
+    )
 
 
 def show_loan_risk(lookup, vintages, window):
-    # Few loans go bad within 2 years, so count those out of 1,000 instead of 100.
-    base = 100 if window == 5 else 1_000
     last_year = vintages["fiscal_year"].max()
     everyone = lookup[lookup["start_year"] == RECENT_START]
     choices = pick_loan(everyone, "risk")
@@ -164,68 +211,68 @@ def show_loan_risk(lookup, vintages, window):
             widened.append(label)
             similar = find_similar()
     if widened:
-        st.info(f"Few loans matched, so these results include {' and '.join(widened)}.")
+        st.info(f"Limited data for this selection. Results include {' and '.join(widened)}.")
     total = similar["loans"].sum()
     if total < SMALL_SAMPLE:
-        st.warning(f"Only {total} loans matched, so treat this as a rough guide.")
+        st.warning(f"Based on only {total} loans. Results may not be representative.")
 
     yours = similar["defaults"].sum() / total
     average = everyone["defaults"].sum() / everyone["loans"].sum()
     with st.container(border=True):
         with st.container(horizontal=True):
-            st.metric("Loans like yours that went bad", out_of(yours, base), width=280)
-            st.metric("Average SBA loan", out_of(average, base), width=280)
+            st.metric("Similar loans", f"{yours:.1%}", width=180)
+            st.metric("SBA average", f"{average:.1%}", width=180)
         st.caption(f"Based on {total:,} similar loans approved from {RECENT_START} to {last_year}")
     st.caption(
-        '"Went bad" means the lender gave up on collecting the loan. Recent years may look '
-        "better than they will end up, partly because of COVID relief payments."
+        "A charge-off means the loan was written off as a loss. Rates for recent years may rise "
+        "as more charge-offs are recorded, and COVID-era relief payments likely lowered them."
     )
 
-    show_history(vintages, window, base)
-    show_industries(everyone, base)
+    show_history(vintages, window)
+    show_industries(everyone)
 
 
-def show_history(vintages, window, base):
+def show_history(vintages, window):
     vintages = vintages.assign(rate=vintages["defaults"] / vintages["loans"])
     peak = vintages.loc[vintages["rate"].idxmax()]
 
-    st.markdown(f"#### Loans from {peak['fiscal_year']:.0f} went bad most often")
-    st.caption(f"Loans that went bad within {window} years, out of every {base:,}, by year approved")
+    st.markdown(f"#### Charge-offs peaked for loans approved in {peak['fiscal_year']:.0f}")
+    st.caption(f"Share of all SBA 7(a) loans charged off within {window} years, by year approved")
     figure = go.Figure(
         go.Scatter(
-            x=vintages["fiscal_year"], y=vintages["rate"] * base,
+            x=vintages["fiscal_year"], y=vintages["rate"],
             mode="lines", line=dict(color=BLUE, width=2),
-            hovertemplate=f"%{{y:.0f}} out of {base:,}<extra></extra>",
+            hovertemplate="%{y:.1%}<extra></extra>",
         )
     )
     figure.add_annotation(
-        x=peak["fiscal_year"], y=peak["rate"] * base, text=f"{peak['rate'] * base:.0f}",
+        x=peak["fiscal_year"], y=peak["rate"], text=f"{peak['rate']:.1%}",
         showarrow=False, yshift=12,
     )
     figure.update_layout(hovermode="x unified")
     figure.update_xaxes(showgrid=False)
-    figure.update_yaxes(range=[0, peak["rate"] * base * 1.15])
+    figure.update_yaxes(tickformat=".0%", range=[0, peak["rate"] * 1.15])
     show_chart(figure, 300, "history")
     show_download(
         vintages[["fiscal_year", "loans", "defaults", "rate"]].rename(
-            columns={"defaults": "went_bad", "rate": "share_went_bad"}
+            columns={"defaults": "charged_off", "rate": "charge_off_rate"}
         ),
-        "loans_gone_bad_by_year",
+        "charge_off_rates_by_year",
     )
 
 
-def show_industries(everyone, base):
+def show_industries(everyone):
     table = everyone.groupby("Industry")[["loans", "defaults"]].sum()
     table = table[(table["loans"] >= MIN_LOANS) & (table.index != "Not reported")]
     rates = (table["defaults"] / table["loans"]).sort_values(ascending=False)
 
-    st.markdown("#### Industries compared")
+    st.markdown("#### Charge-off rates by industry")
     left, right = st.columns(2)
     for column, title, group in [
-        (left, "Went bad most often", rates.head(3)),
-        (right, "Went bad least often", rates.tail(3)[::-1]),
+        (left, "Highest", rates.head(3)),
+        (right, "Lowest", rates.tail(3)[::-1]),
     ]:
-        lines = [f"- {name}: {out_of(rate, base)}" for name, rate in group.items()]
+        lines = [f"- {name}: {rate:.1%}" for name, rate in group.items()]
         column.markdown(f"**{title}**\n" + "\n".join(lines))
 
 
@@ -234,8 +281,7 @@ def show_about(vintages):
     st.markdown(
         f"""
 #### How this is measured
-- **Went bad** means the lender gave up on collecting the loan (a charge-off) within 2 or
-  5 years of approval, whichever you choose.
+- **Charged off** means the loan was written off as a loss within 2 or 5 years of approval.
 - **Vintage analysis** groups loans by the fiscal year they were approved (October to
   September). Only years old enough to have the full 2 or 5 years of
   history are compared.
@@ -268,7 +314,7 @@ people interested in credit, so feel free to reach out below.
 
 st.set_page_config(page_title="Credit Risk Lab", layout="centered")
 st.title("Credit Risk Lab")
-st.caption("A plain-English guide to SBA 7(a) small business loans")
+st.caption("Lender, loan, and performance data for SBA 7(a) small business loans")
 
 
 def load_window(name, window):
@@ -277,15 +323,24 @@ def load_window(name, window):
     return table[table["window_years"] == window]
 
 
-lender_tab, risk_tab, about_tab = st.tabs(["Find a Lender", "Loan Risk", "About"])
+lender_tab, profile_tab, risk_tab, about_tab = st.tabs(
+    ["Find a Lender", "Lender Profile", "Loan Risk", "About"]
+)
 
 with lender_tab:
     show_find_a_lender(
         load_table("lender_terms"), load_table("lender_counts"), load_table("lenders")
     )
 
+with profile_tab:
+    recent_vintages = load_window("sba_vintages", 5)
+    show_lender_profile(
+        load_table("lenders"), load_table("lender_counts"), load_table("lender_years"),
+        recent_vintages[recent_vintages["fiscal_year"] >= RECENT_START],
+    )
+
 with risk_tab:
-    st.subheader("How often do loans like yours go bad?")
+    st.subheader("Charge-off rates for similar loans")
     window = st.radio(
         "Time since approval",
         [2, 5],
