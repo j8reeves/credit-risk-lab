@@ -5,8 +5,9 @@ python scripts/summarize_sba.py
 
 Method: vintage analysis. Loans are grouped by the fiscal year they were
 approved (their "vintage"). A loan counts as a default if it was charged off
-within 5 years of approval. Only vintages with a full 5 years of history are
-compared, so every loan has had the same amount of time to fail.
+within a set window after approval: 2 years or 5 years. Only vintages old enough
+to have the full window are compared, so every loan has had the same amount of
+time to fail.
 """
 
 from pathlib import Path
@@ -17,7 +18,7 @@ DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 RAW_DIR = DATA_DIR / "raw"
 OUT_DIR = DATA_DIR / "processed"
 
-WINDOW_YEARS = 5
+WINDOWS = [2, 5]  # years after approval
 MAX_CURVE_YEARS = 10
 
 # The lookup covers two periods: recent years, and a longer one that includes the
@@ -115,13 +116,9 @@ def has_full_history(fiscal_year, years, as_of):
 
 
 def add_measures(loans):
-    """Add the default flags and the groups the app compares."""
-    deadline = loans["ApprovalDate"] + pd.DateOffset(years=WINDOW_YEARS)
+    """Add the charge-off flag and the groups the app compares."""
     loans["fiscal_year"] = loans["ApprovalFY"]
     loans["charged_off"] = loans["LoanStatus"] == "CHGOFF"
-    loans["default_5yr"] = loans["charged_off"] & (loans["ChargeOffDate"] <= deadline)
-    loans["loss_5yr"] = loans["GrossChargeOffAmount"].where(loans["default_5yr"], 0)
-    loans["defaulted_dollars"] = loans["GrossApproval"].where(loans["default_5yr"], 0)
 
     loans["Industry"] = loans["NaicsCode"].str[:2].map(SECTORS).fillna("Not reported")
     loans["State"] = loans["ProjectState"].map(STATES).fillna("Other or not reported")
@@ -132,13 +129,26 @@ def add_measures(loans):
     return loans
 
 
+def apply_window(loans, years, as_of):
+    """Keep vintages with enough history, and flag defaults within the window."""
+    old_enough = [
+        year for year in loans["fiscal_year"].unique() if has_full_history(year, years, as_of)
+    ]
+    loans = loans[loans["fiscal_year"].isin(old_enough)].copy()
+    deadline = loans["ApprovalDate"] + pd.DateOffset(years=years)
+    loans["default"] = loans["charged_off"] & (loans["ChargeOffDate"] <= deadline)
+    loans["loss"] = loans["GrossChargeOffAmount"].where(loans["default"], 0)
+    loans["defaulted_dollars"] = loans["GrossApproval"].where(loans["default"], 0)
+    return loans
+
+
 def summarize(groups):
     return groups.agg(
-        loans=("default_5yr", "size"),
-        defaults_5yr=("default_5yr", "sum"),
+        loans=("default", "size"),
+        defaults=("default", "sum"),
         charged_off_ever=("charged_off", "sum"),
         approved_dollars=("GrossApproval", "sum"),
-        loss_dollars_5yr=("loss_5yr", "sum"),
+        loss_dollars=("loss", "sum"),
         defaulted_dollars=("defaulted_dollars", "sum"),
     ).round(0).astype("int64").reset_index()
 
@@ -156,46 +166,44 @@ def build_curves(loans, as_of):
     return pd.DataFrame(rows, columns=["fiscal_year", "years_since_approval", "loans", "defaults"])
 
 
-def main():
-    loans, as_of = load_loans()
-    loans = add_measures(loans)
-    curves = build_curves(loans, as_of)
-
-    full_history = [
-        year for year in loans["fiscal_year"].unique()
-        if has_full_history(year, WINDOW_YEARS, as_of)
-    ]
-    mature = loans[loans["fiscal_year"].isin(full_history)]
-    vintages = summarize(mature.groupby("fiscal_year"))
-    vintages.insert(0, "as_of", as_of.date())
+def build_tables(loans, years, as_of):
+    """Build the three default rate tables for one window."""
+    loans = apply_window(loans, years, as_of)
+    vintages = summarize(loans.groupby("fiscal_year")).assign(as_of=as_of.date())
 
     segments = pd.concat(
-        summarize(mature.groupby(["fiscal_year", column]))
+        summarize(loans.groupby(["fiscal_year", column]))
         .rename(columns={column: "category"})
         .assign(dimension=column)
         for column in ["Industry", "State", "Loan size", "Loan type"]
-    )
-    segments = segments[
-        ["dimension", "category", "fiscal_year", "loans", "defaults_5yr",
-         "approved_dollars", "loss_dollars_5yr"]
-    ]
+    ).drop(columns=["charged_off_ever", "defaulted_dollars"])
+
+    # Every breakdown must add back up to the same loans.
+    for name, table in segments.groupby("dimension"):
+        if table["loans"].sum() != len(loans):
+            raise SystemExit(f"The {name} breakdown does not add up to the total.")
 
     # One row per combination of industry, state and loan size, for the lookup.
     lookup = pd.concat(
         summarize(
-            mature[mature["fiscal_year"] >= start].groupby(["Industry", "State", "Loan size"])
+            loans[loans["fiscal_year"] >= start].groupby(["Industry", "State", "Loan size"])
         ).assign(start_year=start)
         for start in LOOKUP_START_YEARS
     ).drop(columns="charged_off_ever")
 
-    # Every breakdown must add back up to the same loans.
-    for name, table in segments.groupby("dimension"):
-        if table["loans"].sum() != len(mature):
-            raise SystemExit(f"The {name} breakdown does not add up to the total.")
+    tables = {"sba_vintages": vintages, "sba_segments": segments, "sba_lookup": lookup}
+    return {name: table.assign(window_years=years) for name, table in tables.items()}
+
+
+def main():
+    loans, as_of = load_loans()
+    loans = add_measures(loans)
+
+    by_window = [build_tables(loans, years, as_of) for years in WINDOWS]
+    tables = {name: pd.concat(part[name] for part in by_window) for name in by_window[0]}
+    tables["sba_curves"] = build_curves(loans, as_of)
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    tables = {"sba_vintages": vintages, "sba_curves": curves, "sba_segments": segments,
-              "sba_lookup": lookup}
     for name, table in tables.items():
         path = OUT_DIR / f"{name}.csv"
         table.to_csv(path, index=False, lineterminator="\n")

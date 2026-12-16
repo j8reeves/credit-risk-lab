@@ -16,7 +16,7 @@ A Streamlit website for exploring credit risk, starting with defaults on SBA 7(a
 
 ## Method
 
-Loans are grouped by the fiscal year they were approved (vintage analysis). A loan counts as a default if it was charged off within 5 years of approval. Only years with a full 5 years of history are compared. Cancelled and undisbursed loans are left out.
+Loans are grouped by the fiscal year they were approved (vintage analysis). A loan counts as a default if it was charged off within 2 or 5 years of approval, depending on the view. Only years old enough to have the full window are compared: through fiscal year 2024 for 2 years, and 2021 for 5 years. Cancelled and undisbursed loans are left out.
 
 Banks usually define default as 90 or more days past due, but the SBA does not publish missed payments, so charge-off is used instead.
 

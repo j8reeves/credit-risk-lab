@@ -39,16 +39,16 @@ def show_download(table, name):
 
 def get_rates(table):
     """Turn loan counts and dollars into the three rates the lookup shows."""
-    total = table[["loans", "defaults_5yr", "approved_dollars", "defaulted_dollars", "loss_dollars_5yr"]].sum()
+    total = table[["loans", "defaults", "approved_dollars", "defaulted_dollars", "loss_dollars"]].sum()
     return {
         "loans": int(total["loans"]),
-        "default": total["defaults_5yr"] / total["loans"] if total["loans"] else None,
+        "default": total["defaults"] / total["loans"] if total["loans"] else None,
         "severity": (
-            total["loss_dollars_5yr"] / total["defaulted_dollars"]
+            total["loss_dollars"] / total["defaulted_dollars"]
             if total["defaulted_dollars"] else None
         ),
         "loss": (
-            total["loss_dollars_5yr"] / total["approved_dollars"]
+            total["loss_dollars"] / total["approved_dollars"]
             if total["approved_dollars"] else None
         ),
     }
@@ -62,7 +62,7 @@ def show_rate(column, label, rate, average, help_text):
     column.metric(label, f"{rate:.1%}", delta, delta_color="inverse", help=help_text)
 
 
-def show_lookup(lookup, last_year):
+def show_lookup(lookup, last_year, window):
     st.subheader("How have loans like this one performed?")
 
     def options(column):
@@ -101,7 +101,7 @@ def show_lookup(lookup, last_year):
         columns = st.columns(3)
         show_rate(
             columns[0], "Default rate", rates["default"], shown_average["default"],
-            "Share of loans charged off within 5 years of approval.",
+            f"Share of loans charged off within {window} years of approval.",
         )
         show_rate(
             columns[1], "Loss severity", rates["severity"], shown_average["severity"],
@@ -109,7 +109,7 @@ def show_lookup(lookup, last_year):
         )
         show_rate(
             columns[2], "Loss rate", rates["loss"], shown_average["loss"],
-            "For all loans: dollars charged off within 5 years, divided by dollars approved. "
+            f"For all loans: dollars charged off within {window} years, divided by dollars approved. "
             "Large loans count more. Before recoveries and the SBA guarantee.",
         )
         st.caption(f"Based on {rates['loans']:,} loans approved in fiscal years {start} to {last_year}")
@@ -130,14 +130,14 @@ def show_lookup(lookup, last_year):
         )
 
 
-def show_headlines(vintages):
+def show_headlines(vintages, window):
     total = vintages.sum(numeric_only=True)
     columns = st.columns(4)
     columns[0].metric("Loans analyzed", f"{total['loans'] / 1e6:.2f}M")
     columns[1].metric(
-        "5-year default rate",
-        f"{total['defaults_5yr'] / total['loans']:.1%}",
-        help="Share of loans charged off within 5 years of approval.",
+        f"{window}-year default rate",
+        f"{total['defaults'] / total['loans']:.1%}",
+        help=f"Share of loans charged off within {window} years of approval.",
     )
     columns[2].metric(
         "Charged off to date",
@@ -145,19 +145,19 @@ def show_headlines(vintages):
         help="Share of the same loans charged off at any time so far.",
     )
     columns[3].metric(
-        "5-year gross loss rate",
-        f"{total['loss_dollars_5yr'] / total['approved_dollars']:.1%}",
-        help="Dollars charged off within 5 years, before any recoveries, "
+        f"{window}-year gross loss rate",
+        f"{total['loss_dollars'] / total['approved_dollars']:.1%}",
+        help=f"Dollars charged off within {window} years, before any recoveries, "
         "divided by dollars approved.",
     )
 
 
-def show_trend(vintages):
-    vintages = vintages.assign(rate=vintages["defaults_5yr"] / vintages["loans"])
+def show_trend(vintages, window):
+    vintages = vintages.assign(rate=vintages["defaults"] / vintages["loans"])
     peak = vintages.loc[vintages["rate"].idxmax()]
 
     st.subheader(f"Loans approved in {peak['fiscal_year']:.0f} defaulted most often")
-    st.caption("Share of loans charged off within 5 years, by fiscal year of approval")
+    st.caption(f"Share of loans charged off within {window} years, by fiscal year of approval")
     figure = go.Figure(
         go.Scatter(
             x=vintages["fiscal_year"],
@@ -178,20 +178,20 @@ def show_trend(vintages):
     show_chart(figure, 340, "trend")
 
     recent = vintages[vintages["fiscal_year"] >= 2010]
-    recent_rate = recent["defaults_5yr"].sum() / recent["loans"].sum()
+    recent_rate = recent["defaults"].sum() / recent["loans"].sum()
     st.markdown(
         f"**Takeaway:** {peak['rate']:.1%} of loans approved in {peak['fiscal_year']:.0f} "
-        f"defaulted within 5 years, compared with {recent_rate:.1%} of loans approved "
+        f"defaulted within {window} years, compared with {recent_rate:.1%} of loans approved "
         f"from 2010 to {vintages['fiscal_year'].max()}."
     )
     show_download(
-        vintages[["fiscal_year", "loans", "defaults_5yr", "rate"]]
-        .rename(columns={"rate": "default_rate_5yr"}),
+        vintages[["fiscal_year", "loans", "defaults", "rate"]]
+        .rename(columns={"rate": f"default_rate_{window}yr"}),
         "default_rate_by_year",
     )
 
 
-def show_curves(curves):
+def show_curves(curves, window):
     st.subheader("How quickly each year's loans went bad")
     years = sorted(curves["fiscal_year"].unique(), reverse=True)
     chosen = st.selectbox("Highlight a fiscal year", years, index=years.index(2007))
@@ -217,8 +217,8 @@ def show_curves(curves):
     figure.update_yaxes(tickformat=".0%", rangemode="tozero")
     show_chart(figure, 360, "curves")
 
-    # Compare at year 5, or at the latest age a newer vintage has reached.
-    age = min(5, vintage["years_since_approval"].max())
+    # Compare at the chosen window, or at the latest age a newer vintage has reached.
+    age = min(window, vintage["years_since_approval"].max())
     same_age = curves[curves["years_since_approval"] == age]
     rate = same_age.loc[same_age["fiscal_year"] == chosen, "rate"].iloc[0]
     average = same_age["defaults"].sum() / same_age["loans"].sum()
@@ -231,7 +231,7 @@ def show_curves(curves):
     )
 
 
-def show_breakdown(segments):
+def show_breakdown(segments, window):
     st.subheader("Where the risk is")
     first, last = int(segments["fiscal_year"].min()), int(segments["fiscal_year"].max())
     left, right = st.columns(2)
@@ -242,11 +242,11 @@ def show_breakdown(segments):
         (segments["dimension"] == dimension) & segments["fiscal_year"].between(start, end)
     ]
     table = chosen.groupby("category", as_index=False)[
-        ["loans", "defaults_5yr", "approved_dollars", "loss_dollars_5yr"]
+        ["loans", "defaults", "approved_dollars", "loss_dollars"]
     ].sum()
-    average = table["defaults_5yr"].sum() / table["loans"].sum()
-    table["rate"] = table["defaults_5yr"] / table["loans"]
-    table["loss_rate"] = table["loss_dollars_5yr"] / table["approved_dollars"]
+    average = table["defaults"].sum() / table["loans"].sum()
+    table["rate"] = table["defaults"] / table["loans"]
+    table["loss_rate"] = table["loss_dollars"] / table["approved_dollars"]
     table = table[table["loans"] >= MIN_LOANS].sort_values("rate", ascending=False)
     if dimension == "Loan size":
         table = table.set_index("category").reindex(SIZE_ORDER).dropna().reset_index()
@@ -254,7 +254,7 @@ def show_breakdown(segments):
     bars = table.head(MAX_BARS)
     note = f"The {MAX_BARS} highest are charted; all are in the table. " if len(table) > MAX_BARS else ""
     st.caption(
-        f"5-year default rate. The average is {average:.1%}. {note}"
+        f"{window}-year default rate. The average is {average:.1%}. {note}"
         f"Groups with fewer than {MIN_LOANS:,} loans are left out."
     )
     if dimension == "Industry" and start <= 2000:
@@ -284,20 +284,21 @@ def show_breakdown(segments):
 
     with st.expander("See the numbers"):
         st.dataframe(
-            table[["category", "loans", "defaults_5yr", "rate", "loss_rate"]],
+            table[["category", "loans", "defaults", "rate", "loss_rate"]],
             hide_index=True,
             column_config={
                 "category": dimension,
                 "loans": st.column_config.NumberColumn("Loans", format="localized"),
-                "defaults_5yr": st.column_config.NumberColumn("Defaults", format="localized"),
-                "rate": st.column_config.NumberColumn("5-year default rate", format="percent"),
-                "loss_rate": st.column_config.NumberColumn("5-year gross loss rate", format="percent"),
+                "defaults": st.column_config.NumberColumn("Defaults", format="localized"),
+                "rate": st.column_config.NumberColumn(f"{window}-year default rate", format="percent"),
+                "loss_rate": st.column_config.NumberColumn(f"{window}-year gross loss rate", format="percent"),
             },
         )
     show_download(
-        table[["category", "loans", "defaults_5yr", "rate", "loss_rate"]].rename(
+        table[["category", "loans", "defaults", "rate", "loss_rate"]].rename(
             columns={"category": dimension.lower().replace(" ", "_"),
-                     "rate": "default_rate_5yr", "loss_rate": "gross_loss_rate_5yr"}
+                     "rate": f"default_rate_{window}yr",
+                     "loss_rate": f"gross_loss_rate_{window}yr"}
         ),
         "default_rate_comparison",
     )
@@ -308,9 +309,10 @@ def show_about(vintages):
     st.markdown(
         f"""
 #### How this is measured
-- **Default** means the loan was charged off within 5 years of approval.
+- **Default** means the loan was charged off within 2 or 5 years of approval, whichever you choose.
 - **Vintage analysis** groups loans by the fiscal year they were approved (October to
-  September). Only years with a full 5 years of history are compared.
+  September). Only years old enough to have the full 2 or 5 years of
+  history are compared.
 - **Not included:** cancelled loans, loans not yet paid out, and exact duplicate rows.
 
 #### Limitations
@@ -342,19 +344,39 @@ st.set_page_config(page_title="Credit Risk Lab", layout="centered")
 st.title("Credit Risk Lab")
 st.caption("Historical performance of SBA 7(a) small business loans")
 
-vintage_table = load_table("sba_vintages")
+window = st.radio(
+    "Count a loan as a default if it was charged off",
+    [2, 5],
+    index=1,
+    format_func=lambda years: f"Within {years} years",
+    horizontal=True,
+)
+st.caption(
+    "Charge-offs are recorded months after a loan stops paying, so recent years may look "
+    "slightly better than they will end up. The SBA also made payments on many loans in "
+    "2020 and 2021 as COVID-era relief, which likely lowered defaults."
+)
+
+
+def load_window(name):
+    """Load a table and keep only the rows for the chosen window."""
+    table = load_table(name)
+    return table[table["window_years"] == window]
+
+
+vintage_table = load_window("sba_vintages")
 lookup_tab, trends_tab, compare_tab, about_tab = st.tabs(["Lookup", "Trends", "Compare", "About"])
 
 with lookup_tab:
-    show_lookup(load_table("sba_lookup"), vintage_table["fiscal_year"].max())
+    show_lookup(load_window("sba_lookup"), vintage_table["fiscal_year"].max(), window)
 
 with trends_tab:
-    show_headlines(vintage_table)
-    show_trend(vintage_table)
-    show_curves(load_table("sba_curves"))
+    show_headlines(vintage_table, window)
+    show_trend(vintage_table, window)
+    show_curves(load_table("sba_curves"), window)
 
 with compare_tab:
-    show_breakdown(load_table("sba_segments"))
+    show_breakdown(load_window("sba_segments"), window)
 
 with about_tab:
     show_about(vintage_table)
