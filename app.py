@@ -258,11 +258,10 @@ def show_gauge(reading):
 
 def show_loan_risk(lookup, vintages, window):
     last_year = vintages["fiscal_year"].max()
-    everyone = lookup[lookup["start_year"] == RECENT_START]
-    choices = pick_loan(everyone, "risk")
+    choices = pick_loan(lookup, "risk")
 
     def find_similar():
-        rows = everyone
+        rows = lookup
         for column, choice in choices.items():
             if choice != "All":
                 rows = rows[rows[column] == choice]
@@ -283,7 +282,7 @@ def show_loan_risk(lookup, vintages, window):
         st.warning(f"Based on only {total} loans. Results may not be representative.")
 
     yours = similar["defaults"].sum() / total
-    average = everyone["defaults"].sum() / everyone["loans"].sum()
+    average = lookup["defaults"].sum() / lookup["loans"].sum()
     with st.container(border=True):
         with st.container(horizontal=True):
             st.metric("Similar loans", f"{yours:.1%}", width=180)
@@ -295,7 +294,7 @@ def show_loan_risk(lookup, vintages, window):
     )
 
     show_history(vintages, window)
-    show_industries(everyone)
+    show_industries(lookup)
 
 
 def show_history(vintages, window):
@@ -327,8 +326,8 @@ def show_history(vintages, window):
     )
 
 
-def show_industries(everyone):
-    table = everyone.groupby("Industry")[["loans", "defaults"]].sum()
+def show_industries(lookup):
+    table = lookup.groupby("Industry")[["loans", "defaults"]].sum()
     table = table[(table["loans"] >= MIN_LOANS) & (table.index != "Not reported")]
     rates = (table["defaults"] / table["loans"]).sort_values(ascending=False)
 

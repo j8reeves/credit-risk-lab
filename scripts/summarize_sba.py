@@ -19,20 +19,15 @@ RAW_DIR = DATA_DIR / "raw"
 OUT_DIR = DATA_DIR / "processed"
 
 WINDOWS = [2, 5]  # years after approval
-MAX_CURVE_YEARS = 10
-
-# The lookup covers two periods: recent years, and a longer one that includes the
-# 2008 crisis. It starts in 2001 because many earlier loans have no industry code.
-LOOKUP_START_YEARS = [2010, 2001]
+LOOKUP_START = 2010  # the Loan Risk page compares loans approved since the 2008 crisis
 
 # Cancelled loans and loans not yet paid out never put money at risk.
 NEVER_FUNDED = ["CANCLD", "COMMIT"]
 
 COLUMNS = [
     "AsOfDate", "GrossApproval", "ApprovalDate", "ApprovalFY", "NaicsCode",
-    "ProjectState", "LoanStatus", "ChargeOffDate", "GrossChargeOffAmount",
-    "RevolverStatus", "BankName", "BankCity", "BankState", "InitialInterestRate",
-    "TermInMonths", "SBAGuaranteedApproval",
+    "ProjectState", "LoanStatus", "ChargeOffDate", "BankName", "BankCity",
+    "BankState", "InitialInterestRate", "TermInMonths", "SBAGuaranteedApproval",
 ]
 
 SIZE_LIMITS = [0, 50_000, 150_000, 350_000, 1_000_000, float("inf")]
@@ -103,8 +98,8 @@ def load_loans(leave_out=NEVER_FUNDED):
     loans = loans[~loans["LoanStatus"].isin(leave_out)].copy()
     for column in ["ApprovalDate", "ChargeOffDate"]:
         loans[column] = pd.to_datetime(loans[column])
-    for column in ["GrossApproval", "GrossChargeOffAmount", "ApprovalFY",
-                   "InitialInterestRate", "TermInMonths", "SBAGuaranteedApproval"]:
+    for column in ["GrossApproval", "ApprovalFY", "InitialInterestRate", "TermInMonths",
+                   "SBAGuaranteedApproval"]:
         loans[column] = pd.to_numeric(loans[column])
 
     print(f"{total:,} rows, {total - unique:,} exact repeats removed, {len(loans):,} loans kept")
@@ -127,7 +122,6 @@ def add_measures(loans):
     loans["Loan size"] = pd.cut(
         loans["GrossApproval"], SIZE_LIMITS, labels=SIZE_LABELS
     ).astype(object).fillna("Not reported")
-    loans["Loan type"] = loans["RevolverStatus"].map({"N": "Term loan", "Y": "Line of credit"})
     return loans
 
 
@@ -139,74 +133,34 @@ def apply_window(loans, years, as_of):
     loans = loans[loans["fiscal_year"].isin(old_enough)].copy()
     deadline = loans["ApprovalDate"] + pd.DateOffset(years=years)
     loans["default"] = loans["charged_off"] & (loans["ChargeOffDate"] <= deadline)
-    loans["loss"] = loans["GrossChargeOffAmount"].where(loans["default"], 0)
-    loans["defaulted_dollars"] = loans["GrossApproval"].where(loans["default"], 0)
     return loans
 
 
-def summarize(groups):
-    return groups.agg(
-        loans=("default", "size"),
-        defaults=("default", "sum"),
-        charged_off_ever=("charged_off", "sum"),
-        approved_dollars=("GrossApproval", "sum"),
-        loss_dollars=("loss", "sum"),
-        defaulted_dollars=("defaulted_dollars", "sum"),
-    ).round(0).astype("int64").reset_index()
-
-
-def build_curves(loans, as_of):
-    """Cumulative default rate of each vintage at 1, 2, 3... years after approval."""
-    rows = []
-    for fiscal_year, vintage in loans.groupby("fiscal_year"):
-        for years in range(1, MAX_CURVE_YEARS + 1):
-            if not has_full_history(fiscal_year, years, as_of):
-                break
-            deadline = vintage["ApprovalDate"] + pd.DateOffset(years=years)
-            defaults = (vintage["charged_off"] & (vintage["ChargeOffDate"] <= deadline)).sum()
-            rows.append((fiscal_year, years, len(vintage), defaults))
-    return pd.DataFrame(rows, columns=["fiscal_year", "years_since_approval", "loans", "defaults"])
-
-
-def build_tables(loans, years, as_of):
-    """Build the three default rate tables for one window."""
-    loans = apply_window(loans, years, as_of)
-    vintages = summarize(loans.groupby("fiscal_year")).assign(as_of=as_of.date())
-
-    segments = pd.concat(
-        summarize(loans.groupby(["fiscal_year", column]))
-        .rename(columns={column: "category"})
-        .assign(dimension=column)
-        for column in ["Industry", "State", "Loan size", "Loan type"]
-    ).drop(columns=["charged_off_ever", "defaulted_dollars"])
-
-    # Every breakdown must add back up to the same loans.
-    for name, table in segments.groupby("dimension"):
-        if table["loans"].sum() != len(loans):
-            raise SystemExit(f"The {name} breakdown does not add up to the total.")
-
-    # One row per combination of industry, state and loan size, for the lookup.
-    lookup = pd.concat(
-        summarize(
-            loans[loans["fiscal_year"] >= start].groupby(["Industry", "State", "Loan size"])
-        ).assign(start_year=start)
-        for start in LOOKUP_START_YEARS
-    ).drop(columns="charged_off_ever")
-
-    tables = {"sba_vintages": vintages, "sba_segments": segments, "sba_lookup": lookup}
-    return {name: table.assign(window_years=years) for name, table in tables.items()}
+def count_defaults(groups):
+    return groups.agg(loans=("default", "size"), defaults=("default", "sum")).reset_index()
 
 
 def main():
     loans, as_of = load_loans()
     loans = add_measures(loans)
 
-    by_window = [build_tables(loans, years, as_of) for years in WINDOWS]
-    tables = {name: pd.concat(part[name] for part in by_window) for name in by_window[0]}
-    tables["sba_curves"] = build_curves(loans, as_of)
+    vintages, lookups = [], []
+    for years in WINDOWS:
+        counted = apply_window(loans, years, as_of)
+        vintages.append(
+            count_defaults(counted.groupby("fiscal_year"))
+            .assign(as_of=as_of.date(), window_years=years)
+        )
+        # One row per mix of industry, state and loan size, for the Loan Risk page.
+        recent = counted[counted["fiscal_year"] >= LOOKUP_START]
+        lookup = count_defaults(recent.groupby(["Industry", "State", "Loan size"]))
+        if lookup["loans"].sum() != len(recent):
+            raise SystemExit("The lookup does not add up to the total.")
+        lookups.append(lookup.assign(window_years=years))
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    for name, table in tables.items():
+    for name, parts in {"sba_vintages": vintages, "sba_lookup": lookups}.items():
+        table = pd.concat(parts)
         path = OUT_DIR / f"{name}.csv"
         table.to_csv(path, index=False, lineterminator="\n")
         print(f"Saved {path.name}: {len(table):,} rows, {path.stat().st_size / 1024:,.0f} KB")
