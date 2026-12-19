@@ -2,7 +2,7 @@
 
 A website that helps small business owners research SBA 7(a) loans: who lends, on what terms, and how often similar loans are charged off.
 
-**Live site:** https://credit-risk-labs.streamlit.app/
+**Live site:** https://lenderslens.streamlit.app/
 
 ## Sections
 
@@ -19,6 +19,19 @@ Loans are grouped by the fiscal year they were approved (vintage analysis). The 
 Banks usually define default as 90 or more days past due, but the SBA does not publish missed payments, so charge-off is used instead.
 
 Source: [SBA 7(a) and 504 FOIA data](https://data.sba.gov/dataset/7a-504-foia), updated quarterly, and [FRED](https://fred.stlouisfed.org/series/DRTSCIS).
+
+## Website version (site/)
+
+`site/` is a static version of the same app: plain HTML, CSS and JavaScript that runs in the visitor's browser, so it loads instantly and never goes to sleep. It reads the same tables in `data/processed/`. When it is deployed on Vercel, `vercel.json` copies those tables into `site/data/` and publishes the `site/` folder. After refreshing the data, push the new tables and Vercel rebuilds the site.
+
+To preview it locally, copy the tables in and start a simple server:
+
+```powershell
+mkdir site\data -Force; copy data\processed\*.csv site\data\
+python -m http.server 8000 --directory site
+```
+
+Then open http://localhost:8000 (pages other than the home page need Vercel, or refresh from the home page).
 
 ## Run it locally (Windows PowerShell)
 

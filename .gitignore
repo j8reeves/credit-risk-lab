@@ -14,3 +14,6 @@ __pycache__/
 .env
 .env.*
 *.env
+
+# Copied in by the website build (see vercel.json)
+site/data/
